@@ -1,0 +1,45 @@
+# Vigía de Chiqui Tapia. Programa común (vigia.mjs); la única IA es el filtro de títulos con Claude Haiku.
+# Vive en un repo público para que los minutos de GitHub sean gratis. Corre cada 10 minutos (GitHub a veces lo atrasa).
+# Secretos del repositorio (se cargan en GitHub, nunca en archivos):
+#   CLAUDE_CODE_OAUTH_TOKEN  clave del plan de Claude de Mariano, para el filtro de títulos
+#   TELEGRAM_BOT_TOKEN       clave del bot de prueba
+#   TELEGRAM_CHAT_ID         chat privado de Mariano
+name: vigia
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "*/10 * * * *"
+concurrency:
+  group: vigia
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar el lector de PDF y Claude
+        run: |
+          sudo apt-get install -y -qq poppler-utils > /dev/null
+          npm install -g @anthropic-ai/claude-code > /dev/null 2>&1
+      - name: Mirar las fuentes
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node vigia.mjs
+      - name: Guardar la memoria si cambió
+        run: |
+          git add estado.json cola.json 2>/dev/null || git add estado.json
+          if ! git diff --cached --quiet; then
+            git config user.name "vigia"
+            git config user.email "vigia@users.noreply.github.com"
+            git commit -q -m "vigia: memoria"
+            git pull -q --rebase origin main
+            git push -q origin HEAD:main
+          fi

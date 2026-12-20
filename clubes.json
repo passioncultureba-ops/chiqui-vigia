@@ -1,0 +1,1014 @@
+{
+ "temporada": "2026",
+ "fuente": "tablas de Promiedos, 20/12/2026; revisado por Mariano",
+ "clubes": {
+  "hchc": {
+   "nombre": "Instituto",
+   "categoria": "Primera",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "igg": {
+   "nombre": "Boca Juniors",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "Xeneize",
+    "Bostero"
+   ],
+   "grande": true,
+   "campeon_desde_2000": false
+  },
+  "ihc": {
+   "nombre": "Vélez Sarsfield",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "el Fortín"
+   ],
+   "grande": false,
+   "campeon_desde_2000": true
+  },
+  "hcbh": {
+   "nombre": "Defensa y Justicia",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "el Halcón"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "igj": {
+   "nombre": "Lanús",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "el Granate"
+   ],
+   "grande": false,
+   "campeon_desde_2000": true
+  },
+  "ihh": {
+   "nombre": "Newell's Old Boys",
+   "categoria": "Primera",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": true
+  },
+  "ihe": {
+   "nombre": "Independiente",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "el Rojo",
+    "el Diablo"
+   ],
+   "grande": true,
+   "campeon_desde_2000": false
+  },
+  "bbjbf": {
+   "nombre": "Gimnasia y Esgrima",
+   "categoria": "Primera",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hcag": {
+   "nombre": "Unión",
+   "categoria": "Primera",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hcah": {
+   "nombre": "Platense",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "el Calamar"
+   ],
+   "grande": false,
+   "campeon_desde_2000": true
+  },
+  "igf": {
+   "nombre": "San Lorenzo",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "el Ciclón",
+    "el Cuervo",
+    "el Santo"
+   ],
+   "grande": true,
+   "campeon_desde_2000": false
+  },
+  "igh": {
+   "nombre": "Estudiantes de La Plata",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "el Pincha",
+    "el Pincharrata"
+   ],
+   "grande": false,
+   "campeon_desde_2000": true
+  },
+  "jche": {
+   "nombre": "Talleres",
+   "categoria": "Primera",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjea": {
+   "nombre": "Deportivo Riestra",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "el Malevo"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "beafh": {
+   "nombre": "Central Córdoba",
+   "categoria": "Primera",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "ihf": {
+   "nombre": "Rosario Central",
+   "categoria": "Primera",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": true
+  },
+  "ihb": {
+   "nombre": "Argentinos Juniors",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "el Bicho"
+   ],
+   "grande": false,
+   "campeon_desde_2000": true
+  },
+  "iia": {
+   "nombre": "Gimnasia y Esgrima La Plata",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "el Lobo",
+    "el Tripero"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "igi": {
+   "nombre": "River Plate",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "Millonario",
+    "la Banda"
+   ],
+   "grande": true,
+   "campeon_desde_2000": false
+  },
+  "jafb": {
+   "nombre": "Barracas Central",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "el Guapo"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "fhid": {
+   "nombre": "Belgrano",
+   "categoria": "Primera",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": true
+  },
+  "hcch": {
+   "nombre": "Independiente Rivadavia",
+   "categoria": "Primera",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "iie": {
+   "nombre": "Huracán",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "el Globo",
+    "el Quemero"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbbh": {
+   "nombre": "Sarmiento",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "el Verde"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "iid": {
+   "nombre": "Tigre",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "el Matador"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "gbfc": {
+   "nombre": "Atlético Tucumán",
+   "categoria": "Primera",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "ihi": {
+   "nombre": "Banfield",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "el Taladro"
+   ],
+   "grande": false,
+   "campeon_desde_2000": true
+  },
+  "ihg": {
+   "nombre": "Racing Club",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "la Academia"
+   ],
+   "grande": true,
+   "campeon_desde_2000": false
+  },
+  "hccd": {
+   "nombre": "Aldosivi",
+   "categoria": "Primera",
+   "buenos_aires": true,
+   "apodos": [
+    "el Tiburón"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bheaf": {
+   "nombre": "Estudiantes",
+   "categoria": "Primera",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "ihd": {
+   "nombre": "Godoy Cruz",
+   "categoria": "Primera Nacional",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hcbi": {
+   "nombre": "Ferro Carril Oeste",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [
+    "Verdolaga"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbba": {
+   "nombre": "Deportivo Morón",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [
+    "el Gallo"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjbh": {
+   "nombre": "Deportivo Madryn",
+   "categoria": "Primera Nacional",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "iha": {
+   "nombre": "Colón",
+   "categoria": "Primera Nacional",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": true
+  },
+  "hbbc": {
+   "nombre": "Almirante Brown",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [
+    "la Fragata"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "ghjha": {
+   "nombre": "Ciudad De Bolivar",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbbg": {
+   "nombre": "Estudiantes",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [
+    "el Pincha de Caseros"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bdiha": {
+   "nombre": "Chaco For Ever",
+   "categoria": "Primera Nacional",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbai": {
+   "nombre": "Los Andes",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [
+    "el Milrayitas"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hhij": {
+   "nombre": "All Boys",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [
+    "el Albo"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbbb": {
+   "nombre": "San Telmo",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [
+    "el Candombero"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjcd": {
+   "nombre": "Mitre SdE",
+   "categoria": "Primera Nacional",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "jcih": {
+   "nombre": "Racing de Córdoba",
+   "categoria": "Primera Nacional",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbid": {
+   "nombre": "Defensores de Belgrano",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [
+    "el Dragón"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "jiaj": {
+   "nombre": "Central Norte",
+   "categoria": "Primera Nacional",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbbi": {
+   "nombre": "Acassuso",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbiji": {
+   "nombre": "San Miguel",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [
+    "el Trueno Verde"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbbd": {
+   "nombre": "Tristan Suárez",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [
+    "el Lechero"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbae": {
+   "nombre": "Atlanta",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [
+    "el Bohemio"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbac": {
+   "nombre": "Temperley",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [
+    "el Gasolero"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "iib": {
+   "nombre": "Gimnasia y Esgrima",
+   "categoria": "Primera Nacional",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjcj": {
+   "nombre": "Midland",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "jcid": {
+   "nombre": "Deportivo Maipú",
+   "categoria": "Primera Nacional",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbaf": {
+   "nombre": "Colegiales",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "jchi": {
+   "nombre": "Gimnasia y Tiro",
+   "categoria": "Primera Nacional",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hcai": {
+   "nombre": "San Martín San Juan",
+   "categoria": "Primera Nacional",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hchb": {
+   "nombre": "San Martín Tucumán",
+   "categoria": "Primera Nacional",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "fjgi": {
+   "nombre": "Atlético Rafaela",
+   "categoria": "Primera Nacional",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjce": {
+   "nombre": "Agropecuario",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [
+    "el Sojero"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hccf": {
+   "nombre": "Quilmes",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [
+    "el Cervecero"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "gbjg": {
+   "nombre": "Chacarita Juniors",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [
+    "el Funebrero"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbag": {
+   "nombre": "Almagro",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [
+    "el Tricolor"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "iche": {
+   "nombre": "Patronato",
+   "categoria": "Primera Nacional",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bcai": {
+   "nombre": "Nueva Chicago",
+   "categoria": "Primera Nacional",
+   "buenos_aires": true,
+   "apodos": [
+    "el Torito"
+   ],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "cijej": {
+   "nombre": "Güemes",
+   "categoria": "Primera Nacional",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "baheh": {
+   "nombre": "Excursionistas",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "fjbd": {
+   "nombre": "Arsenal de Sarandí",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": true
+  },
+  "hccg": {
+   "nombre": "Sportivo Italiano",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbijj": {
+   "nombre": "Talleres RE",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bheac": {
+   "nombre": "Camioneros",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "jiai": {
+   "nombre": "Villa Dalmine",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "ejhdc": {
+   "nombre": "Real Pilar",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbaj": {
+   "nombre": "Deportivo Armenio",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbca": {
+   "nombre": "Comunicaciones",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbiic": {
+   "nombre": "Deportivo Laferrere",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbah": {
+   "nombre": "Villa San Carlos",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bedhe": {
+   "nombre": "San Martín Burzaco",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bdgid": {
+   "nombre": "Argentino Merlo",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbbe": {
+   "nombre": "Flandria",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hccc": {
+   "nombre": "Deportivo Merlo",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjdi": {
+   "nombre": "Liniers",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjdg": {
+   "nombre": "Argentino de Quilmes",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbiie": {
+   "nombre": "Sportivo Dock Sud",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjdc": {
+   "nombre": "Defensores Unidos",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbbj": {
+   "nombre": "Brown de Adrogué",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbgcj": {
+   "nombre": "UAI Urquiza",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjdd": {
+   "nombre": "Ituzaingó",
+   "categoria": "B Metro",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbiia": {
+   "nombre": "Berazategui",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbihj": {
+   "nombre": "Sacachispas",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hjbfb": {
+   "nombre": "Estrella del Sur",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjee": {
+   "nombre": "Centro Español",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "gjiac": {
+   "nombre": "Mercedes",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjdh": {
+   "nombre": "Victoriano Arenas",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bedhd": {
+   "nombre": "CA Lugano",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bejfe": {
+   "nombre": "Juventud Unida SM",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjab": {
+   "nombre": "Puerto Nuevo",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbijg": {
+   "nombre": "Defensores Cambaceres",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bfjej": {
+   "nombre": "Justo José Urquiza",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjed": {
+   "nombre": "Deportivo Paraguayo",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjac": {
+   "nombre": "Leandro N. Alem",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjdj": {
+   "nombre": "Argentino Rosario",
+   "categoria": "Primera C",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjaa": {
+   "nombre": "Club Luján",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjef": {
+   "nombre": "Cañuelas",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbad": {
+   "nombre": "Deportivo Español",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "jcbji": {
+   "nombre": "Leones de Rosario FC",
+   "categoria": "Primera C",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hbbf": {
+   "nombre": "Central Córdoba",
+   "categoria": "Primera C",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "jaff": {
+   "nombre": "General Lamadrid",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bedhb": {
+   "nombre": "Sportivo Barracas",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjec": {
+   "nombre": "El Porvenir",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bedhc": {
+   "nombre": "Central Ballester",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjde": {
+   "nombre": "CA Atlas",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbijh": {
+   "nombre": "Claypole",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bbjdf": {
+   "nombre": "Yupanqui",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bdgjd": {
+   "nombre": "CA Fenix",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "bedhh": {
+   "nombre": "Muñiz",
+   "categoria": "Primera C",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  }
+ }
+}
