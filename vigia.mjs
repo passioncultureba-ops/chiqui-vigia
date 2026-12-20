@@ -218,9 +218,10 @@ async function avisar(lista) {
   const partes = []; let actual = `👀 <b>Vigía (prueba)</b> · ${hora(ahora)}\nEsto despertaría a Chiqui:\n`;
   for (const l of lineas) { if ((actual + l).length > 3800) { partes.push(actual); actual = ""; } actual += "\n" + l; }
   partes.push(actual);
-  for (const texto of partes) {
-    const r = await fetch(`https://api.telegram.org/bot${tok}/sendMessage`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ chat_id: chat, text: texto, parse_mode: "HTML", disable_web_page_preview: true }) });
-    if (!r.ok) console.log("Telegram respondió", r.status);
+  // TELEGRAM_CHAT_ID puede traer varios chats separados por coma: le llega a los que iniciaron el bot.
+  for (const id of chat.split(",").map((x) => x.trim()).filter(Boolean)) for (const texto of partes) {
+    const r = await fetch(`https://api.telegram.org/bot${tok}/sendMessage`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ chat_id: id, text: texto, parse_mode: "HTML", disable_web_page_preview: true }) });
+    if (!r.ok) { console.log("Telegram respondió", r.status, "a uno de los chats"); break; }
   }
 }
 

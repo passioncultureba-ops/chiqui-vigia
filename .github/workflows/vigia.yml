@@ -3,7 +3,7 @@
 # Secretos del repositorio (se cargan en GitHub, nunca en archivos):
 #   CLAUDE_CODE_OAUTH_TOKEN  clave del plan de Claude de Mariano, para el filtro de títulos
 #   TELEGRAM_BOT_TOKEN       clave del bot de prueba
-#   TELEGRAM_CHAT_ID         chat privado de Mariano
+#   TELEGRAM_CHAT_ID         chats privados de Mariano y Passion Culture, separados por coma
 name: vigia
 on:
   workflow_dispatch:
