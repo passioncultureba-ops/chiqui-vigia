@@ -7,6 +7,11 @@
 name: vigia
 on:
   workflow_dispatch:
+    inputs:
+      hola:
+        description: "Mandar un mensaje de prueba por Telegram"
+        type: boolean
+        default: false
   schedule:
     - cron: "*/10 * * * *"
 concurrency:
@@ -32,7 +37,7 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: node vigia.mjs
+        run: node vigia.mjs ${{ inputs.hola && '--hola' || '' }}
       - name: Guardar la memoria si cambió
         run: |
           git add estado.json cola.json 2>/dev/null || git add estado.json

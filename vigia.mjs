@@ -226,6 +226,7 @@ async function avisar(lista) {
 }
 
 // ---------- corrida ----------
+if (flag("--hola")) novedades.push({ fuente: "Vigía", tipo: "prueba", titulo: "Hola, soy el vigía de Chiqui", motivo: "mensaje de prueba: si lo ves, el aviso por Telegram anda" });
 for (const [nombre, leer] of Object.entries(FUENTES)) {
   try { await leer(); marcar(nombre); console.log("ok  ", nombre); }
   catch (e) { marcar(nombre, e); console.log("FALLA", nombre, "·", e.message); }
