@@ -103,6 +103,8 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/boca-juniors/despedida-tevez-homenaje-diego-maradona-camiseta-gesto-rio-ferdinand-beso_0_qvZuZf34Rp.html",
+   "https://www.ole.com.ar/boca-juniors/emocion-dalma-gianina-homenaje-maradona_3_uoif65fhMC.html",
    "https://www.ole.com.ar/boca-juniors/ryan-giggs-aumento-diferencia-apache_3_kFLOZkczIC.html",
    "https://www.ole.com.ar/boca-juniors/gol-messi-partido-carlos-tevez_3_a0YZEmTjR0.html",
    "https://www.ole.com.ar/boca-juniors/aplausometro-bombonera-campeones-boca_0_EfMcaKnk7x.html",
@@ -506,52 +508,52 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-20T23:50:50.548Z"
+   "ultima_ok": "2026-12-20T23:59:29.172Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-20T23:50:50.548Z"
+   "ultima_ok": "2026-12-20T23:59:29.172Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-20T23:50:50.548Z"
+   "ultima_ok": "2026-12-20T23:59:29.172Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-20T23:50:50.548Z"
+   "ultima_ok": "2026-12-20T23:59:29.172Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-20T23:50:50.548Z"
+   "ultima_ok": "2026-12-20T23:59:29.172Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-20T23:50:50.548Z"
+   "ultima_ok": "2026-12-20T23:59:29.172Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-20T23:50:50.548Z"
+   "ultima_ok": "2026-12-20T23:59:29.172Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-20T23:50:50.548Z"
+   "ultima_ok": "2026-12-20T23:59:29.172Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-20T23:50:50.548Z"
+   "ultima_ok": "2026-12-20T23:59:29.172Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-20T23:50:50.548Z"
+   "ultima_ok": "2026-12-20T23:59:29.172Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-20T23:50:50.548Z"
+   "ultima_ok": "2026-12-20T23:59:29.172Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-20T23:50:50.548Z"
+   "ultima_ok": "2026-12-20T23:59:29.172Z"
   }
  },
  "partidos": {
@@ -559,5 +561,5 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-20T23:50:50.548Z"
+ "ultima_corrida": "2026-12-20T23:59:29.172Z"
 }
