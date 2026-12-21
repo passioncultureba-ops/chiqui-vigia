@@ -111,6 +111,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/boca-juniors/confesion-gattuso-sueno-pendiente-boca-jugar-bombonera_3_G68iKdB7rp.html",
    "https://www.ole.com.ar/river-plate/recibieron-lautaro-rivero-pueblo-natal-titulos-river_3_5BwOTeHQpM.html",
    "https://www.ole.com.ar/rosario-central/rosario-central-jorge-almiron-mercado-pases_0_DyCENxaqwK.html",
    "https://www.ole.com.ar/futbol-ascenso/nuevachicago-primerab-ascenso-vivas-monllor-pesse-refuerzos_0_JcUfca9Gp7.html",
@@ -463,6 +464,11 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/liga-profesional-de-futbol/formato-y-bombos-del-sorteo-liga-argentina-2027-op-id775556.html",
+   "https://www.tycsports.com/liga-profesional-de-futbol/a-que-hora-es-el-sorteo-liga-argentina-2027-op-id775719.html",
+   "https://www.tycsports.com/copa-argentina/a-que-hora-es-el-sorteo-copa-argentina-2027-op-id775715.html",
+   "https://www.tycsports.com/liga-profesional-de-futbol/sorteo-liga-argentina-2027-en-vivo-donde-ver-por-tv-y-online-op-id775559.html",
+   "https://www.tycsports.com/copa-argentina/sorteo-copa-argentina-2027-en-vivo-donde-ver-por-tv-y-online-op-id775625.html",
    "https://www.tycsports.com/entrenamiento/el-cuerpo-de-maradona-visto-por-la-antropometria-que-decian-las-mediciones-segun-holway-id775577.html",
    "https://www.tycsports.com/gaming/psicologia-infantil-por-que-el-payaso-plim-plim-ayuda-a-calmar-a-los-chicos-antes-de-irse-a-la-cama-id775996.html",
    "https://www.tycsports.com/gaming/como-dibujar-a-masha-de-masha-y-el-oso-en-5-pasos-simples-una-guia-practica-con-lapiz-y-papel-id775998.html",
@@ -697,57 +703,57 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T20:10:52.552Z"
+   "ultima_ok": "2026-12-21T20:20:53.889Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T20:10:52.552Z"
+   "ultima_ok": "2026-12-21T20:20:53.889Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T20:10:52.552Z"
+   "ultima_ok": "2026-12-21T20:20:53.889Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T20:10:52.552Z"
+   "ultima_ok": "2026-12-21T20:20:53.889Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T20:10:52.552Z"
+   "ultima_ok": "2026-12-21T20:20:53.889Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T20:10:52.552Z"
+   "ultima_ok": "2026-12-21T20:20:53.889Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-21T20:10:52.552Z"
+   "ultima_ok": "2026-12-21T20:20:53.889Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T20:10:52.552Z"
+   "ultima_ok": "2026-12-21T20:20:53.889Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T20:10:52.552Z",
+   "ultima_ok": "2026-12-21T20:20:53.889Z",
    "ultima_falla": "2026-12-21T19:40:54.617Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T20:10:52.552Z"
+   "ultima_ok": "2026-12-21T20:20:53.889Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T20:10:52.552Z"
+   "ultima_ok": "2026-12-21T20:20:53.889Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T20:10:52.552Z"
+   "ultima_ok": "2026-12-21T20:20:53.889Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T20:10:52.552Z"
+   "ultima_ok": "2026-12-21T20:20:53.889Z"
   }
  },
  "partidos": {
@@ -755,7 +761,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-21T20:10:52.552Z",
+ "ultima_corrida": "2026-12-21T20:20:53.889Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -766,11 +772,11 @@
    "costo_equivalente_usd": 0.0075
   },
   "21-12-2026": {
-   "llamadas": 55,
-   "titulos": 129,
-   "tokens_entrada": 276141,
-   "tokens_salida": 8971,
-   "costo_equivalente_usd": 0.0528
+   "llamadas": 56,
+   "titulos": 135,
+   "tokens_entrada": 281302,
+   "tokens_salida": 10289,
+   "costo_equivalente_usd": 0.0544
   }
  }
 }
