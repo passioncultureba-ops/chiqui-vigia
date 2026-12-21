@@ -168,6 +168,17 @@ function compararPartidos(fuente, tipo, partidos, describir, puedeDesaparecer = 
 }
 
 // ---------- filtro de títulos (Claude Haiku) ----------
+// Lleva la cuenta por día de cuánto usa el filtro, para decidir si sigue con el plan o con una clave aparte.
+function anotarUso(cantidad, j) {
+  const dia = fechaPromiedos(ahora);
+  const u = ((estado.uso_filtro ??= {})[dia] ??= { llamadas: 0, titulos: 0, tokens_entrada: 0, tokens_salida: 0, costo_equivalente_usd: 0 });
+  u.llamadas++; u.titulos += cantidad;
+  const us = j.usage || {};
+  u.tokens_entrada += (us.input_tokens || 0) + (us.cache_read_input_tokens || 0) + (us.cache_creation_input_tokens || 0);
+  u.tokens_salida += us.output_tokens || 0;
+  u.costo_equivalente_usd = +(u.costo_equivalente_usd + (j.total_cost_usd || 0)).toFixed(4);
+  estado.uso_filtro = Object.fromEntries(Object.entries(estado.uso_filtro).slice(-30));
+}
 function conocidos() {
   return Object.values(estado.partidos["Promiedos"] || {}).map((p) => `${p.texto} · ${p.fecha}`).join("\n") || "(ninguno)";
 }
@@ -182,7 +193,11 @@ function filtrar(titulos) {
   const pedido = `${reglas}\n\nPARTIDOS QUE CHIQUI YA CONOCE (Promiedos, hora argentina):\n${conocidos()}\n\nTÍTULOS:\n${titulos.map((t, i) => `${i + 1} | ${t.fuente} | ${t.titulo}`).join("\n")}\n\nRespondé solo líneas con el formato «número|SI», «número|DUDA» o «número|NO», una por título, sin nada más.`;
   let salida = "";
   try {
-    salida = execFileSync("claude", ["-p", "--model", "claude-haiku-5-5", "--max-turns", "1", "--disallowedTools", "Bash,Edit,Write,Read,Glob,Grep,WebFetch,WebSearch,NotebookEdit,Task"], { input: pedido, encoding: "utf8", timeout: 240000, cwd: fs.mkdtempSync("/tmp/filtro-") });
+    // Sin ninguna herramienta (--tools ""), sin servidores MCP, un solo turno, en una carpeta vacía: solo lee los títulos y contesta.
+    const crudo = execFileSync("claude", ["-p", "--model", "claude-haiku-5-5", "--tools", "", "--strict-mcp-config", "--max-turns", "1", "--no-session-persistence", "--output-format", "json"], { input: pedido, encoding: "utf8", timeout: 240000, cwd: fs.mkdtempSync("/tmp/filtro-") });
+    const j = JSON.parse(crudo);
+    salida = String(j.result || "");
+    anotarUso(titulos.length, j);
   } catch (e) {
     marcar("Filtro de títulos", e);
     for (const t of titulos) novedades.push({ ...t, motivo: "sin filtrar (el filtro falló)" });
