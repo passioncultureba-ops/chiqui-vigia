@@ -109,6 +109,9 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/talleres/omar-felippe-talleres-despido-fassi_0_znii3XVU59.html",
+   "https://www.ole.com.ar/racing/racing-mostaza-merlo-milito_0_fK5TcyvFil.html",
+   "https://www.ole.com.ar/talleres/omar-felippe-rompio-silencio-despido-talleres_3_DU3q09MyuC.html",
    "https://www.ole.com.ar/futbol-primera/talleres-otro-regreso-kudelka-principal-candidato-reemplazar-de-felippe_0_SydsBLksqn.html",
    "https://www.ole.com.ar/futbol-primera/pretemporada-2027-liga-profesional_0_TOOFnL1Uck.html",
    "https://www.ole.com.ar/rosario-central/aldo-pedro-poy-gol-cabeza-palomita-homenaje-rosario-central_0_mtfZ6VMab1.html",
@@ -432,6 +435,8 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/salud-y-bienestar/por-que-cristiano-ronaldo-no-toma-alcohol-que-le-hace-el-alcohol-al-rendimiento-y-la-recuperacion-muscular-op-id775752.html",
+   "https://www.tycsports.com/curiosidades/como-es-fort-lauderdale-la-ciudad-de-la-que-hablaron-messi-y-tevez-id775975.html",
    "https://www.tycsports.com/river-plate/eterno-amor-la-historia-detras-del-nuevo-himno-de-river-cancion-manseros-santiaguenos-id775957.html",
    "https://www.tycsports.com/gaming/la-charla-de-messi-con-davo-xeneize-en-la-despedida-de-tevez-id775973.html",
    "https://www.tycsports.com/federal-y-futbol-del-interior/de-nacho-fernandez-a-gondou-las-figuras-que-jugaron-un-partido-en-un-pueblo-de-2-mil-habitantes-id775969.html",
@@ -571,11 +576,10 @@
   ],
   "Solo Ascenso": [
    "235302",
+   "235301",
    "235300",
    "235299",
    "235297",
-   "235284",
-   "235301",
    "235298",
    "235296",
    "235295",
@@ -588,6 +592,7 @@
    "235287",
    "235286",
    "235285",
+   "235284",
    "235283",
    "235282",
    "235281",
@@ -632,56 +637,56 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T15:10:55.162Z"
+   "ultima_ok": "2026-12-21T15:20:48.982Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T15:10:55.162Z"
+   "ultima_ok": "2026-12-21T15:20:48.982Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T15:10:55.162Z"
+   "ultima_ok": "2026-12-21T15:20:48.982Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T15:10:55.162Z"
+   "ultima_ok": "2026-12-21T15:20:48.982Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T15:10:55.162Z"
+   "ultima_ok": "2026-12-21T15:20:48.982Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T15:10:55.162Z"
+   "ultima_ok": "2026-12-21T15:20:48.982Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-21T15:10:55.162Z"
+   "ultima_ok": "2026-12-21T15:20:48.982Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T15:10:55.162Z"
+   "ultima_ok": "2026-12-21T15:20:48.982Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T15:10:55.162Z"
+   "ultima_ok": "2026-12-21T15:20:48.982Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T15:10:55.162Z"
+   "ultima_ok": "2026-12-21T15:20:48.982Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T15:10:55.162Z"
+   "ultima_ok": "2026-12-21T15:20:48.982Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T15:10:55.162Z"
+   "ultima_ok": "2026-12-21T15:20:48.982Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T15:10:55.162Z"
+   "ultima_ok": "2026-12-21T15:20:48.982Z"
   }
  },
  "partidos": {
@@ -689,7 +694,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-21T15:10:55.162Z",
+ "ultima_corrida": "2026-12-21T15:20:48.982Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -700,11 +705,11 @@
    "costo_equivalente_usd": 0.0075
   },
   "21-12-2026": {
-   "llamadas": 29,
-   "titulos": 64,
-   "tokens_entrada": 145412,
-   "tokens_salida": 5275,
-   "costo_equivalente_usd": 0.028
+   "llamadas": 30,
+   "titulos": 69,
+   "tokens_entrada": 150584,
+   "tokens_salida": 5301,
+   "costo_equivalente_usd": 0.0289
   }
  }
 }
