@@ -106,6 +106,8 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/maradona/diegoarmandomaradona-carlitostevez-bombonera-rioferdinand_0_2GfaGdlxFx.html",
+   "https://www.ole.com.ar/boca-juniors/ovacion-bombonera-patrice-evra_3_YdJEzQ46Qr.html",
    "https://www.ole.com.ar/messi/lionelmessi-carlostevez-miami-seleccionargentina_0_DSX7gbf7UP.html",
    "https://www.ole.com.ar/futbol-primera/sorteos-liga-profesional-copa-argentina-dia-hora-tv-ver-equipos-participantes_0_vm2rTx94jV.html",
    "https://www.ole.com.ar/boca-juniors/todas-figuras-dijeron-presente-bombonera_3_oZHPxlykp1.html",
@@ -408,6 +410,7 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/primera-nacional/asi-quedo-el-mapa-de-la-primera-nacional-2027-tras-los-ascensos-y-descensos-id775950.html",
    "https://www.tycsports.com/river-plate/del-infierno-a-lo-mas-alto-los-10-pasos-de-ponzio-para-entrar-al-corazon-de-river-andres-burgo-op-id775947.html",
    "https://www.tycsports.com/boca-juniors/lionel-messi-carlos-tevez-charla-la-bombonera-vestuario-id775948.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/sorteo-liga-argentina-2027-formato-horario-y-donde-ver-en-vivo-id775472.html",
@@ -533,8 +536,8 @@
    "235300",
    "235299",
    "235297",
-   "235285",
    "235284",
+   "235283",
    "235298",
    "235296",
    "235295",
@@ -546,6 +549,7 @@
    "235288",
    "235287",
    "235286",
+   "235285",
    "235282",
    "235281",
    "235280",
@@ -553,7 +557,6 @@
    "235277",
    "235267",
    "235262",
-   "235261",
    "235258",
    "235291",
    "235278",
@@ -576,7 +579,7 @@
    "235214",
    "235232",
    "235142",
-   "235283",
+   "235261",
    "235265",
    "235264",
    "235263",
@@ -590,56 +593,56 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T12:01:25.753Z"
+   "ultima_ok": "2026-12-21T12:10:55.853Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T12:01:25.753Z"
+   "ultima_ok": "2026-12-21T12:10:55.853Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T12:01:25.753Z"
+   "ultima_ok": "2026-12-21T12:10:55.853Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T12:01:25.753Z"
+   "ultima_ok": "2026-12-21T12:10:55.853Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T12:01:25.753Z"
+   "ultima_ok": "2026-12-21T12:10:55.853Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T12:01:25.753Z"
+   "ultima_ok": "2026-12-21T12:10:55.853Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-21T12:01:25.753Z"
+   "ultima_ok": "2026-12-21T12:10:55.853Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T12:01:25.753Z"
+   "ultima_ok": "2026-12-21T12:10:55.853Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T12:01:25.753Z"
+   "ultima_ok": "2026-12-21T12:10:55.853Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T12:01:25.753Z"
+   "ultima_ok": "2026-12-21T12:10:55.853Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T12:01:25.753Z"
+   "ultima_ok": "2026-12-21T12:10:55.853Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T12:01:25.753Z"
+   "ultima_ok": "2026-12-21T12:10:55.853Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T12:01:25.753Z"
+   "ultima_ok": "2026-12-21T12:10:55.853Z"
   }
  },
  "partidos": {
@@ -647,7 +650,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-21T12:01:25.753Z",
+ "ultima_corrida": "2026-12-21T12:10:55.853Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -658,11 +661,11 @@
    "costo_equivalente_usd": 0.0075
   },
   "21-12-2026": {
-   "llamadas": 15,
-   "titulos": 22,
-   "tokens_entrada": 74709,
-   "tokens_salida": 2680,
-   "costo_equivalente_usd": 0.0143
+   "llamadas": 16,
+   "titulos": 25,
+   "tokens_entrada": 79749,
+   "tokens_salida": 2848,
+   "costo_equivalente_usd": 0.0153
   }
  }
 }
