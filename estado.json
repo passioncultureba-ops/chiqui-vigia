@@ -108,6 +108,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/boca-juniors/boca-despedida-carlos-tevez-bombonera-vidal-buffon-van-der-sar-rendidos_0_7GAUNbasVF.html",
    "https://www.ole.com.ar/boca-juniors/patrice-evra-bombonera-falta-jugar-domingos-estadio_3_q9mPDkeQPF.html",
    "https://www.ole.com.ar/boca-juniors/edwin-van-der-sar-luego-despedida-tevez-bombonera-21-anos-carrera-vivi_3_fuacLxUms3.html",
    "https://www.ole.com.ar/arsenal/fuerte-mensaje-julio-ricardo-grondona-ascenso-arsenal_3_5fUPUCt4Xd.html",
@@ -425,6 +426,9 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/al-angulo/fue-un-galactico-en-el-real-madrid-sono-con-jugar-en-boca-y-ahora-dirige-en-el-ascenso-de-brasil-id775605.html",
+   "https://www.tycsports.com/al-angulo/hizo-historia-en-los-pumas-es-referente-de-pucara-y-sera-el-nuevo-presidente-de-la-urba-id775772.html",
+   "https://www.tycsports.com/boca-juniors/despedida-tevez-boca-bombonera-van-der-sar-bonucci-id775965.html",
    "https://www.tycsports.com/gaming/guia-para-padres-como-convertir-bluey-en-una-fuente-de-aprendizaje-id775967.html",
    "https://www.tycsports.com/estados-unidos/nba/joel-embiid-en-el-ojo-de-la-tormenta-id775964.html",
    "https://www.tycsports.com/gaming/la-federacion-argentina-de-box-critico-a-parense-de-manos-ponen-en-riesgo-la-salud-id775960.html",
@@ -618,56 +622,56 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T14:21:21.803Z"
+   "ultima_ok": "2026-12-21T14:31:08.116Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T14:21:21.803Z"
+   "ultima_ok": "2026-12-21T14:31:08.116Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T14:21:21.803Z"
+   "ultima_ok": "2026-12-21T14:31:08.116Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T14:21:21.803Z"
+   "ultima_ok": "2026-12-21T14:31:08.116Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T14:21:21.803Z"
+   "ultima_ok": "2026-12-21T14:31:08.116Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T14:21:21.803Z"
+   "ultima_ok": "2026-12-21T14:31:08.116Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-21T14:21:21.803Z"
+   "ultima_ok": "2026-12-21T14:31:08.116Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T14:21:21.803Z"
+   "ultima_ok": "2026-12-21T14:31:08.116Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T14:21:21.803Z"
+   "ultima_ok": "2026-12-21T14:31:08.116Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T14:21:21.803Z"
+   "ultima_ok": "2026-12-21T14:31:08.116Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T14:21:21.803Z"
+   "ultima_ok": "2026-12-21T14:31:08.116Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T14:21:21.803Z"
+   "ultima_ok": "2026-12-21T14:31:08.116Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T14:21:21.803Z"
+   "ultima_ok": "2026-12-21T14:31:08.116Z"
   }
  },
  "partidos": {
@@ -675,7 +679,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-21T14:21:21.803Z",
+ "ultima_corrida": "2026-12-21T14:31:08.116Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -686,11 +690,11 @@
    "costo_equivalente_usd": 0.0075
   },
   "21-12-2026": {
-   "llamadas": 25,
-   "titulos": 50,
-   "tokens_entrada": 125111,
-   "tokens_salida": 4330,
-   "costo_equivalente_usd": 0.024
+   "llamadas": 26,
+   "titulos": 54,
+   "tokens_entrada": 130246,
+   "tokens_salida": 4560,
+   "costo_equivalente_usd": 0.025
   }
  }
 }
