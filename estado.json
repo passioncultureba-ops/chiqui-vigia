@@ -114,6 +114,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/river-plate/serrago-tiago-river-tigre-prestamo-volante_0_mfyYoKgHi0.html",
    "https://www.ole.com.ar/talleres/cristian-pavon-talleres-cordoba-kichan-anisacate-regreso-t_0_4cKvP136HX.html",
    "https://www.ole.com.ar/newells-old-boys/berizzo-presentacion-newells-queria-devolver-dio_3_WXhOdjLQAw.html",
    "https://www.ole.com.ar/banfield/matiasmariotto-chacarita-banfield-fifa-taladro-nestordipierro-santiagodaniele-funebrero-transferencia-cheques-contrato-inhibicion_0_6z80csYvYn.html",
@@ -493,6 +494,7 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/premier-league/mal-rencuentro-dibu-martinez-con-aston-villa-abucheos-goles-y-derrota-id776034.html",
    "https://www.tycsports.com/gaming/como-se-verian-bluey-y-bingo-si-fueran-personajes-de-las-guerreras-k-pop-id776002.html",
    "https://www.tycsports.com/boca-juniors/boca-pregunto-ignacio-ovando-rosario-central-se-nego-venderlo-id776028.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/hernan-galindez-huracan-futuro-arquero-id776027.html",
@@ -745,57 +747,57 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T22:41:21.813Z"
+   "ultima_ok": "2026-12-21T22:50:51.987Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T22:41:21.813Z"
+   "ultima_ok": "2026-12-21T22:50:51.987Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T22:41:21.813Z"
+   "ultima_ok": "2026-12-21T22:50:51.987Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T22:41:21.813Z"
+   "ultima_ok": "2026-12-21T22:50:51.987Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T22:41:21.813Z"
+   "ultima_ok": "2026-12-21T22:50:51.987Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T22:41:21.813Z"
+   "ultima_ok": "2026-12-21T22:50:51.987Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-21T22:41:21.813Z"
+   "ultima_ok": "2026-12-21T22:50:51.987Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T22:41:21.813Z"
+   "ultima_ok": "2026-12-21T22:50:51.987Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T22:41:21.813Z",
+   "ultima_ok": "2026-12-21T22:50:51.987Z",
    "ultima_falla": "2026-12-21T19:40:54.617Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T22:41:21.813Z"
+   "ultima_ok": "2026-12-21T22:50:51.987Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T22:41:21.813Z"
+   "ultima_ok": "2026-12-21T22:50:51.987Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T22:41:21.813Z"
+   "ultima_ok": "2026-12-21T22:50:51.987Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T22:41:21.813Z"
+   "ultima_ok": "2026-12-21T22:50:51.987Z"
   }
  },
  "partidos": {
@@ -803,7 +805,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-21T22:41:21.813Z",
+ "ultima_corrida": "2026-12-21T22:50:51.987Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -814,11 +816,11 @@
    "costo_equivalente_usd": 0.0075
   },
   "21-12-2026": {
-   "llamadas": 70,
-   "titulos": 177,
-   "tokens_entrada": 351927,
-   "tokens_salida": 12990,
-   "costo_equivalente_usd": 0.0681
+   "llamadas": 71,
+   "titulos": 179,
+   "tokens_entrada": 356920,
+   "tokens_salida": 13132,
+   "costo_equivalente_usd": 0.069
   }
  }
 }
