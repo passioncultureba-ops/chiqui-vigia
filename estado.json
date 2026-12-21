@@ -557,8 +557,8 @@
    "235164",
    "235181",
    "235151",
-   "235209",
    "235253",
+   "235209",
    "235214",
    "235232",
    "235142",
@@ -574,52 +574,52 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:31:10.448Z"
+   "ultima_ok": "2026-12-21T04:40:47.611Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:31:10.448Z"
+   "ultima_ok": "2026-12-21T04:40:47.611Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:31:10.448Z"
+   "ultima_ok": "2026-12-21T04:40:47.611Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:31:10.448Z"
+   "ultima_ok": "2026-12-21T04:40:47.611Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:31:10.448Z"
+   "ultima_ok": "2026-12-21T04:40:47.611Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:31:10.448Z"
+   "ultima_ok": "2026-12-21T04:40:47.611Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-21T04:31:10.448Z"
+   "ultima_ok": "2026-12-21T04:40:47.611Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:31:10.448Z"
+   "ultima_ok": "2026-12-21T04:40:47.611Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:31:10.448Z"
+   "ultima_ok": "2026-12-21T04:40:47.611Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:31:10.448Z"
+   "ultima_ok": "2026-12-21T04:40:47.611Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:31:10.448Z"
+   "ultima_ok": "2026-12-21T04:40:47.611Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:31:10.448Z"
+   "ultima_ok": "2026-12-21T04:40:47.611Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
@@ -631,7 +631,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-21T04:31:10.448Z",
+ "ultima_corrida": "2026-12-21T04:40:47.611Z",
  "aviso_pendiente": [
   {
    "fuente": "AFA Noticias",
