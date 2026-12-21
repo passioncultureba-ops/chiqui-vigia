@@ -233,10 +233,22 @@ for (const [nombre, leer] of Object.entries(FUENTES)) {
 }
 filtrar(titulosParaFiltrar);
 estado.ultima_corrida = ahora.toISOString();
-fs.writeFileSync(RUTA_ESTADO, JSON.stringify(estado, null, 1));
 if (novedades.length) {
   const cola = fs.existsSync(RUTA_COLA) ? JSON.parse(fs.readFileSync(RUTA_COLA, "utf8")) : [];
   fs.writeFileSync(RUTA_COLA, JSON.stringify([...novedades.map((n) => ({ ...n, visto: ahora.toISOString() })), ...cola].slice(0, 300), null, 1));
   console.log(`\n${novedades.length} novedades:`); for (const n of novedades) console.log(" -", n.fuente, "|", n.titulo, "|", n.motivo);
-  await avisar(novedades);
 } else console.log("\nsin novedades");
+// Horario de descanso de Mariano (23 a 7, hora argentina): el aviso de prueba se guarda y sale a las 7.
+// (La regla fina de la noche la aplica Chiqui; el mensaje de prueba de --hola sale siempre.)
+const horaAR = +new Intl.DateTimeFormat("en-GB", { timeZone: "America/Argentina/Buenos_Aires", hour: "2-digit", hourCycle: "h23" }).format(ahora);
+const noche = horaAR >= 23 || horaAR < 7;
+estado.aviso_pendiente ??= [];
+if (noche && !flag("--hola")) {
+  estado.aviso_pendiente = [...estado.aviso_pendiente, ...novedades].slice(-100);
+  if (novedades.length) console.log("(es de noche: el aviso queda guardado para las 7)");
+} else {
+  const lista = [...estado.aviso_pendiente, ...novedades];
+  if (lista.length) await avisar(lista);
+  estado.aviso_pendiente = [];
+}
+fs.writeFileSync(RUTA_ESTADO, JSON.stringify(estado, null, 1));
