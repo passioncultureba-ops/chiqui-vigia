@@ -521,6 +521,7 @@
    "235285",
    "235284",
    "235283",
+   "235298",
    "235296",
    "235295",
    "235293",
@@ -536,7 +537,6 @@
    "235279",
    "235278",
    "235277",
-   "235272",
    "235267",
    "235262",
    "235261",
@@ -546,13 +546,13 @@
    "235275",
    "235274",
    "235273",
+   "235272",
    "235271",
    "235270",
    "235269",
    "235268",
    "235266",
    "235265",
-   "235264",
    "235146",
    "235164",
    "235181",
@@ -562,6 +562,7 @@
    "235214",
    "235232",
    "235142",
+   "235264",
    "235263",
    "235259",
    "235260",
@@ -573,56 +574,56 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:21:04.619Z"
+   "ultima_ok": "2026-12-21T04:31:10.448Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:21:04.619Z"
+   "ultima_ok": "2026-12-21T04:31:10.448Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:21:04.619Z"
+   "ultima_ok": "2026-12-21T04:31:10.448Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:21:04.619Z"
+   "ultima_ok": "2026-12-21T04:31:10.448Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:21:04.619Z"
+   "ultima_ok": "2026-12-21T04:31:10.448Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:21:04.619Z"
+   "ultima_ok": "2026-12-21T04:31:10.448Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-21T04:21:04.619Z"
+   "ultima_ok": "2026-12-21T04:31:10.448Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:21:04.619Z"
+   "ultima_ok": "2026-12-21T04:31:10.448Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:21:04.619Z"
+   "ultima_ok": "2026-12-21T04:31:10.448Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:21:04.619Z"
+   "ultima_ok": "2026-12-21T04:31:10.448Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:21:04.619Z"
+   "ultima_ok": "2026-12-21T04:31:10.448Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:21:04.619Z"
+   "ultima_ok": "2026-12-21T04:31:10.448Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:21:04.619Z"
+   "ultima_ok": "2026-12-21T04:31:10.448Z"
   }
  },
  "partidos": {
@@ -630,7 +631,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-21T04:21:04.619Z",
+ "ultima_corrida": "2026-12-21T04:31:10.448Z",
  "aviso_pendiente": [
   {
    "fuente": "AFA Noticias",
@@ -645,6 +646,13 @@
    "titulo": "Messi y Colapinto, Juntos en La Bombonera",
    "url": "https://www.ole.com.ar/boca-juniors/messi-colapinto-juntos-bombonera_3_JZAACbAq2V.html",
    "motivo": "el filtro tiene dudas"
+  },
+  {
+   "fuente": "Solo Ascenso",
+   "tipo": "medio",
+   "titulo": "altos hornos zapla gano la final y regreso al federal a",
+   "url": "https://www.soloascenso.com.ar/notas/altos-hornos-zapla/altos-hornos-zapla-gano-la-final-y-regreso-al-federal-a/235298",
+   "motivo": "el filtro tiene dudas"
   }
  ],
  "uso_filtro": {
@@ -656,11 +664,11 @@
    "costo_equivalente_usd": 0.0075
   },
   "21-12-2026": {
-   "llamadas": 5,
-   "titulos": 5,
-   "tokens_entrada": 24787,
-   "tokens_salida": 298,
-   "costo_equivalente_usd": 0.0045
+   "llamadas": 6,
+   "titulos": 6,
+   "tokens_entrada": 29740,
+   "tokens_salida": 395,
+   "costo_equivalente_usd": 0.0054
   }
  }
 }
