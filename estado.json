@@ -571,52 +571,52 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T03:31:41.487Z"
+   "ultima_ok": "2026-12-21T03:40:48.892Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T03:31:41.487Z"
+   "ultima_ok": "2026-12-21T03:40:48.892Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T03:31:41.487Z"
+   "ultima_ok": "2026-12-21T03:40:48.892Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T03:31:41.487Z"
+   "ultima_ok": "2026-12-21T03:40:48.892Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T03:31:41.487Z"
+   "ultima_ok": "2026-12-21T03:40:48.892Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T03:31:41.487Z"
+   "ultima_ok": "2026-12-21T03:40:48.892Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-21T03:31:41.487Z"
+   "ultima_ok": "2026-12-21T03:40:48.892Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T03:31:41.487Z"
+   "ultima_ok": "2026-12-21T03:40:48.892Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T03:31:41.487Z"
+   "ultima_ok": "2026-12-21T03:40:48.892Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T03:31:41.487Z"
+   "ultima_ok": "2026-12-21T03:40:48.892Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T03:31:41.487Z"
+   "ultima_ok": "2026-12-21T03:40:48.892Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T03:31:41.487Z"
+   "ultima_ok": "2026-12-21T03:40:48.892Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
@@ -628,7 +628,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-21T03:31:41.487Z",
+ "ultima_corrida": "2026-12-21T03:40:48.892Z",
  "aviso_pendiente": [
   {
    "fuente": "AFA Noticias",
