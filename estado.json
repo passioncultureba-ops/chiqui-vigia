@@ -45,8 +45,8 @@
    "https://assets1.afa.com.ar/2025/LEA-2026/OCTUBRE/Boletin-6958-Biss.pdf"
   ],
   "AFA Noticias": [
+   "se-jugaron-las-cuatro-finales-por-el-ascenso",
    "arsenal-ascendio-a-la-primera-nacional",
-   "se-juegan-las-cuatro-finales-por-el-ascenso",
    "se-acuerdan-cuando-una-multitud-impresionante-y-sin-precedentes-recibio-a-los-campeones-del-mundo-como-olvidarlo",
    "ituzaingo-supero-6-3-a-somra-y-jugara-el-torneo-2027-en-primera-division",
    "primera-b-arsenal-y-camioneros-definen-el-ascenso",
@@ -57,6 +57,7 @@
    "entrega-de-premios-para-las-categorias-formativas-del-futsal-2026",
    "hace-35-anos-ricardo-bochini-tuvo-su-noche-de-despedida",
    "primera-nacional-deportivo-madryn-y-colon-sentencian-el-segundo-ascenso",
+   "se-juegan-las-cuatro-finales-por-el-ascenso",
    "18-de-diciembre-de-2022-cuatro-anos-de-una-alegria-que-sigue-intacta",
    "a-cuatro-anos-de-la-consagracion-en-qatar-2022-el-camino-de-la-seleccion-argentina-hacia-la-tercera-estrella"
   ],
@@ -574,56 +575,56 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:40:47.611Z"
+   "ultima_ok": "2026-12-21T04:50:56.996Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:40:47.611Z"
+   "ultima_ok": "2026-12-21T04:50:56.996Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:40:47.611Z"
+   "ultima_ok": "2026-12-21T04:50:56.996Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:40:47.611Z"
+   "ultima_ok": "2026-12-21T04:50:56.996Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:40:47.611Z"
+   "ultima_ok": "2026-12-21T04:50:56.996Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:40:47.611Z"
+   "ultima_ok": "2026-12-21T04:50:56.996Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-21T04:40:47.611Z"
+   "ultima_ok": "2026-12-21T04:50:56.996Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:40:47.611Z"
+   "ultima_ok": "2026-12-21T04:50:56.996Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:40:47.611Z"
+   "ultima_ok": "2026-12-21T04:50:56.996Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:40:47.611Z"
+   "ultima_ok": "2026-12-21T04:50:56.996Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:40:47.611Z"
+   "ultima_ok": "2026-12-21T04:50:56.996Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:40:47.611Z"
+   "ultima_ok": "2026-12-21T04:50:56.996Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:31:10.448Z"
+   "ultima_ok": "2026-12-21T04:50:56.996Z"
   }
  },
  "partidos": {
@@ -631,7 +632,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-21T04:40:47.611Z",
+ "ultima_corrida": "2026-12-21T04:50:56.996Z",
  "aviso_pendiente": [
   {
    "fuente": "AFA Noticias",
@@ -653,6 +654,13 @@
    "titulo": "altos hornos zapla gano la final y regreso al federal a",
    "url": "https://www.soloascenso.com.ar/notas/altos-hornos-zapla/altos-hornos-zapla-gano-la-final-y-regreso-al-federal-a/235298",
    "motivo": "el filtro tiene dudas"
+  },
+  {
+   "fuente": "AFA Noticias",
+   "tipo": "oficial",
+   "titulo": "se jugaron las cuatro finales por el ascenso",
+   "url": "https://www.afa.com.ar/es/posts/se-jugaron-las-cuatro-finales-por-el-ascenso",
+   "motivo": "el filtro tiene dudas"
   }
  ],
  "uso_filtro": {
@@ -664,11 +672,11 @@
    "costo_equivalente_usd": 0.0075
   },
   "21-12-2026": {
-   "llamadas": 6,
-   "titulos": 6,
-   "tokens_entrada": 29740,
-   "tokens_salida": 395,
-   "costo_equivalente_usd": 0.0054
+   "llamadas": 7,
+   "titulos": 7,
+   "tokens_entrada": 34688,
+   "tokens_salida": 540,
+   "costo_equivalente_usd": 0.0063
   }
  }
 }
