@@ -576,52 +576,52 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T09:50:52.071Z"
+   "ultima_ok": "2026-12-21T10:01:55.931Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T09:50:52.071Z"
+   "ultima_ok": "2026-12-21T10:01:55.931Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T09:50:52.071Z"
+   "ultima_ok": "2026-12-21T10:01:55.931Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T09:50:52.071Z"
+   "ultima_ok": "2026-12-21T10:01:55.931Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T09:50:52.071Z"
+   "ultima_ok": "2026-12-21T10:01:55.931Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T09:50:52.071Z"
+   "ultima_ok": "2026-12-21T10:01:55.931Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-21T09:50:52.071Z"
+   "ultima_ok": "2026-12-21T10:01:55.931Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T09:50:52.071Z"
+   "ultima_ok": "2026-12-21T10:01:55.931Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T09:50:52.071Z"
+   "ultima_ok": "2026-12-21T10:01:55.931Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T09:50:52.071Z"
+   "ultima_ok": "2026-12-21T10:01:55.931Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T09:50:52.071Z"
+   "ultima_ok": "2026-12-21T10:01:55.931Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T09:50:52.071Z"
+   "ultima_ok": "2026-12-21T10:01:55.931Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
@@ -633,44 +633,8 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-21T09:50:52.071Z",
- "aviso_pendiente": [
-  {
-   "fuente": "AFA Noticias",
-   "tipo": "oficial",
-   "titulo": "se juegan las cuatro finales por el ascenso",
-   "url": "https://www.afa.com.ar/es/posts/se-juegan-las-cuatro-finales-por-el-ascenso",
-   "motivo": "el filtro tiene dudas"
-  },
-  {
-   "fuente": "Olé",
-   "tipo": "medio",
-   "titulo": "Messi y Colapinto, Juntos en La Bombonera",
-   "url": "https://www.ole.com.ar/boca-juniors/messi-colapinto-juntos-bombonera_3_JZAACbAq2V.html",
-   "motivo": "el filtro tiene dudas"
-  },
-  {
-   "fuente": "Solo Ascenso",
-   "tipo": "medio",
-   "titulo": "altos hornos zapla gano la final y regreso al federal a",
-   "url": "https://www.soloascenso.com.ar/notas/altos-hornos-zapla/altos-hornos-zapla-gano-la-final-y-regreso-al-federal-a/235298",
-   "motivo": "el filtro tiene dudas"
-  },
-  {
-   "fuente": "AFA Noticias",
-   "tipo": "oficial",
-   "titulo": "se jugaron las cuatro finales por el ascenso",
-   "url": "https://www.afa.com.ar/es/posts/se-jugaron-las-cuatro-finales-por-el-ascenso",
-   "motivo": "el filtro tiene dudas"
-  },
-  {
-   "fuente": "Olé",
-   "tipo": "medio",
-   "titulo": "Sorteos de la Liga Profesional y de la Copa Argentina: día, horario y todos los participantes",
-   "url": "https://www.ole.com.ar/futbol-primera/sorteos-liga-profesional-copa-argentina-dia-hora-tv-ver-equipos-participantes_0_vm2rTx94jV.html",
-   "motivo": "el filtro dice que trae programación"
-  }
- ],
+ "ultima_corrida": "2026-12-21T10:01:55.931Z",
+ "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
    "llamadas": 7,
