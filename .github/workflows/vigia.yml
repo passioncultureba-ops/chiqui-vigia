@@ -40,11 +40,17 @@ jobs:
         run: node vigia.mjs ${{ inputs.hola && '--hola' || '' }}
       - name: Guardar la memoria si cambió
         run: |
-          git add estado.json cola.json 2>/dev/null || git add estado.json
+          # La memoria de esta vuelta es la más nueva: se guarda encima de la última versión del repo.
+          cp estado.json /tmp/estado.json
+          if [ -f cola.json ]; then cp cola.json /tmp/cola.json; fi
+          git fetch -q origin main
+          git reset -q --hard origin/main
+          cp /tmp/estado.json estado.json
+          if [ -f /tmp/cola.json ]; then cp /tmp/cola.json cola.json; git add cola.json; fi
+          git add estado.json
           if ! git diff --cached --quiet; then
             git config user.name "vigia"
             git config user.email "vigia@users.noreply.github.com"
             git commit -q -m "vigia: memoria"
-            git pull -q --rebase origin main
             git push -q origin HEAD:main
           fi
