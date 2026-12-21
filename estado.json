@@ -106,6 +106,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/futbol-primera/sorteos-liga-profesional-copa-argentina-dia-hora-tv-ver-equipos-participantes_0_vm2rTx94jV.html",
    "https://www.ole.com.ar/boca-juniors/todas-figuras-dijeron-presente-bombonera_3_oZHPxlykp1.html",
    "https://www.ole.com.ar/boca-juniors/palabras-tevez-maradona_3_P2EHgGEDDz.html",
    "https://www.ole.com.ar/boca-juniors/video-emotivo-especial-tevez-maradona-presente-bombonera_3_SVpj2ivNuj.html",
@@ -575,56 +576,56 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T08:20:52.583Z"
+   "ultima_ok": "2026-12-21T08:31:20.809Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T08:20:52.583Z"
+   "ultima_ok": "2026-12-21T08:31:20.809Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T08:20:52.583Z"
+   "ultima_ok": "2026-12-21T08:31:20.809Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T08:20:52.583Z"
+   "ultima_ok": "2026-12-21T08:31:20.809Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T08:20:52.583Z"
+   "ultima_ok": "2026-12-21T08:31:20.809Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T08:20:52.583Z"
+   "ultima_ok": "2026-12-21T08:31:20.809Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-21T08:20:52.583Z"
+   "ultima_ok": "2026-12-21T08:31:20.809Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T08:20:52.583Z"
+   "ultima_ok": "2026-12-21T08:31:20.809Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T08:20:52.583Z"
+   "ultima_ok": "2026-12-21T08:31:20.809Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T08:20:52.583Z"
+   "ultima_ok": "2026-12-21T08:31:20.809Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T08:20:52.583Z"
+   "ultima_ok": "2026-12-21T08:31:20.809Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T08:20:52.583Z"
+   "ultima_ok": "2026-12-21T08:31:20.809Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T04:50:56.996Z"
+   "ultima_ok": "2026-12-21T08:31:20.809Z"
   }
  },
  "partidos": {
@@ -632,7 +633,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-21T08:20:52.583Z",
+ "ultima_corrida": "2026-12-21T08:31:20.809Z",
  "aviso_pendiente": [
   {
    "fuente": "AFA Noticias",
@@ -661,6 +662,13 @@
    "titulo": "se jugaron las cuatro finales por el ascenso",
    "url": "https://www.afa.com.ar/es/posts/se-jugaron-las-cuatro-finales-por-el-ascenso",
    "motivo": "el filtro tiene dudas"
+  },
+  {
+   "fuente": "Olé",
+   "tipo": "medio",
+   "titulo": "Sorteos de la Liga Profesional y de la Copa Argentina: día, horario y todos los participantes",
+   "url": "https://www.ole.com.ar/futbol-primera/sorteos-liga-profesional-copa-argentina-dia-hora-tv-ver-equipos-participantes_0_vm2rTx94jV.html",
+   "motivo": "el filtro dice que trae programación"
   }
  ],
  "uso_filtro": {
@@ -672,11 +680,11 @@
    "costo_equivalente_usd": 0.0075
   },
   "21-12-2026": {
-   "llamadas": 7,
-   "titulos": 7,
-   "tokens_entrada": 34688,
-   "tokens_salida": 540,
-   "costo_equivalente_usd": 0.0063
+   "llamadas": 8,
+   "titulos": 8,
+   "tokens_entrada": 39648,
+   "tokens_salida": 903,
+   "costo_equivalente_usd": 0.0073
   }
  }
 }
