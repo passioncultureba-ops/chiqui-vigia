@@ -105,6 +105,9 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/boca-juniors/goles-partido-despedida-tevez_3_a6Y5P9cFbV.html",
+   "https://www.ole.com.ar/boca-juniors/messi-colapinto-juntos-bombonera_3_JZAACbAq2V.html",
+   "https://www.ole.com.ar/boca-juniors/tevez-recuerdo-maradona_3_wf4392k2Ye.html",
    "https://www.ole.com.ar/boca-juniors/mona-enseno-pasito-bianchi_3_9UE2T2wcuQ.html",
    "https://www.ole.com.ar/boca-juniors/golazo-leo-messi-despedida-carlos-tevez_3_FlrrUmrtni.html",
    "https://www.ole.com.ar/boca-juniors/tevez-mona-jimenez-juntos-bombonera_3_9TmLOkzMao.html",
@@ -561,56 +564,56 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T02:20:51.760Z"
+   "ultima_ok": "2026-12-21T02:31:13.690Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T02:20:51.760Z"
+   "ultima_ok": "2026-12-21T02:31:13.690Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T02:20:51.760Z"
+   "ultima_ok": "2026-12-21T02:31:13.690Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T02:20:51.760Z"
+   "ultima_ok": "2026-12-21T02:31:13.690Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T02:20:51.760Z"
+   "ultima_ok": "2026-12-21T02:31:13.690Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T02:20:51.760Z"
+   "ultima_ok": "2026-12-21T02:31:13.690Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-21T02:20:51.760Z"
+   "ultima_ok": "2026-12-21T02:31:13.690Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T02:20:51.760Z"
+   "ultima_ok": "2026-12-21T02:31:13.690Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T02:20:51.760Z"
+   "ultima_ok": "2026-12-21T02:31:13.690Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T02:20:51.760Z"
+   "ultima_ok": "2026-12-21T02:31:13.690Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T02:20:51.760Z"
+   "ultima_ok": "2026-12-21T02:31:13.690Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T02:20:51.760Z"
+   "ultima_ok": "2026-12-21T02:31:13.690Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T02:20:51.760Z"
+   "ultima_ok": "2026-12-21T02:31:13.690Z"
   }
  },
  "partidos": {
@@ -618,7 +621,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-21T02:20:51.760Z",
+ "ultima_corrida": "2026-12-21T02:31:13.690Z",
  "aviso_pendiente": [
   {
    "fuente": "AFA Noticias",
@@ -626,15 +629,22 @@
    "titulo": "se juegan las cuatro finales por el ascenso",
    "url": "https://www.afa.com.ar/es/posts/se-juegan-las-cuatro-finales-por-el-ascenso",
    "motivo": "el filtro tiene dudas"
+  },
+  {
+   "fuente": "Olé",
+   "tipo": "medio",
+   "titulo": "Messi y Colapinto, Juntos en La Bombonera",
+   "url": "https://www.ole.com.ar/boca-juniors/messi-colapinto-juntos-bombonera_3_JZAACbAq2V.html",
+   "motivo": "el filtro tiene dudas"
   }
  ],
  "uso_filtro": {
   "20-12-2026": {
-   "llamadas": 4,
-   "titulos": 57,
-   "tokens_entrada": 21598,
-   "tokens_salida": 1494,
-   "costo_equivalente_usd": 0.0046
+   "llamadas": 5,
+   "titulos": 60,
+   "tokens_entrada": 26597,
+   "tokens_salida": 1932,
+   "costo_equivalente_usd": 0.0057
   }
  }
 }
