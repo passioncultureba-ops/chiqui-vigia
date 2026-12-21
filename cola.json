@@ -1,5 +1,21 @@
 [
  {
+  "fuente": "AFA Noticias",
+  "tipo": "oficial",
+  "titulo": "la agenda de la afa",
+  "url": "https://www.afa.com.ar/es/posts/la-agenda-de-la-afa",
+  "motivo": "el filtro tiene dudas",
+  "visto": "2026-12-21T21:01:34.084Z"
+ },
+ {
+  "fuente": "AFA Noticias",
+  "tipo": "oficial",
+  "titulo": "este martes se realizara el sorteo de la decimoquinta edicion de la copa argentina",
+  "url": "https://www.afa.com.ar/es/posts/este-martes-se-realizara-el-sorteo-de-la-decimoquinta-edicion-de-la-copa-argentina",
+  "motivo": "el filtro dice que trae programación",
+  "visto": "2026-12-21T21:01:34.084Z"
+ },
+ {
   "fuente": "TyC Sports",
   "tipo": "medio",
   "titulo": "Formato y bombos del Sorteo Liga Argentina 2027",
