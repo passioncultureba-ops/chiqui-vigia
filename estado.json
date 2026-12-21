@@ -109,6 +109,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/estudiantes/agustin-alayes-estudiantes-plata-dijo-continuidad-cacique-medina-refuerzos-figuras-eros-mancuso-pucho-castro-dijo_0_oz6Buo6xSJ.html",
    "https://www.ole.com.ar/racing/racing-pretemporada-ezeiza-plantel-milito_0_C2DYHdITFq.html",
    "https://www.ole.com.ar/independiente/federicomancuello-independiente-carlosmatheu-gustavoalvarez_0_vlFD7Mvt0n.html",
    "https://www.ole.com.ar/river-plate/river-stefano-di-carlo-entrevista-frases-consagracion-trofeo-campeones_0_3CsC128zh0.html",
@@ -443,6 +444,7 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/gaming/guia-para-padres-como-convertir-el-payaso-plim-plim-en-una-fuente-de-aprendizaje-id775993.html",
    "https://www.tycsports.com/espana/la-liga/vinicius-viajo-a-brasil-tras-un-ano-dificil-en-real-madrid-una-semana-en-paz-id775992.html",
    "https://www.tycsports.com/racing-club/racing-entreno-por-primera-vez-en-su-nuevo-predio-de-ezeiza-de-los-mejores-equipados-de-la-region-id775990.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/bombas-de-felippe-despedido-talleres-quiero-creer-que-no-fue-decision-de-andujar-id775987.html",
@@ -653,56 +655,56 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T17:01:29.042Z"
+   "ultima_ok": "2026-12-21T17:10:52.220Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T17:01:29.042Z"
+   "ultima_ok": "2026-12-21T17:10:52.220Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T17:01:29.042Z"
+   "ultima_ok": "2026-12-21T17:10:52.220Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T17:01:29.042Z"
+   "ultima_ok": "2026-12-21T17:10:52.220Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T17:01:29.042Z"
+   "ultima_ok": "2026-12-21T17:10:52.220Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T17:01:29.042Z"
+   "ultima_ok": "2026-12-21T17:10:52.220Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-21T17:01:29.042Z"
+   "ultima_ok": "2026-12-21T17:10:52.220Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T17:01:29.042Z"
+   "ultima_ok": "2026-12-21T17:10:52.220Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T17:01:29.042Z"
+   "ultima_ok": "2026-12-21T17:10:52.220Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T17:01:29.042Z"
+   "ultima_ok": "2026-12-21T17:10:52.220Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T17:01:29.042Z"
+   "ultima_ok": "2026-12-21T17:10:52.220Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T17:01:29.042Z"
+   "ultima_ok": "2026-12-21T17:10:52.220Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T17:01:29.042Z"
+   "ultima_ok": "2026-12-21T17:10:52.220Z"
   }
  },
  "partidos": {
@@ -710,7 +712,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-21T17:01:29.042Z",
+ "ultima_corrida": "2026-12-21T17:10:52.220Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -721,11 +723,11 @@
    "costo_equivalente_usd": 0.0075
   },
   "21-12-2026": {
-   "llamadas": 38,
-   "titulos": 85,
-   "tokens_entrada": 190627,
-   "tokens_salida": 6527,
-   "costo_equivalente_usd": 0.0366
+   "llamadas": 39,
+   "titulos": 87,
+   "tokens_entrada": 195656,
+   "tokens_salida": 6538,
+   "costo_equivalente_usd": 0.0375
   }
  }
 }
