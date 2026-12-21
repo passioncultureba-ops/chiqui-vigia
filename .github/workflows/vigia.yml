@@ -1,9 +1,10 @@
 # Vigía de Chiqui Tapia. Programa común (vigia.mjs); la única IA es el filtro de títulos con Claude Haiku.
-# Vive en un repo público para que los minutos de GitHub sean gratis. Corre cada 10 minutos (GitHub a veces lo atrasa).
+# Vive en un repo público para que los minutos de GitHub sean gratis. Lo arranca cada 10 minutos cron-job.org; el horario de GitHub queda de respaldo.
 # Secretos del repositorio (se cargan en GitHub, nunca en archivos):
-#   CLAUDE_CODE_OAUTH_TOKEN  clave del plan de Claude de Mariano, para el filtro de títulos
+#   CLAUDE_CODE_OAUTH_TOKEN  clave del plan de Claude, para el filtro de títulos
 #   TELEGRAM_BOT_TOKEN       clave del bot de prueba
-#   TELEGRAM_CHAT_ID         chats privados de Mariano y Passion Culture, separados por coma
+#   TELEGRAM_CHAT_ID         chats privados autorizados, separados por coma
+#   PUENTE_URL, VIGIA_SECRET puerta del puente que despierta a Chiqui. Si faltan, el vigía avisa directo por Telegram (modo prueba)
 name: vigia
 on:
   workflow_dispatch:
@@ -37,6 +38,8 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PUENTE_URL: ${{ secrets.PUENTE_URL }}
+          VIGIA_SECRET: ${{ secrets.VIGIA_SECRET }}
         run: node vigia.mjs ${{ inputs.hola && '--hola' || '' }}
       - name: Guardar la memoria si cambió
         run: |

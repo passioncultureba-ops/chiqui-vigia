@@ -224,13 +224,13 @@ function marcar(fuente, error) {
   }
 }
 
-// ---------- aviso de prueba por Telegram ----------
+// ---------- aviso directo por Telegram (sin Chiqui, o cuando Chiqui no pudo arrancar) ----------
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-async function avisar(lista) {
+async function avisar(lista, titulo = `👀 <b>Vigía (prueba)</b> · ${hora(ahora)}\nEsto despertaría a Chiqui:\n`) {
   const { TELEGRAM_BOT_TOKEN: tok, TELEGRAM_CHAT_ID: chat } = process.env;
   if (flag("--sin-aviso") || !tok || !chat) { console.log("(aviso apagado)"); return; }
   const lineas = lista.map((n) => `• <b>${esc(n.fuente)}</b>: ${n.url ? `<a href="${esc(n.url)}">${esc(n.titulo)}</a>` : esc(n.titulo)}\n   <i>${esc(n.motivo)}</i>`);
-  const partes = []; let actual = `👀 <b>Vigía (prueba)</b> · ${hora(ahora)}\nEsto despertaría a Chiqui:\n`;
+  const partes = []; let actual = titulo;
   for (const l of lineas) { if ((actual + l).length > 3800) { partes.push(actual); actual = ""; } actual += "\n" + l; }
   partes.push(actual);
   // TELEGRAM_CHAT_ID puede traer varios chats separados por coma: le llega a los que iniciaron el bot.
@@ -238,6 +238,14 @@ async function avisar(lista) {
     const r = await fetch(`https://api.telegram.org/bot${tok}/sendMessage`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ chat_id: id, text: texto, parse_mode: "HTML", disable_web_page_preview: true }) });
     if (!r.ok) { console.log("Telegram respondió", r.status, "a uno de los chats"); break; }
   }
+}
+
+async function despertarChiqui(lista) {
+  try {
+    const r = await fetch(process.env.PUENTE_URL, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + process.env.VIGIA_SECRET }, body: JSON.stringify({ novedades: lista }), signal: AbortSignal.timeout(30000) });
+    console.log(r.ok ? "Chiqui despierto" : "Chiqui no arrancó: HTTP " + r.status);
+    return r.ok;
+  } catch (e) { console.log("Chiqui no arrancó:", e.message); return false; }
 }
 
 // ---------- corrida ----------
@@ -253,12 +261,22 @@ if (novedades.length) {
   fs.writeFileSync(RUTA_COLA, JSON.stringify([...novedades.map((n) => ({ ...n, visto: ahora.toISOString() })), ...cola].slice(0, 300), null, 1));
   console.log(`\n${novedades.length} novedades:`); for (const n of novedades) console.log(" -", n.fuente, "|", n.titulo, "|", n.motivo);
 } else console.log("\nsin novedades");
-// Horario de descanso de Mariano (23 a 7, hora argentina): el aviso de prueba se guarda y sale a las 7.
+// Horario de descanso (23 a 7, hora argentina): el aviso de prueba se guarda y sale a las 7.
 // (La regla fina de la noche la aplica Chiqui; el mensaje de prueba de --hola sale siempre.)
 const horaAR = +new Intl.DateTimeFormat("en-GB", { timeZone: "America/Argentina/Buenos_Aires", hour: "2-digit", hourCycle: "h23" }).format(ahora);
 const noche = horaAR >= 23 || horaAR < 7;
 estado.aviso_pendiente ??= [];
-if (noche && !flag("--hola")) {
+const { PUENTE_URL, VIGIA_SECRET } = process.env;
+if (PUENTE_URL && VIGIA_SECRET && !flag("--sin-aviso") && !flag("--hola")) {
+  // Con Chiqui conectado: de día lo despierta cualquier novedad; de noche, solo lo oficial (él decide si es para mañana).
+  // Lo demás queda en cola.json y Chiqui lo ve en el resumen de las 8. Las fuentes caídas van solo en los resúmenes.
+  const lista = [...estado.aviso_pendiente, ...novedades].filter((n) => n.tipo !== "falla" && n.tipo !== "prueba" && (!noche || n.tipo === "oficial"));
+  estado.aviso_pendiente = [];
+  if (lista.length && !(await despertarChiqui(lista))) {
+    if (noche) estado.aviso_pendiente = lista; // reintenta en la próxima vuelta, sin molestar de noche
+    else await avisar(lista, `⚠️ <b>Chiqui no pudo arrancar</b> · ${hora(ahora)}\nEsto encontró el vigía, sin revisar:\n`);
+  }
+} else if (noche && !flag("--hola")) {
   estado.aviso_pendiente = [...estado.aviso_pendiente, ...novedades].slice(-100);
   if (novedades.length) console.log("(es de noche: el aviso queda guardado para las 7)");
 } else {
