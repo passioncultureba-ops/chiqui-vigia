@@ -530,11 +530,11 @@
    "https://www.tycsports.com/independiente/independiente-liga-profesional-gustavo-alvarez-flamante-entrenador-id775837.html"
   ],
   "Solo Ascenso": [
+   "235300",
    "235299",
    "235297",
    "235285",
    "235284",
-   "235283",
    "235298",
    "235296",
    "235295",
@@ -576,6 +576,7 @@
    "235214",
    "235232",
    "235142",
+   "235283",
    "235265",
    "235264",
    "235263",
@@ -589,56 +590,56 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T11:50:52.052Z"
+   "ultima_ok": "2026-12-21T12:01:25.753Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T11:50:52.052Z"
+   "ultima_ok": "2026-12-21T12:01:25.753Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T11:50:52.052Z"
+   "ultima_ok": "2026-12-21T12:01:25.753Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T11:50:52.052Z"
+   "ultima_ok": "2026-12-21T12:01:25.753Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T11:50:52.052Z"
+   "ultima_ok": "2026-12-21T12:01:25.753Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T11:50:52.052Z"
+   "ultima_ok": "2026-12-21T12:01:25.753Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-21T11:50:52.052Z"
+   "ultima_ok": "2026-12-21T12:01:25.753Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T11:50:52.052Z"
+   "ultima_ok": "2026-12-21T12:01:25.753Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T11:50:52.052Z"
+   "ultima_ok": "2026-12-21T12:01:25.753Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T11:50:52.052Z"
+   "ultima_ok": "2026-12-21T12:01:25.753Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T11:50:52.052Z"
+   "ultima_ok": "2026-12-21T12:01:25.753Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T11:50:52.052Z"
+   "ultima_ok": "2026-12-21T12:01:25.753Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-21T11:50:52.052Z"
+   "ultima_ok": "2026-12-21T12:01:25.753Z"
   }
  },
  "partidos": {
@@ -646,7 +647,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-21T11:50:52.052Z",
+ "ultima_corrida": "2026-12-21T12:01:25.753Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -657,11 +658,11 @@
    "costo_equivalente_usd": 0.0075
   },
   "21-12-2026": {
-   "llamadas": 14,
-   "titulos": 21,
-   "tokens_entrada": 69757,
-   "tokens_salida": 2516,
-   "costo_equivalente_usd": 0.0134
+   "llamadas": 15,
+   "titulos": 22,
+   "tokens_entrada": 74709,
+   "tokens_salida": 2680,
+   "costo_equivalente_usd": 0.0143
   }
  }
 }
