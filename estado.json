@@ -802,11 +802,11 @@
    "https://www.tycsports.com/independiente/independiente-liga-profesional-gustavo-alvarez-flamante-entrenador-id775837.html"
   ],
   "Solo Ascenso": [
+   "235347",
    "235346",
    "235345",
    "235335",
    "235332",
-   "235314",
    "235344",
    "235343",
    "235342",
@@ -823,11 +823,12 @@
    "235329",
    "235327",
    "235326",
-   "235325",
    "235324",
    "235322",
+   "235314",
    "235309",
    "235328",
+   "235325",
    "235323",
    "235321",
    "235320",
@@ -838,7 +839,6 @@
    "235315",
    "235313",
    "235312",
-   "235311",
    "235146",
    "235164",
    "235181",
@@ -849,6 +849,7 @@
    "235214",
    "235232",
    "235284",
+   "235311",
    "235307",
    "235310",
    "235308",
@@ -908,58 +909,58 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T21:01:25.893Z"
+   "ultima_ok": "2026-12-22T21:10:19.069Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T21:01:25.893Z"
+   "ultima_ok": "2026-12-22T21:10:19.069Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T21:01:25.893Z"
+   "ultima_ok": "2026-12-22T21:10:19.069Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T21:01:25.893Z"
+   "ultima_ok": "2026-12-22T21:10:19.069Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T21:01:25.893Z"
+   "ultima_ok": "2026-12-22T21:10:19.069Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T21:01:25.893Z"
+   "ultima_ok": "2026-12-22T21:10:19.069Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-22T21:01:25.893Z"
+   "ultima_ok": "2026-12-22T21:10:19.069Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T21:01:25.893Z"
+   "ultima_ok": "2026-12-22T21:10:19.069Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T21:01:25.893Z",
+   "ultima_ok": "2026-12-22T21:10:19.069Z",
    "ultima_falla": "2026-12-21T19:40:54.617Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T21:01:25.893Z",
+   "ultima_ok": "2026-12-22T21:10:19.069Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T21:01:25.893Z"
+   "ultima_ok": "2026-12-22T21:10:19.069Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T21:01:25.893Z"
+   "ultima_ok": "2026-12-22T21:10:19.069Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T21:01:25.893Z"
+   "ultima_ok": "2026-12-22T21:10:19.069Z"
   }
  },
  "partidos": {
@@ -1160,7 +1161,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-22T21:01:25.893Z",
+ "ultima_corrida": "2026-12-22T21:10:19.069Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1178,11 +1179,11 @@
    "costo_equivalente_usd": 0.0851
   },
   "22-12-2026": {
-   "llamadas": 56,
-   "titulos": 126,
-   "tokens_entrada": 280502,
-   "tokens_salida": 13321,
-   "costo_equivalente_usd": 0.0558
+   "llamadas": 57,
+   "titulos": 127,
+   "tokens_entrada": 285455,
+   "tokens_salida": 13863,
+   "costo_equivalente_usd": 0.0569
   }
  }
 }
