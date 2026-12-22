@@ -45,17 +45,19 @@
    "https://assets1.afa.com.ar/2025/LEA-2026/OCTUBRE/Boletin-6958-Biss.pdf"
   ],
   "AFA Noticias": [
+   "la-agenda-de-la-afa",
+   "sorteo-de-la-liga-profesional-2027",
    "todos-los-campeones-de-los-torneos-conmebol-del-2026",
    "la-afa-y-southgilmore-relanzan-el-proyecto-de-tres-amistosos-de-la-seleccion-argentina-en-asia",
    "el-futbol-argentino-distinguido-en-los-premios-olimpia-2026",
-   "la-agenda-de-la-afa",
-   "sorteo-de-la-decimoquinta-edicion-de-la-copa-argentina",
+   "quedaron-conformados-los-32avos-de-la-copa-argentina",
    "comenzo-la-tercera-fase-de-venta-de-entradas-para-la-copa-mundial-femenina-de-la-fifa-brasil-2027",
    "se-jugaron-las-cuatro-finales-por-el-ascenso",
    "arsenal-ascendio-a-la-primera-nacional",
    "se-acuerdan-cuando-una-multitud-impresionante-y-sin-precedentes-recibio-a-los-campeones-del-mundo-como-olvidarlo",
    "ituzaingo-supero-6-3-a-somra-y-jugara-el-torneo-2027-en-primera-division",
    "primera-b-arsenal-y-camioneros-definen-el-ascenso",
+   "sorteo-de-la-decimoquinta-edicion-de-la-copa-argentina",
    "las-postales-de-river-plate-campeon-del-trofeo-de-campeones",
    "este-martes-se-realizara-el-sorteo-de-la-decimoquinta-edicion-de-la-copa-argentina",
    "river-vencio-4-0-a-belgrano-y-se-consagro-con-el-titulo-del-trofeo-de-campeones-2026",
@@ -120,6 +122,8 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/futbol-ascenso/primerac-fixture-afa-primerab-barrancas-interzonales-promocion-formato_0_mHRgKuII8M.html",
+   "https://www.ole.com.ar/river-plate/leonardo-ponzio-firmo-contrato-2028-conferencia-river-dicarlo-francescoli_0_9nqDpHQdhe.html",
    "https://www.ole.com.ar/boca-juniors/malaspina-futuro-alvarez-bueno-boca_3_U0y0gxcfXF.html",
    "https://www.ole.com.ar/independiente/rodrigorey-independiente-gustavoalvarez_0_4CDtWGPU2X.html",
    "https://www.ole.com.ar/seleccion/walter-samuel-final-perdida-espana-cuesta-aceptar-resultado_0_OKVo6dVTQn.html",
@@ -553,6 +557,9 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/river-plate/river-le-extendio-contrato-leonardo-ponzio-diciembre-2028-id776147.html",
+   "https://www.tycsports.com/river-plate/50-anos-final-boca-river-gol-fantasma-ruben-sune-id776146.html",
+   "https://www.tycsports.com/primera-nacional/fixture-primera-nacional-2027-zonas-y-calendario-de-partidos-id776145.html",
    "https://www.tycsports.com/racing-club/dia-clave-por-guillermo-y-como-sigue-el-mercado-de-pases-en-racing-id776143.html",
    "https://www.tycsports.com/boca-juniors/cristian-malaspina-sobre-el-futuro-de-francisco-alvarez-va-a-salir-algo-bueno-para-boca-y-argentinos-id776139.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/murio-el-flaco-poletti-leyenda-de-estudiantes-cuando-fue-preso-en-dictadura-por-30-dias-tras-una-final-id776141.html",
@@ -795,10 +802,10 @@
    "https://www.tycsports.com/independiente/independiente-liga-profesional-gustavo-alvarez-flamante-entrenador-id775837.html"
   ],
   "Solo Ascenso": [
+   "235346",
    "235345",
    "235335",
    "235332",
-   "235326",
    "235314",
    "235344",
    "235343",
@@ -815,11 +822,11 @@
    "235330",
    "235329",
    "235327",
+   "235326",
    "235325",
    "235324",
    "235322",
    "235309",
-   "235307",
    "235328",
    "235323",
    "235321",
@@ -842,6 +849,7 @@
    "235214",
    "235232",
    "235284",
+   "235307",
    "235310",
    "235308",
    "235306",
@@ -900,58 +908,58 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T20:51:03.563Z"
+   "ultima_ok": "2026-12-22T21:01:25.893Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T20:51:03.563Z"
+   "ultima_ok": "2026-12-22T21:01:25.893Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T20:51:03.563Z"
+   "ultima_ok": "2026-12-22T21:01:25.893Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T20:51:03.563Z"
+   "ultima_ok": "2026-12-22T21:01:25.893Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T20:51:03.563Z"
+   "ultima_ok": "2026-12-22T21:01:25.893Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T20:51:03.563Z"
+   "ultima_ok": "2026-12-22T21:01:25.893Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-22T20:51:03.563Z"
+   "ultima_ok": "2026-12-22T21:01:25.893Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T20:51:03.563Z"
+   "ultima_ok": "2026-12-22T21:01:25.893Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T20:51:03.563Z",
+   "ultima_ok": "2026-12-22T21:01:25.893Z",
    "ultima_falla": "2026-12-21T19:40:54.617Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T20:51:03.563Z",
+   "ultima_ok": "2026-12-22T21:01:25.893Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T20:51:03.563Z"
+   "ultima_ok": "2026-12-22T21:01:25.893Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T20:51:03.563Z"
+   "ultima_ok": "2026-12-22T21:01:25.893Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T20:51:03.563Z"
+   "ultima_ok": "2026-12-22T21:01:25.893Z"
   }
  },
  "partidos": {
@@ -1152,7 +1160,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-22T20:51:03.563Z",
+ "ultima_corrida": "2026-12-22T21:01:25.893Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1170,11 +1178,11 @@
    "costo_equivalente_usd": 0.0851
   },
   "22-12-2026": {
-   "llamadas": 55,
-   "titulos": 118,
-   "tokens_entrada": 275299,
-   "tokens_salida": 12451,
-   "costo_equivalente_usd": 0.0544
+   "llamadas": 56,
+   "titulos": 126,
+   "tokens_entrada": 280502,
+   "tokens_salida": 13321,
+   "costo_equivalente_usd": 0.0558
   }
  }
 }
