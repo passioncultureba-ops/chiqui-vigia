@@ -785,53 +785,53 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T07:40:54.563Z"
+   "ultima_ok": "2026-12-22T07:50:52.977Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T07:40:54.563Z"
+   "ultima_ok": "2026-12-22T07:50:52.977Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T07:40:54.563Z"
+   "ultima_ok": "2026-12-22T07:50:52.977Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T07:40:54.563Z"
+   "ultima_ok": "2026-12-22T07:50:52.977Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T07:40:54.563Z"
+   "ultima_ok": "2026-12-22T07:50:52.977Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T07:40:54.563Z"
+   "ultima_ok": "2026-12-22T07:50:52.977Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-22T07:40:54.563Z"
+   "ultima_ok": "2026-12-22T07:50:52.977Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T07:40:54.563Z"
+   "ultima_ok": "2026-12-22T07:50:52.977Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T07:40:54.563Z",
+   "ultima_ok": "2026-12-22T07:50:52.977Z",
    "ultima_falla": "2026-12-21T19:40:54.617Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T07:40:54.563Z"
+   "ultima_ok": "2026-12-22T07:50:52.977Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T07:40:54.563Z"
+   "ultima_ok": "2026-12-22T07:50:52.977Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T07:40:54.563Z"
+   "ultima_ok": "2026-12-22T07:50:52.977Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
@@ -843,7 +843,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-22T07:40:54.563Z",
+ "ultima_corrida": "2026-12-22T07:50:52.977Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
