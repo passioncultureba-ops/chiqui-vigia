@@ -510,6 +510,7 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/liga-profesional-de-futbol/el-once-ideal-del-2026-en-el-futbol-argentino-segun-los-lectores-de-tyc-sports-id776048.html",
    "https://www.tycsports.com/river-plate/fue-tricampeon-con-river-boca-lo-compro-con-un-pase-trucho-y-gano-tres-titulos-mas-la-increible-historia-del-beto-menendez-id775956.html",
    "https://www.tycsports.com/primera-nacional/las-figuras-de-pasado-en-primera-que-ascendieron-a-la-liga-profesional-con-deportivo-madryn-id775997.html",
    "https://www.tycsports.com/al-angulo/fundo-la-liga-espanola-mourinho-fue-uno-de-sus-socios-y-jugara-contra-real-madrid-despues-de-casi-un-siglo-id775788.html",
@@ -793,57 +794,57 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T10:41:11.312Z"
+   "ultima_ok": "2026-12-22T10:51:25.384Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T10:41:11.312Z"
+   "ultima_ok": "2026-12-22T10:51:25.384Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T10:41:11.312Z"
+   "ultima_ok": "2026-12-22T10:51:25.384Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T10:41:11.312Z"
+   "ultima_ok": "2026-12-22T10:51:25.384Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T10:41:11.312Z"
+   "ultima_ok": "2026-12-22T10:51:25.384Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T10:41:11.312Z"
+   "ultima_ok": "2026-12-22T10:51:25.384Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-22T10:41:11.312Z"
+   "ultima_ok": "2026-12-22T10:51:25.384Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T10:41:11.312Z"
+   "ultima_ok": "2026-12-22T10:51:25.384Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T10:41:11.312Z",
+   "ultima_ok": "2026-12-22T10:51:25.384Z",
    "ultima_falla": "2026-12-21T19:40:54.617Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T10:41:11.312Z"
+   "ultima_ok": "2026-12-22T10:51:25.384Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T10:41:11.312Z"
+   "ultima_ok": "2026-12-22T10:51:25.384Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T10:41:11.312Z"
+   "ultima_ok": "2026-12-22T10:51:25.384Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T10:31:15.686Z"
+   "ultima_ok": "2026-12-22T10:51:25.384Z"
   }
  },
  "partidos": {
@@ -851,7 +852,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-22T10:41:11.312Z",
+ "ultima_corrida": "2026-12-22T10:51:25.384Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -869,11 +870,11 @@
    "costo_equivalente_usd": 0.0851
   },
   "22-12-2026": {
-   "llamadas": 6,
-   "titulos": 11,
-   "tokens_entrada": 29973,
-   "tokens_salida": 1064,
-   "costo_equivalente_usd": 0.0058
+   "llamadas": 7,
+   "titulos": 12,
+   "tokens_entrada": 34932,
+   "tokens_salida": 1131,
+   "costo_equivalente_usd": 0.0067
   }
  }
 }
