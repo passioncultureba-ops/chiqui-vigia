@@ -849,54 +849,54 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:01:39.844Z"
+   "ultima_ok": "2026-12-22T17:10:54.288Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:01:39.844Z"
+   "ultima_ok": "2026-12-22T17:10:54.288Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:01:39.844Z"
+   "ultima_ok": "2026-12-22T17:10:54.288Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:01:39.844Z"
+   "ultima_ok": "2026-12-22T17:10:54.288Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:01:39.844Z"
+   "ultima_ok": "2026-12-22T17:10:54.288Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:01:39.844Z"
+   "ultima_ok": "2026-12-22T17:10:54.288Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-22T17:01:39.844Z"
+   "ultima_ok": "2026-12-22T17:10:54.288Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:01:39.844Z"
+   "ultima_ok": "2026-12-22T17:10:54.288Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:01:39.844Z",
+   "ultima_ok": "2026-12-22T17:10:54.288Z",
    "ultima_falla": "2026-12-21T19:40:54.617Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:01:39.844Z",
+   "ultima_ok": "2026-12-22T17:10:54.288Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:01:39.844Z"
+   "ultima_ok": "2026-12-22T17:10:54.288Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:01:39.844Z"
+   "ultima_ok": "2026-12-22T17:10:54.288Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
@@ -908,7 +908,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-22T17:01:39.844Z",
+ "ultima_corrida": "2026-12-22T17:10:54.288Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
