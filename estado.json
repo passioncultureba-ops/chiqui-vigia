@@ -120,6 +120,8 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/boca-juniors/riquelme-discurso-premios-olimpia_0_WNc6pQOLda.html",
+   "https://www.ole.com.ar/futbol-primera/nicolas-russo-lanus-publico-visitante-futbol-argentino-claudio-tapia_0_eXIx7bLanh.html",
    "https://www.ole.com.ar/river-plate/river-plate-inter-miami-preventa-entradas-monumental_0_rP8DAZBzQc.html",
    "https://www.ole.com.ar/boca-juniors/boca-final-nacional-1976-river-aniversario-50-anos-finales-proximo-ano_0_vrhoJEqSg6.html",
    "https://www.ole.com.ar/copa-argentina/sorteo-copa-argentina-definen-cruces-32avos-final_0_WTV1foGDYA.html",
@@ -855,66 +857,127 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:01:51.236Z"
+   "ultima_ok": "2026-12-22T18:10:55.289Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:01:51.236Z"
+   "ultima_ok": "2026-12-22T18:10:55.289Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:01:51.236Z"
+   "ultima_ok": "2026-12-22T18:10:55.289Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:01:51.236Z"
+   "ultima_ok": "2026-12-22T18:10:55.289Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:01:51.236Z"
+   "ultima_ok": "2026-12-22T18:10:55.289Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:01:51.236Z"
+   "ultima_ok": "2026-12-22T18:10:55.289Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-22T18:01:51.236Z"
+   "ultima_ok": "2026-12-22T18:10:55.289Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:01:51.236Z"
+   "ultima_ok": "2026-12-22T18:10:55.289Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:01:51.236Z",
+   "ultima_ok": "2026-12-22T18:10:55.289Z",
    "ultima_falla": "2026-12-21T19:40:54.617Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:01:51.236Z",
+   "ultima_ok": "2026-12-22T18:10:55.289Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:01:51.236Z"
+   "ultima_ok": "2026-12-22T18:10:55.289Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:01:51.236Z"
+   "ultima_ok": "2026-12-22T18:10:55.289Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:01:51.236Z"
+   "ultima_ok": "2026-12-22T18:10:55.289Z"
   }
  },
  "partidos": {
-  "Copa Argentina": {},
+  "Copa Argentina": {
+   "copa-3717": {
+    "id": "copa-3717",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "San Lorenzo vs Kimberley",
+    "estadio": "sin estadio"
+   },
+   "copa-3718": {
+    "id": "copa-3718",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Huracán vs Gimnasia de Chivilcoy",
+    "estadio": "sin estadio"
+   },
+   "copa-3719": {
+    "id": "copa-3719",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Boca vs Atenas de Río Cuarto",
+    "estadio": "sin estadio"
+   },
+   "copa-3720": {
+    "id": "copa-3720",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "River vs Sol de América",
+    "estadio": "sin estadio"
+   },
+   "copa-3721": {
+    "id": "copa-3721",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Racing vs Cipolletti",
+    "estadio": "sin estadio"
+   },
+   "copa-3722": {
+    "id": "copa-3722",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Independiente vs Defensores de Villa Ramallo",
+    "estadio": "sin estadio"
+   },
+   "copa-3723": {
+    "id": "copa-3723",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Argentinos Juniors vs Sportivo Italiano",
+    "estadio": "sin estadio"
+   },
+   "copa-3724": {
+    "id": "copa-3724",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Platense vs Berazategui",
+    "estadio": "sin estadio"
+   },
+   "copa-3725": {
+    "id": "copa-3725",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Lanús vs Olimpo",
+    "estadio": "sin estadio"
+   },
+   "copa-3726": {
+    "id": "copa-3726",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Banfield vs Talleres de Remedios de Escalada",
+    "estadio": "sin estadio"
+   }
+  },
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-22T18:01:51.236Z",
+ "ultima_corrida": "2026-12-22T18:10:55.289Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -932,11 +995,11 @@
    "costo_equivalente_usd": 0.0851
   },
   "22-12-2026": {
-   "llamadas": 39,
-   "titulos": 73,
-   "tokens_entrada": 194812,
-   "tokens_salida": 5839,
-   "costo_equivalente_usd": 0.037
+   "llamadas": 40,
+   "titulos": 75,
+   "tokens_entrada": 199815,
+   "tokens_salida": 6091,
+   "costo_equivalente_usd": 0.038
   }
  }
 }
