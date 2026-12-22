@@ -69,6 +69,7 @@
    "a-cuatro-anos-de-la-consagracion-en-qatar-2022-el-camino-de-la-seleccion-argentina-hacia-la-tercera-estrella"
   ],
   "Liga Profesional": [
+   "90408",
    "90386",
    "90373",
    "90227",
@@ -119,6 +120,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/copa-argentina/sorteo-copa-argentina-definen-cruces-32avos-final_0_WTV1foGDYA.html",
    "https://www.ole.com.ar/river-plate/river-plate-liga-profesional-fixture_0_yCXRn5XCLf.html",
    "https://www.ole.com.ar/futbol-primera/ligaprofesional2027-superclasico-boca-river-racing-independiente-sanlorenzo-huracan-estudiantes-gimnasia_0_mpU8TmNwcp.html",
    "https://www.ole.com.ar/boca-juniors/ovacion-miguel-merentiel-despedida-carlos-tevez-bombonera-renovacion-contrato-boca_0_QoepihUr6n.html",
@@ -528,6 +530,7 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/river-plate/entradas-river-vs-inter-miami-de-messi-cuando-se-venden-precios-y-como-comprar-id776092.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/asi-se-jugaran-los-clasicos-del-futbol-argentino-en-2027-id776093.html",
    "https://www.tycsports.com/futbol-de-brasil/neymar-renovo-contrato-en-santos-y-va-por-la-libertadores-el-sueno-del-tetra-id776094.html",
    "https://www.tycsports.com/boca-juniors/el-fixture-de-boca-apertura-clausura-liga-profesional-2027-id776017.html",
@@ -849,58 +852,58 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:21:06.154Z"
+   "ultima_ok": "2026-12-22T17:31:53.726Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:21:06.154Z"
+   "ultima_ok": "2026-12-22T17:31:53.726Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:21:06.154Z"
+   "ultima_ok": "2026-12-22T17:31:53.726Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:21:06.154Z"
+   "ultima_ok": "2026-12-22T17:31:53.726Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:21:06.154Z"
+   "ultima_ok": "2026-12-22T17:31:53.726Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:21:06.154Z"
+   "ultima_ok": "2026-12-22T17:31:53.726Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-22T17:21:06.154Z"
+   "ultima_ok": "2026-12-22T17:31:53.726Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:21:06.154Z"
+   "ultima_ok": "2026-12-22T17:31:53.726Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:21:06.154Z",
+   "ultima_ok": "2026-12-22T17:31:53.726Z",
    "ultima_falla": "2026-12-21T19:40:54.617Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:21:06.154Z",
+   "ultima_ok": "2026-12-22T17:31:53.726Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:21:06.154Z"
+   "ultima_ok": "2026-12-22T17:31:53.726Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:21:06.154Z"
+   "ultima_ok": "2026-12-22T17:31:53.726Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T17:01:39.844Z"
+   "ultima_ok": "2026-12-22T17:31:53.726Z"
   }
  },
  "partidos": {
@@ -908,7 +911,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-22T17:21:06.154Z",
+ "ultima_corrida": "2026-12-22T17:31:53.726Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -926,11 +929,11 @@
    "costo_equivalente_usd": 0.0851
   },
   "22-12-2026": {
-   "llamadas": 35,
-   "titulos": 67,
-   "tokens_entrada": 174892,
-   "tokens_salida": 4859,
-   "costo_equivalente_usd": 0.033
+   "llamadas": 36,
+   "titulos": 70,
+   "tokens_entrada": 179923,
+   "tokens_salida": 5350,
+   "costo_equivalente_usd": 0.0341
   }
  }
 }
