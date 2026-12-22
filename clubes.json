@@ -1,6 +1,6 @@
 {
- "temporada": "2026",
- "fuente": "tablas de Promiedos, 20/12/2026; revisado por Mariano",
+ "temporada": "2027",
+ "fuente": "Primera: placa del sorteo 2027 (22/12/2026). Ascenso: ascensos y descensos de 2026 (Mundo Ascenso, Wikipedia). Códigos de Promiedos",
  "clubes": {
   "hchc": {
    "nombre": "Instituto",
@@ -272,7 +272,7 @@
   },
   "hccd": {
    "nombre": "Aldosivi",
-   "categoria": "Primera",
+   "categoria": "Primera Nacional",
    "buenos_aires": true,
    "apodos": [
     "el Tiburón"
@@ -281,8 +281,8 @@
    "campeon_desde_2000": false
   },
   "bheaf": {
-   "nombre": "Estudiantes",
-   "categoria": "Primera",
+   "nombre": "Estudiantes de Río Cuarto",
+   "categoria": "Primera Nacional",
    "buenos_aires": false,
    "apodos": [],
    "grande": false,
@@ -290,7 +290,7 @@
   },
   "ihd": {
    "nombre": "Godoy Cruz",
-   "categoria": "Primera Nacional",
+   "categoria": "Primera",
    "buenos_aires": false,
    "apodos": [],
    "grande": false,
@@ -318,7 +318,7 @@
   },
   "bbjbh": {
    "nombre": "Deportivo Madryn",
-   "categoria": "Primera Nacional",
+   "categoria": "Primera",
    "buenos_aires": false,
    "apodos": [],
    "grande": false,
@@ -434,7 +434,7 @@
   },
   "hbbi": {
    "nombre": "Acassuso",
-   "categoria": "Primera Nacional",
+   "categoria": "B Metro",
    "buenos_aires": true,
    "apodos": [],
    "grande": false,
@@ -442,7 +442,7 @@
   },
   "bbiji": {
    "nombre": "San Miguel",
-   "categoria": "Primera Nacional",
+   "categoria": "B Metro",
    "buenos_aires": true,
    "apodos": [
     "el Trueno Verde"
@@ -594,7 +594,7 @@
   },
   "bcai": {
    "nombre": "Nueva Chicago",
-   "categoria": "Primera Nacional",
+   "categoria": "B Metro",
    "buenos_aires": true,
    "apodos": [
     "el Torito"
@@ -604,7 +604,7 @@
   },
   "cijej": {
    "nombre": "Güemes",
-   "categoria": "Primera Nacional",
+   "categoria": "Federal A",
    "buenos_aires": false,
    "apodos": [],
    "grande": false,
@@ -612,7 +612,7 @@
   },
   "baheh": {
    "nombre": "Excursionistas",
-   "categoria": "B Metro",
+   "categoria": "Primera Nacional",
    "buenos_aires": true,
    "apodos": [],
    "grande": false,
@@ -620,7 +620,7 @@
   },
   "fjbd": {
    "nombre": "Arsenal de Sarandí",
-   "categoria": "B Metro",
+   "categoria": "Primera Nacional",
    "buenos_aires": true,
    "apodos": [],
    "grande": false,
@@ -772,7 +772,7 @@
   },
   "bbgcj": {
    "nombre": "UAI Urquiza",
-   "categoria": "B Metro",
+   "categoria": "Primera C",
    "buenos_aires": true,
    "apodos": [],
    "grande": false,
@@ -780,7 +780,7 @@
   },
   "bbjdd": {
    "nombre": "Ituzaingó",
-   "categoria": "B Metro",
+   "categoria": "Primera C",
    "buenos_aires": true,
    "apodos": [],
    "grande": false,
@@ -788,7 +788,7 @@
   },
   "bbiia": {
    "nombre": "Berazategui",
-   "categoria": "Primera C",
+   "categoria": "B Metro",
    "buenos_aires": true,
    "apodos": [],
    "grande": false,
@@ -900,7 +900,7 @@
   },
   "bbjaa": {
    "nombre": "Club Luján",
-   "categoria": "Primera C",
+   "categoria": "B Metro",
    "buenos_aires": true,
    "apodos": [],
    "grande": false,
@@ -1004,6 +1004,30 @@
   },
   "bedhh": {
    "nombre": "Muñiz",
+   "categoria": "Desafiliado",
+   "buenos_aires": true,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "cijea": {
+   "nombre": "San Martín de Formosa",
+   "categoria": "Primera Nacional",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "jcia": {
+   "nombre": "Cipolletti",
+   "categoria": "Primera Nacional",
+   "buenos_aires": false,
+   "apodos": [],
+   "grande": false,
+   "campeon_desde_2000": false
+  },
+  "hjbef": {
+   "nombre": "Barrancas FC",
    "categoria": "Primera C",
    "buenos_aires": true,
    "apodos": [],
