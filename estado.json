@@ -120,6 +120,9 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/independiente/mauroicardi-independiente-galatasaray-lucianonakis_0_LMjklp6CSx.html",
+   "https://www.ole.com.ar/boca-juniors/boca-copa-argentina-debuta-campeon_0_YQYqbERT6x.html",
+   "https://www.ole.com.ar/messi/rival-lionel-messi-inter-miami-concachampions-cartagines-historia-maldicion-muneco-enterrado-mascota_0_o5jH9qjQoN.html",
    "https://www.ole.com.ar/boca-juniors/riquelme-discurso-premios-olimpia_0_WNc6pQOLda.html",
    "https://www.ole.com.ar/futbol-primera/nicolas-russo-lanus-publico-visitante-futbol-argentino-claudio-tapia_0_eXIx7bLanh.html",
    "https://www.ole.com.ar/river-plate/river-plate-inter-miami-preventa-entradas-monumental_0_rP8DAZBzQc.html",
@@ -534,6 +537,8 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/seleccion-argentina/afa-relanzo-el-proyecto-para-que-la-seleccion-argentina-juegue-tres-amistosos-en-asia-id776098.html",
+   "https://www.tycsports.com/river-plate/cuando-pueden-cruzarse-boca-river-copa-argentina-2027-id776031.html",
    "https://www.tycsports.com/jugando-es-mejor/el-futbol-femenino-de-santa-rosa-celebro-su-sexta-edicion-con-record-de-crecimiento-y-un-bicampeon-id776133.html",
    "https://www.tycsports.com/river-plate/entradas-river-vs-inter-miami-de-messi-cuando-se-venden-precios-y-como-comprar-id776092.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/asi-se-jugaran-los-clasicos-del-futbol-argentino-en-2027-id776093.html",
@@ -857,58 +862,58 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:10:55.289Z"
+   "ultima_ok": "2026-12-22T18:20:55.942Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:10:55.289Z"
+   "ultima_ok": "2026-12-22T18:20:55.942Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:10:55.289Z"
+   "ultima_ok": "2026-12-22T18:20:55.942Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:10:55.289Z"
+   "ultima_ok": "2026-12-22T18:20:55.942Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:10:55.289Z"
+   "ultima_ok": "2026-12-22T18:20:55.942Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:10:55.289Z"
+   "ultima_ok": "2026-12-22T18:20:55.942Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-22T18:10:55.289Z"
+   "ultima_ok": "2026-12-22T18:20:55.942Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:10:55.289Z"
+   "ultima_ok": "2026-12-22T18:20:55.942Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:10:55.289Z",
+   "ultima_ok": "2026-12-22T18:20:55.942Z",
    "ultima_falla": "2026-12-21T19:40:54.617Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:10:55.289Z",
+   "ultima_ok": "2026-12-22T18:20:55.942Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:10:55.289Z"
+   "ultima_ok": "2026-12-22T18:20:55.942Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:10:55.289Z"
+   "ultima_ok": "2026-12-22T18:20:55.942Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-22T18:10:55.289Z"
+   "ultima_ok": "2026-12-22T18:20:55.942Z"
   }
  },
  "partidos": {
@@ -972,12 +977,144 @@
     "fecha": "0000-00-00T00:00:00Z",
     "texto": "Banfield vs Talleres de Remedios de Escalada",
     "estadio": "sin estadio"
+   },
+   "copa-3727": {
+    "id": "copa-3727",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Estudiantes de La Plata vs Arsenal",
+    "estadio": "sin estadio"
+   },
+   "copa-3728": {
+    "id": "copa-3728",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Gimnasia La Plata vs Excursionistas",
+    "estadio": "sin estadio"
+   },
+   "copa-3729": {
+    "id": "copa-3729",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Belgrano vs Sacachispas",
+    "estadio": "sin estadio"
+   },
+   "copa-3730": {
+    "id": "copa-3730",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Talleres de Córdoba vs Luján",
+    "estadio": "sin estadio"
+   },
+   "copa-3731": {
+    "id": "copa-3731",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Newell's vs Cañuelas",
+    "estadio": "sin estadio"
+   },
+   "copa-3732": {
+    "id": "copa-3732",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Rosario Central vs Douglas Haig",
+    "estadio": "sin estadio"
+   },
+   "copa-3733": {
+    "id": "copa-3733",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Vélez vs San Martín de Formosa",
+    "estadio": "sin estadio"
+   },
+   "copa-3734": {
+    "id": "copa-3734",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Tigre vs Alvarado",
+    "estadio": "sin estadio"
+   },
+   "copa-3735": {
+    "id": "copa-3735",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Godoy Cruz vs Colegiales",
+    "estadio": "sin estadio"
+   },
+   "copa-3736": {
+    "id": "copa-3736",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Unión de Santa Fe vs Temperley",
+    "estadio": "sin estadio"
+   },
+   "copa-3737": {
+    "id": "copa-3737",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Sarmiento de Junín vs Deportivo Maipú",
+    "estadio": "sin estadio"
+   },
+   "copa-3738": {
+    "id": "copa-3738",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Aldosivi vs Almirante Brown",
+    "estadio": "sin estadio"
+   },
+   "copa-3739": {
+    "id": "copa-3739",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Deportivo Madryn vs Gimnasia y Tiro de Salta",
+    "estadio": "sin estadio"
+   },
+   "copa-3740": {
+    "id": "copa-3740",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Defensa y Justicia vs Colón",
+    "estadio": "sin estadio"
+   },
+   "copa-3741": {
+    "id": "copa-3741",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Deportivo Riestra vs Gimnasia de Jujuy",
+    "estadio": "sin estadio"
+   },
+   "copa-3742": {
+    "id": "copa-3742",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Barracas Central vs Atlanta",
+    "estadio": "sin estadio"
+   },
+   "copa-3743": {
+    "id": "copa-3743",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Independiente Rivadavia vs Tristán Suárez",
+    "estadio": "sin estadio"
+   },
+   "copa-3744": {
+    "id": "copa-3744",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Gimnasia de Mendoza vs Ferrocarril Midland",
+    "estadio": "sin estadio"
+   },
+   "copa-3745": {
+    "id": "copa-3745",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Central Córdoba (SdE) vs Deportivo Camioneros",
+    "estadio": "sin estadio"
+   },
+   "copa-3746": {
+    "id": "copa-3746",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Atlético Tucumán vs Ciudad de Bolívar",
+    "estadio": "sin estadio"
+   },
+   "copa-3747": {
+    "id": "copa-3747",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Estudiantes de Río Cuarto vs Ferro",
+    "estadio": "sin estadio"
+   },
+   "copa-3748": {
+    "id": "copa-3748",
+    "fecha": "0000-00-00T00:00:00Z",
+    "texto": "Instituto vs Deportivo Morón",
+    "estadio": "sin estadio"
    }
   },
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-22T18:10:55.289Z",
+ "ultima_corrida": "2026-12-22T18:20:55.942Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -995,11 +1132,11 @@
    "costo_equivalente_usd": 0.0851
   },
   "22-12-2026": {
-   "llamadas": 40,
-   "titulos": 75,
-   "tokens_entrada": 199815,
-   "tokens_salida": 6091,
-   "costo_equivalente_usd": 0.038
+   "llamadas": 41,
+   "titulos": 80,
+   "tokens_entrada": 204974,
+   "tokens_salida": 7005,
+   "costo_equivalente_usd": 0.0394
   }
  }
 }
