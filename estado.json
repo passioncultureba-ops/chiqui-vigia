@@ -23,6 +23,7 @@
    "https://assets1.afa.com.ar/2025/LEA-2026/OCTUBRE/6962--Boletin-Resoluciones--(16-10-2026).pdf"
   ],
   "AFA Tribunal de Disciplina": [
+   "https://www.afa.com.ar/upload/2026/BOLETINES/Boletin-6992-sesion-23.12.2026.pdf",
    "https://www.afa.com.ar/upload/2026/BOLETINES/Boletin-6990-sesion-17.12.2026.pdf",
    "https://www.afa.com.ar/upload/2026/D/NOV26/Boletin-6988-Bis.pdf",
    "https://www.afa.com.ar/upload/2026/BOLETINES/Boletin-6988-sesion-10.12.2026.pdf",
@@ -124,6 +125,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/futbol-ascenso/ascenso-primera-nacional-colon-ivan-delfina-mauro-juan-peinipil_0_UHnM8mh4TP.html",
    "https://www.ole.com.ar/estudiantes/estudiantes-marchesin-rodriguez-corcho-jorge-agustin-refuerzos_0_YgY8FNP2OY.html",
    "https://www.ole.com.ar/futbol-primera/oficial-gustavo-quinteros-nuevo-entrenador-dt-velez_0_c3aWJQeEwk.html",
    "https://www.ole.com.ar/futbol-primera/racing-mercado-pases-refuerzo-enzo-diaz-sao-paulo_0_rKiZkGLgtz.html",
@@ -624,6 +626,10 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/gaming/como-se-verian-los-personajes-de-paw-patrol-si-fueran-parte-de-la-granja-de-zenon-id776228.html",
+   "https://www.tycsports.com/boca-juniors/a-pesar-del-interes-de-racing-y-lanus-marchesin-encamina-su-llegada-a-estudiantes-id776269.html",
+   "https://www.tycsports.com/gaming/psicologia-infantil-por-que-los-especialistas-recomiendan-la-granja-de-zenon-para-fomentar-el-lenguaje-y-la-memoria-id776221.html",
+   "https://www.tycsports.com/gaming/ni-la-granja-de-zenon-ni-el-payaso-plim-plim-tres-dibujos-animados-que-ayudan-a-valorar-los-regalos-en-familia-id776224.html",
    "https://www.tycsports.com/boca-juniors/los-detalles-de-la-oferta-que-recibio-boca-por-miguel-merentiel-desde-mexico-id776267.html",
    "https://www.tycsports.com/boca-juniors/javier-milei-conto-como-tiene-que-ser-el-5-de-boca-carnicero-y-criminal-id776260.html",
    "https://www.tycsports.com/san-lorenzo/alexis-cuello-clasico-san-lorenzo-liga-profesional-mercado-de-pases-id776266.html",
@@ -943,6 +949,7 @@
    "235347",
    "235346",
    "235345",
+   "235422",
    "235421",
    "235420",
    "235419",
@@ -961,7 +968,6 @@
    "235383",
    "235382",
    "235381",
-   "235380",
    "235362",
    "235411",
    "235410",
@@ -985,6 +991,7 @@
    "235284",
    "235280",
    "235249",
+   "235380",
    "235379",
    "235378",
    "235377",
@@ -1119,59 +1126,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T23:01:23.676Z"
+   "ultima_ok": "2026-12-23T23:10:57.643Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T23:01:23.676Z"
+   "ultima_ok": "2026-12-23T23:10:57.643Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T23:01:23.676Z"
+   "ultima_ok": "2026-12-23T23:10:57.643Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T23:01:23.676Z"
+   "ultima_ok": "2026-12-23T23:10:57.643Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T23:01:23.676Z",
+   "ultima_ok": "2026-12-23T23:10:57.643Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T23:01:23.676Z"
+   "ultima_ok": "2026-12-23T23:10:57.643Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-23T23:01:23.676Z"
+   "ultima_ok": "2026-12-23T23:10:57.643Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T23:01:23.676Z"
+   "ultima_ok": "2026-12-23T23:10:57.643Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T23:01:23.676Z",
+   "ultima_ok": "2026-12-23T23:10:57.643Z",
    "ultima_falla": "2026-12-23T21:50:55.154Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T23:01:23.676Z",
+   "ultima_ok": "2026-12-23T23:10:57.643Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T23:01:23.676Z"
+   "ultima_ok": "2026-12-23T23:10:57.643Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T23:01:23.676Z"
+   "ultima_ok": "2026-12-23T23:10:57.643Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T23:01:23.676Z"
+   "ultima_ok": "2026-12-23T23:10:57.643Z"
   }
  },
  "partidos": {
@@ -1372,7 +1379,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-23T23:01:23.676Z",
+ "ultima_corrida": "2026-12-23T23:10:57.643Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1397,11 +1404,11 @@
    "costo_equivalente_usd": 0.0835
   },
   "23-12-2026": {
-   "llamadas": 67,
-   "titulos": 148,
-   "tokens_entrada": 348134,
-   "tokens_salida": 17397,
-   "costo_equivalente_usd": 0.0704
+   "llamadas": 68,
+   "titulos": 154,
+   "tokens_entrada": 353689,
+   "tokens_salida": 17773,
+   "costo_equivalente_usd": 0.0716
   }
  }
 }
