@@ -1,15 +1,13 @@
 // Vigía de Chiqui Tapia. Programa común: lee las fuentes, guarda lo que ya vio y junta solo lo nuevo.
 // La única parte con IA es el filtro de títulos (Claude Haiku), que decide si un título puede traer programación.
-// Uso: node vigia.mjs [--estado estado.json] [--clubes clubes.json] [--sin-filtro] [--sin-aviso]
-// Claves (solo en secretos de GitHub, nunca en archivos): CLAUDE_CODE_OAUTH_TOKEN, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID.
+// Uso: node vigia.mjs
+// Claves (solo en secretos de GitHub, nunca en archivos): CLAUDE_CODE_OAUTH_TOKEN, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, PUENTE_URL, VIGIA_SECRET.
 import fs from "fs";
 import { execFileSync } from "child_process";
 
-const arg = (n, d) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d; };
-const flag = (n) => process.argv.includes(n);
-const RUTA_ESTADO = arg("--estado", "estado.json");
-const RUTA_COLA = arg("--cola", "cola.json");
-const CLUBES = JSON.parse(fs.readFileSync(arg("--clubes", "clubes.json"), "utf8")).clubes;
+const RUTA_ESTADO = "estado.json";
+const RUTA_COLA = "cola.json";
+const CLUBES = JSON.parse(fs.readFileSync("clubes.json", "utf8")).clubes;
 const PROMIEDOS = "https://chiqui-promiedos.vercel.app/api/promiedos?fecha=";
 const DIAS_PROMIEDOS = 14;
 const FALLAS_PARA_AVISAR = 3;
@@ -184,7 +182,7 @@ function conocidos() {
 }
 function filtrar(titulos) {
   if (!titulos.length) return;
-  if (flag("--sin-filtro") || !process.env.CLAUDE_CODE_OAUTH_TOKEN) {
+  if (!process.env.CLAUDE_CODE_OAUTH_TOKEN) {
     console.log(`(filtro apagado: ${titulos.length} títulos nuevos sin filtrar)`);
     for (const t of titulos) console.log("  ·", t.fuente, "|", t.titulo);
     return;
@@ -224,11 +222,10 @@ function marcar(fuente, error) {
   }
 }
 
-// ---------- aviso directo por Telegram (sin Chiqui, o cuando Chiqui no pudo arrancar) ----------
+// ---------- aviso directo por Telegram, cuando Chiqui no pudo arrancar ----------
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-async function avisar(lista, titulo = `👀 <b>Vigía (prueba)</b> · ${hora(ahora)}\nEsto despertaría a Chiqui:\n`) {
+async function avisar(lista, titulo) {
   const { TELEGRAM_BOT_TOKEN: tok, TELEGRAM_CHAT_ID: chat } = process.env;
-  if (flag("--sin-aviso") || !tok || !chat) { console.log("(aviso apagado)"); return; }
   const lineas = lista.map((n) => `• <b>${esc(n.fuente)}</b>: ${n.url ? `<a href="${esc(n.url)}">${esc(n.titulo)}</a>` : esc(n.titulo)}\n   <i>${esc(n.motivo)}</i>`);
   const partes = []; let actual = titulo;
   for (const l of lineas) { if ((actual + l).length > 3800) { partes.push(actual); actual = ""; } actual += "\n" + l; }
@@ -263,7 +260,6 @@ async function despertarChiqui(lista) {
 }
 
 // ---------- corrida ----------
-if (flag("--hola")) novedades.push({ fuente: "Vigía", tipo: "prueba", titulo: "Hola, soy el vigía de Chiqui", motivo: "mensaje de prueba: si lo ves, el aviso por Telegram anda" });
 for (const [nombre, leer] of Object.entries(FUENTES)) {
   try { await leer(); marcar(nombre); console.log("ok  ", nombre); }
   catch (e) { marcar(nombre, e); console.log("FALLA", nombre, "·", e.message); }
@@ -275,27 +271,16 @@ if (novedades.length) {
   fs.writeFileSync(RUTA_COLA, JSON.stringify([...novedades.map((n) => ({ ...n, visto: ahora.toISOString() })), ...cola].slice(0, 300), null, 1));
   console.log(`\n${novedades.length} novedades:`); for (const n of novedades) console.log(" -", n.fuente, "|", n.titulo, "|", n.motivo);
 } else console.log("\nsin novedades");
-// Horario de descanso (23 a 7, hora argentina): el aviso de prueba se guarda y sale a las 7.
-// (La regla fina de la noche la aplica Chiqui; el mensaje de prueba de --hola sale siempre.)
+// Horario de descanso: de 23 a 7, hora argentina. La regla fina de la noche la aplica Chiqui.
 const horaAR = +new Intl.DateTimeFormat("en-GB", { timeZone: "America/Argentina/Buenos_Aires", hour: "2-digit", hourCycle: "h23" }).format(ahora);
 const noche = horaAR >= 23 || horaAR < 7;
 estado.aviso_pendiente ??= [];
-const { PUENTE_URL, VIGIA_SECRET } = process.env;
-if (PUENTE_URL && VIGIA_SECRET && !flag("--sin-aviso") && !flag("--hola")) {
-  // Con Chiqui conectado: de día lo despierta cualquier novedad; de noche, solo lo oficial (él decide si es para mañana).
-  // Lo demás queda en cola.json y Chiqui lo ve en el resumen de las 8. Las fuentes caídas van solo en los resúmenes.
-  const lista = [...estado.aviso_pendiente, ...novedades].filter((n) => n.tipo !== "falla" && n.tipo !== "prueba" && (!noche || n.tipo === "oficial"));
-  estado.aviso_pendiente = [];
-  if (lista.length && !(await despertarChiqui(lista))) {
-    if (noche) estado.aviso_pendiente = lista; // reintenta en la próxima vuelta, sin molestar de noche
-    else await avisarFalla(lista);
-  }
-} else if (noche && !flag("--hola")) {
-  estado.aviso_pendiente = [...estado.aviso_pendiente, ...novedades].slice(-100);
-  if (novedades.length) console.log("(es de noche: el aviso queda guardado para las 7)");
-} else {
-  const lista = [...estado.aviso_pendiente, ...novedades];
-  if (lista.length) await avisar(lista);
-  estado.aviso_pendiente = [];
+// De día a Chiqui lo despierta cualquier novedad; de noche, solo lo oficial (él decide si es para mañana).
+// Lo demás queda en cola.json y Chiqui lo ve en el resumen de las 8. Las fuentes caídas van solo en los resúmenes.
+const lista = [...estado.aviso_pendiente, ...novedades].filter((n) => n.tipo !== "falla" && (!noche || n.tipo === "oficial"));
+estado.aviso_pendiente = [];
+if (lista.length && !(await despertarChiqui(lista))) {
+  if (noche) estado.aviso_pendiente = lista; // reintenta en la próxima vuelta, sin molestar de noche
+  else await avisarFalla(lista);
 }
 fs.writeFileSync(RUTA_ESTADO, JSON.stringify(estado, null, 1));

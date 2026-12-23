@@ -2,17 +2,12 @@
 # Vive en un repo público para que los minutos de GitHub sean gratis. Lo arranca cada 10 minutos cron-job.org; el horario de GitHub queda de respaldo.
 # Secretos del repositorio (se cargan en GitHub, nunca en archivos):
 #   CLAUDE_CODE_OAUTH_TOKEN  clave del plan de Claude, para el filtro de títulos
-#   TELEGRAM_BOT_TOKEN       clave del bot de prueba
+#   TELEGRAM_BOT_TOKEN       clave del bot de Chiqui
 #   TELEGRAM_CHAT_ID         chats privados autorizados, separados por coma
-#   PUENTE_URL, VIGIA_SECRET puerta del puente que despierta a Chiqui. Si faltan, el vigía avisa directo por Telegram (modo prueba)
+#   PUENTE_URL, VIGIA_SECRET puerta del puente que despierta a Chiqui
 name: vigia
 on:
   workflow_dispatch:
-    inputs:
-      hola:
-        description: "Mandar un mensaje de prueba por Telegram"
-        type: boolean
-        default: false
   schedule:
     - cron: "*/10 * * * *"
 concurrency:
@@ -40,7 +35,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PUENTE_URL: ${{ secrets.PUENTE_URL }}
           VIGIA_SECRET: ${{ secrets.VIGIA_SECRET }}
-        run: node vigia.mjs ${{ inputs.hola && '--hola' || '' }}
+        run: node vigia.mjs
       - name: Guardar la memoria si cambió
         run: |
           # La memoria de esta vuelta es la más nueva: se guarda encima de la última versión del repo.
