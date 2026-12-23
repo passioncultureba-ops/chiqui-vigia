@@ -1,0 +1,22 @@
+# Conecta el bot de Telegram de Chiqui con su puente. Se usa a mano, solo si cambia el bot o la dirección del puente.
+# Antes hay que cargar la clave nueva en Vercel y volver a publicar el puente. No muestra claves.
+name: conectar bot
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  conectar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Conectar
+        env:
+          PUENTE_URL: ${{ secrets.PUENTE_URL }}
+          VIGIA_SECRET: ${{ secrets.VIGIA_SECRET }}
+          BOT: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          curl -s -X POST -H "Authorization: Bearer $VIGIA_SECRET" "$(dirname "$PUENTE_URL")/preparar" -o r.json -w "puente: HTTP %{http_code}\n"
+          jq '{webhook, apunta_bien, ultimo_error, faltan, grupo_adentro: .grupo.adentro?, grupo_escribe: .grupo.puede_escribir?}' r.json
+          echo "clave de GitHub anda: $(curl -s "https://api.telegram.org/bot$BOT/getMe" | jq .ok)"
+          echo "es el mismo bot: $([ "$(curl -s "https://api.telegram.org/bot$BOT/getMe" | jq -r .result.username)" = "$(jq -r .bot r.json)" ] && echo true || echo false)"
+          jq -e '.webhook and .apunta_bien' r.json > /dev/null
