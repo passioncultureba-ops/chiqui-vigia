@@ -188,7 +188,7 @@ function filtrar(titulos) {
     return;
   }
   const reglas = fs.readFileSync("reglas_filtro.txt", "utf8");
-  const pedido = `${reglas}\n\nPARTIDOS QUE CHIQUI YA CONOCE (Promiedos, hora argentina):\n${conocidos()}\n\nTÍTULOS:\n${titulos.map((t, i) => `${i + 1} | ${t.fuente} | ${t.titulo}`).join("\n")}\n\nRespondé solo líneas con el formato «número|SI», «número|DUDA» o «número|NO», una por título, sin nada más.`;
+  const pedido = `${reglas}\n\nPARTIDOS QUE CHIQUI YA CONOCE (Promiedos, hora argentina):\n${conocidos()}\n\nTÍTULOS:\n${titulos.map((t, i) => `${i + 1} | ${t.fuente} | ${t.titulo}`).join("\n")}\n\nRespondé solo líneas con el formato «número|SI», «número|ENTRADAS», «número|DUDA» o «número|NO», una por título, sin nada más.`;
   let salida = "";
   try {
     // Sin ninguna herramienta (--tools ""), sin servidores MCP, un solo turno, en una carpeta vacía: solo lee los títulos y contesta.
@@ -202,10 +202,11 @@ function filtrar(titulos) {
     return;
   }
   marcar("Filtro de títulos");
-  const res = new Map([...salida.matchAll(/(\d+)\s*\|\s*(SI|DUDA|NO)/gi)].map((m) => [+m[1], m[2].toUpperCase()]));
+  const res = new Map([...salida.matchAll(/(\d+)\s*\|\s*(SI|ENTRADAS|DUDA|NO)/gi)].map((m) => [+m[1], m[2].toUpperCase()]));
   titulos.forEach((t, i) => {
     const r = res.get(i + 1) || "DUDA";
-    if (r !== "NO") novedades.push({ ...t, motivo: r === "SI" ? "el filtro dice que trae programación" : "el filtro tiene dudas" });
+    if (r === "ENTRADAS") novedades.push({ ...t, tema: "entradas", motivo: "venta de entradas" });
+    else if (r !== "NO") novedades.push({ ...t, motivo: r === "SI" ? "el filtro dice que trae programación" : "el filtro tiene dudas" });
   });
   console.log(`filtro: ${titulos.length} títulos → ${[...res.values()].filter((r) => r !== "NO").length} pasan`);
 }
@@ -276,8 +277,8 @@ const horaAR = +new Intl.DateTimeFormat("en-GB", { timeZone: "America/Argentina/
 const noche = horaAR >= 23 || horaAR < 7;
 estado.aviso_pendiente ??= [];
 // De día a Chiqui lo despierta cualquier novedad; de noche, solo lo oficial (él decide si es para mañana).
-// Lo demás queda en cola.json y Chiqui lo ve en el resumen de las 8. Las fuentes caídas van solo en los resúmenes.
-const lista = [...estado.aviso_pendiente, ...novedades].filter((n) => n.tipo !== "falla" && (!noche || n.tipo === "oficial"));
+// Lo demás queda en cola.json y Chiqui lo ve en el resumen de las 8. Las fuentes caídas y la venta de entradas van solo en los resúmenes.
+const lista = [...estado.aviso_pendiente, ...novedades].filter((n) => n.tipo !== "falla" && n.tema !== "entradas" && (!noche || n.tipo === "oficial"));
 estado.aviso_pendiente = [];
 if (lista.length && !(await despertarChiqui(lista))) {
   if (noche) estado.aviso_pendiente = lista; // reintenta en la próxima vuelta, sin molestar de noche

@@ -5,6 +5,8 @@ NO es programación: resultados, crónicas, declaraciones, fichajes, sanciones a
 
 NOVEDAD = un partido que no está en la lista de partidos que Chiqui ya conoce, o un día, horario, estadio o condición distinta de la que figura ahí. Si el título solo repite lo que ya está en la lista (por ejemplo "Boca-River: hora y TV" y Boca-River ya figura), es NO.
 
+ENTRADAS = la venta, preventa, canje o agotamiento de entradas para un partido de fútbol masculino de primera división o del ascenso, de la Selección, de una copa o una final, que todavía no se jugó. Acá el alcance es más amplio: también cuentan los amistosos de los clubes argentinos (por ejemplo, "Entradas River vs. Inter Miami: cuándo se venden") y vale aunque el partido ya esté en la lista. Si el título habla de vender entradas y no dice de qué partido ("Venta de entradas para la final"), es ENTRADAS, no DUDA. No son ENTRADAS los abonos, las cuotas de socio, las reventas, ni las entradas de fútbol femenino, juveniles, mundiales de otros o de otros deportes.
+
 ALCANCE:
 - Primera, Primera Nacional, B Metropolitana y Primera C, en Capital o la provincia de Buenos Aires. Copa Argentina, Libertadores, Sudamericana.
 - Todos los partidos de la Selección Argentina mayor masculina.
@@ -15,6 +17,7 @@ Fuera: femenino, reserva, juveniles, futsal, fútbol de otros países sin equipo
 CLUBES Y APODOS: River (Millonario), Boca (Xeneize), Racing (Academia), Independiente (Rojo, Diablo), San Lorenzo (Ciclón, Cuervo, Santo), Huracán (Globo, Quemero), Vélez (Fortín), Argentinos (Bicho), Lanús (Granate), Banfield (Taladro), Estudiantes LP (Pincha), Gimnasia LP (Lobo, Tripero), Tigre (Matador), Platense (Calamar), Defensa y Justicia (Halcón), Barracas Central (Guapo), Riestra (Malevo), Aldosivi (Tiburón), Sarmiento de Junín (Verde), Ferro (Verdolaga), Chacarita (Funebrero), Quilmes (Cervecero), Morón (Gallo), Nueva Chicago (Torito), All Boys (Albo), Atlanta (Bohemio), Temperley (Gasolero), Los Andes (Milrayitas), Almirante Brown (Fragata), Agropecuario (Sojero), Arsenal, Camioneros, Berazategui, Excursionistas y demás clubes del ascenso bonaerense.
 
 Cada título recibe una sola respuesta:
-SI = es una novedad de programación del alcance.
+SI = es una novedad de programación del alcance (aunque también hable de entradas).
+ENTRADAS = no trae novedad de programación, pero sí la venta de entradas, como está explicado arriba.
 DUDA = no podés descartarlo con el título.
 NO = estás seguro de que no.
