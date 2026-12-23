@@ -588,6 +588,11 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/al-angulo/fue-campeon-del-mundo-con-francia-se-alejo-de-todos-sus-companeros-y-hoy-vende-piscinas-id775985.html",
+   "https://www.tycsports.com/al-angulo/el-ranking-de-los-10-goleadores-del-ano-en-todo-el-futbol-argentino-id776049.html",
+   "https://www.tycsports.com/liga-profesional-de-futbol/de-primera-a-la-ultima-categoria-todos-los-campeones-del-futbol-argentino-en-2026-id776142.html",
+   "https://www.tycsports.com/al-angulo/era-promesa-de-la-f1-fue-la-piloto-mas-joven-de-la-academia-pero-dejo-para-dedicarse-a-la-astronomia-id776008.html",
+   "https://www.tycsports.com/liga-profesional-de-futbol/vota-quienes-fueron-los-mejores-centrales-del-ano-en-el-futbol-argentino-id775927.html",
    "https://www.tycsports.com/boca-juniors/quien-es-carlos-rotondi-el-plan-b-de-boca-si-no-llega-tiago-palacios-id776158.html",
    "https://www.tycsports.com/river-plate/river-posibles-convocados-seleccion-argentina-sudamericano-sub-20-espindola-andrada-lautaro-pereyra-juan-cruz-meza-id775980.html",
    "https://www.tycsports.com/gaming/free-fire-codigos-de-hoy-de-noviembre-de-2026-todas-las-skins-diamantes-y-recompensas-gratis-id775977.html",
@@ -981,58 +986,58 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T10:20:53.071Z"
+   "ultima_ok": "2026-12-23T10:33:37.187Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T10:20:53.071Z"
+   "ultima_ok": "2026-12-23T10:33:37.187Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T10:20:53.071Z"
+   "ultima_ok": "2026-12-23T10:33:37.187Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T10:20:53.071Z"
+   "ultima_ok": "2026-12-23T10:33:37.187Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T10:20:53.071Z"
+   "ultima_ok": "2026-12-23T10:33:37.187Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T10:20:53.071Z"
+   "ultima_ok": "2026-12-23T10:33:37.187Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-23T10:20:53.071Z"
+   "ultima_ok": "2026-12-23T10:33:37.187Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T10:20:53.071Z"
+   "ultima_ok": "2026-12-23T10:33:37.187Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T10:20:53.071Z",
+   "ultima_ok": "2026-12-23T10:33:37.187Z",
    "ultima_falla": "2026-12-21T19:40:54.617Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T10:20:53.071Z",
+   "ultima_ok": "2026-12-23T10:33:37.187Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T10:20:53.071Z"
+   "ultima_ok": "2026-12-23T10:33:37.187Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T10:20:53.071Z"
+   "ultima_ok": "2026-12-23T10:33:37.187Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T10:11:33.404Z"
+   "ultima_ok": "2026-12-23T10:33:37.187Z"
   }
  },
  "partidos": {
@@ -1233,7 +1238,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-23T10:20:53.071Z",
+ "ultima_corrida": "2026-12-23T10:33:37.187Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1258,11 +1263,11 @@
    "costo_equivalente_usd": 0.0835
   },
   "23-12-2026": {
-   "llamadas": 7,
-   "titulos": 10,
-   "tokens_entrada": 34835,
-   "tokens_salida": 1214,
-   "costo_equivalente_usd": 0.0067
+   "llamadas": 8,
+   "titulos": 15,
+   "tokens_entrada": 39973,
+   "tokens_salida": 1420,
+   "costo_equivalente_usd": 0.0077
   }
  }
 }
