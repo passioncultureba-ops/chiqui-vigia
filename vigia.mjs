@@ -240,6 +240,20 @@ async function avisar(lista, titulo = `👀 <b>Vigía (prueba)</b> · ${hora(aho
   }
 }
 
+// Cuando Chiqui no arranca: el mismo diseño que usa él. Si Telegram no lo acepta, va el aviso común.
+async function avisarFalla(lista) {
+  const { TELEGRAM_BOT_TOKEN: tok, TELEGRAM_CHAT_ID: chat } = process.env;
+  if (!tok || !chat) { console.log("(aviso apagado)"); return; }
+  const n = lista.length, link = (x) => (/^https?:/.test(x.url || "") ? `<a href="${esc(x.url).replace(/"/g, "&quot;")}">${esc(x.titulo)}</a>` : esc(x.titulo));
+  const html = `<p>🔧 <b>No pude arrancar</b> <sub>(${n === 1 ? "Quedó 1 noticia" : `Quedaron ${n} noticias`} sin revisar)</sub></p><blockquote><details><summary>Ver más</summary><p>${lista.slice(0, 40).map((x) => `· ${link(x)} (${esc(x.fuente)})`).join("<br>")}</p></details></blockquote>`;
+  let llego = false;
+  for (const id of chat.split(",").map((x) => x.trim()).filter(Boolean)) {
+    const r = await fetch(`https://api.telegram.org/bot${tok}/sendRichMessage`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ chat_id: id, rich_message: { html } }) });
+    if (r.ok) llego = true; else console.log("Telegram respondió", r.status, "a uno de los chats");
+  }
+  if (!llego) await avisar(lista, "🔧 <b>No pude arrancar</b>\nEsto quedó sin revisar:\n");
+}
+
 async function despertarChiqui(lista) {
   try {
     const r = await fetch(process.env.PUENTE_URL, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + process.env.VIGIA_SECRET }, body: JSON.stringify({ novedades: lista }), signal: AbortSignal.timeout(30000) });
@@ -274,7 +288,7 @@ if (PUENTE_URL && VIGIA_SECRET && !flag("--sin-aviso") && !flag("--hola")) {
   estado.aviso_pendiente = [];
   if (lista.length && !(await despertarChiqui(lista))) {
     if (noche) estado.aviso_pendiente = lista; // reintenta en la próxima vuelta, sin molestar de noche
-    else await avisar(lista, `⚠️ <b>Chiqui no pudo arrancar</b> · ${hora(ahora)}\nEsto encontró el vigía, sin revisar:\n`);
+    else await avisarFalla(lista);
   }
 } else if (noche && !flag("--hola")) {
   estado.aviso_pendiente = [...estado.aviso_pendiente, ...novedades].slice(-100);
