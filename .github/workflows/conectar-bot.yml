@@ -14,9 +14,12 @@ jobs:
           PUENTE_URL: ${{ secrets.PUENTE_URL }}
           VIGIA_SECRET: ${{ secrets.VIGIA_SECRET }}
           BOT: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHATS: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           curl -s -X POST -H "Authorization: Bearer $VIGIA_SECRET" "$(dirname "$PUENTE_URL")/preparar" -o r.json -w "puente: HTTP %{http_code}\n"
           jq '{webhook, apunta_bien, ultimo_error, faltan, grupo_adentro: .grupo.adentro?, grupo_escribe: .grupo.puede_escribir?}' r.json
-          echo "clave de GitHub anda: $(curl -s "https://api.telegram.org/bot$BOT/getMe" | jq .ok)"
-          echo "es el mismo bot: $([ "$(curl -s "https://api.telegram.org/bot$BOT/getMe" | jq -r .result.username)" = "$(jq -r .bot r.json)" ] && echo true || echo false)"
+          yo=$(curl -s "https://api.telegram.org/bot$BOT/getMe" | jq -r ".result.username // empty")
+          echo "clave de GitHub anda: $([ -n "$yo" ] && echo true || echo false)"
+          echo "es el mismo bot: $([ -n "$yo" ] && [ "$yo" = "$(jq -r .bot r.json)" ] && echo true || echo false)"
+          n=0; for c in ${CHATS//,/ }; do n=$((n+1)); echo "chat $n inicio el bot: $(curl -s "https://api.telegram.org/bot$BOT/sendChatAction" -d chat_id="$c" -d action=typing | jq .ok)"; done
           jq -e '.webhook and .apunta_bien' r.json > /dev/null
