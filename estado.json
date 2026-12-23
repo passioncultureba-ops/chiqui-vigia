@@ -124,6 +124,7 @@
   ],
   "Olé": [
    "https://www.ole.com.ar/river-plate/river-plate-mercado-pases-di-carlo-martinez-quarta-borre-tagliafico_0_pHkieWO5yG.html",
+   "https://www.ole.com.ar/river-plate/encuesta-ole-mvp-figura-river-2026_0_O5QHYVB3x9.html",
    "https://www.ole.com.ar/boca-juniors/boca-anuncio-conmebol-oficial-premios-campeon-copa-sudamericana_0_BsO9FJyrhy.html",
    "https://www.ole.com.ar/river-plate/river-plate-stefano-di-carlo-nombra-boca-donas-bombonera_0_3rgkVqHurV.html",
    "https://www.ole.com.ar/boca-juniors/boca-defiende-corona-vez-debuto-rival-interior_0_yFt8J3i7iF.html",
@@ -594,6 +595,7 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/futbol-de-brasil/vinicius-revelo-el-gran-sueno-de-su-carrera-volver-a-flamengo-id776219.html",
    "https://www.tycsports.com/gaming/la-granja-de-zenon-3-plantillas-de-bartolito-para-colorear-id776218.html",
    "https://www.tycsports.com/gaming/la-granja-de-zenon-3-plantillas-de-la-vaca-lola-para-colorear-id776217.html",
    "https://www.tycsports.com/primera-nacional/ignacio-chicco-ferro-aldosivi-primera-nacional-id776211.html",
@@ -1010,58 +1012,58 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T14:40:54.790Z"
+   "ultima_ok": "2026-12-23T14:50:53.053Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T14:40:54.790Z"
+   "ultima_ok": "2026-12-23T14:50:53.053Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T14:40:54.790Z"
+   "ultima_ok": "2026-12-23T14:50:53.053Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T14:40:54.790Z"
+   "ultima_ok": "2026-12-23T14:50:53.053Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T14:40:54.790Z"
+   "ultima_ok": "2026-12-23T14:50:53.053Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T14:40:54.790Z"
+   "ultima_ok": "2026-12-23T14:50:53.053Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-23T14:40:54.790Z"
+   "ultima_ok": "2026-12-23T14:50:53.053Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T14:40:54.790Z"
+   "ultima_ok": "2026-12-23T14:50:53.053Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T14:40:54.790Z",
+   "ultima_ok": "2026-12-23T14:50:53.053Z",
    "ultima_falla": "2026-12-21T19:40:54.617Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T14:40:54.790Z",
+   "ultima_ok": "2026-12-23T14:50:53.053Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T14:40:54.790Z"
+   "ultima_ok": "2026-12-23T14:50:53.053Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T14:40:54.790Z"
+   "ultima_ok": "2026-12-23T14:50:53.053Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T14:40:54.790Z"
+   "ultima_ok": "2026-12-23T14:50:53.053Z"
   }
  },
  "partidos": {
@@ -1262,7 +1264,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-23T14:40:54.790Z",
+ "ultima_corrida": "2026-12-23T14:50:53.053Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1287,11 +1289,11 @@
    "costo_equivalente_usd": 0.0835
   },
   "23-12-2026": {
-   "llamadas": 21,
-   "titulos": 39,
-   "tokens_entrada": 105027,
-   "tokens_salida": 2657,
-   "costo_equivalente_usd": 0.0198
+   "llamadas": 22,
+   "titulos": 41,
+   "tokens_entrada": 110020,
+   "tokens_salida": 2730,
+   "costo_equivalente_usd": 0.0207
   }
  }
 }
