@@ -608,6 +608,11 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/gaming/ni-peppa-pig-ni-bluey-3-dibujos-animados-que-animan-a-los-ninos-a-leer-id776244.html",
+   "https://www.tycsports.com/river-plate/river-temporada-2027-jugadores-que-podrian-irse-ponzio-di-carlo-id775988.html",
+   "https://www.tycsports.com/gaming/guia-para-padres-como-convertir-bluey-en-una-fuente-de-aprendizaje-id776220.html",
+   "https://www.tycsports.com/gaming/como-hacer-stickers-con-audio-de-masha-y-el-oso-gratis-y-sin-apps-externas-para-navidad-id776213.html",
+   "https://www.tycsports.com/boca-juniors/impresionante-tatuaje-madre-leandro-paredes-id776243.html",
    "https://www.tycsports.com/san-lorenzo/marcelo-culotta-aclaro-su-futuro-como-presidente-de-san-lorenzo-nunca-pense-en-renunciar-id776242.html",
    "https://www.tycsports.com/gaming/el-payaso-plim-plim-kawaii-tres-plantillas-para-imprimir-y-colorear-en-familia-id776212.html",
    "https://www.tycsports.com/gaming/con-cartulina-y-algodon-como-armar-un-adorno-navideno-de-bluey-en-casa-paso-a-paso-id776207.html",
@@ -909,7 +914,6 @@
    "235347",
    "235346",
    "235345",
-   "235388",
    "235387",
    "235386",
    "235385",
@@ -928,7 +932,10 @@
    "235371",
    "235368",
    "235367",
+   "235360",
    "235358",
+   "235389",
+   "235388",
    "235372",
    "235370",
    "235369",
@@ -936,11 +943,9 @@
    "235365",
    "235364",
    "235363",
-   "235360",
    "235359",
    "235357",
    "235356",
-   "235355",
    "235164",
    "235181",
    "235253",
@@ -951,6 +956,7 @@
    "235284",
    "235280",
    "235249",
+   "235355",
    "235354",
    "235353",
    "235352",
@@ -1052,58 +1058,58 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T18:02:08.191Z"
+   "ultima_ok": "2026-12-23T18:10:55.128Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T18:02:08.191Z"
+   "ultima_ok": "2026-12-23T18:10:55.128Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T18:02:08.191Z"
+   "ultima_ok": "2026-12-23T18:10:55.128Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T18:02:08.191Z"
+   "ultima_ok": "2026-12-23T18:10:55.128Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T18:02:08.191Z"
+   "ultima_ok": "2026-12-23T18:10:55.128Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T18:02:08.191Z"
+   "ultima_ok": "2026-12-23T18:10:55.128Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-23T18:02:08.191Z"
+   "ultima_ok": "2026-12-23T18:10:55.128Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T18:02:08.191Z"
+   "ultima_ok": "2026-12-23T18:10:55.128Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T18:02:08.191Z",
+   "ultima_ok": "2026-12-23T18:10:55.128Z",
    "ultima_falla": "2026-12-23T16:16:55.804Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T18:02:08.191Z",
+   "ultima_ok": "2026-12-23T18:10:55.128Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T18:02:08.191Z"
+   "ultima_ok": "2026-12-23T18:10:55.128Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T18:02:08.191Z"
+   "ultima_ok": "2026-12-23T18:10:55.128Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-23T18:02:08.191Z"
+   "ultima_ok": "2026-12-23T18:10:55.128Z"
   }
  },
  "partidos": {
@@ -1304,7 +1310,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-23T18:02:08.191Z",
+ "ultima_corrida": "2026-12-23T18:10:55.128Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1329,11 +1335,11 @@
    "costo_equivalente_usd": 0.0835
   },
   "23-12-2026": {
-   "llamadas": 39,
-   "titulos": 81,
-   "tokens_entrada": 198653,
-   "tokens_salida": 6775,
-   "costo_equivalente_usd": 0.0386
+   "llamadas": 40,
+   "titulos": 87,
+   "tokens_entrada": 204137,
+   "tokens_salida": 7053,
+   "costo_equivalente_usd": 0.0397
   }
  }
 }
