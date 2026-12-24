@@ -641,6 +641,11 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/liga-profesional-de-futbol/los-antecedentes-de-azconzabal-en-el-norte-que-ilusionan-a-central-cordoba-id775454.html",
+   "https://www.tycsports.com/liga-profesional-de-futbol/dupla-orsi-gomez-segunda-temporada-para-platense-el-regalo-de-navidad-es-el-sentido-de-pertenencia-id776276.html",
+   "https://www.tycsports.com/liga-profesional-de-futbol/volvio-gustavo-quinteros-que-cambios-vienen-velez-id776297.html",
+   "https://www.tycsports.com/boca-juniors/conmebol-revelo-la-millonaria-suma-que-gano-boca-por-la-copa-sudamericana-id776270.html",
+   "https://www.tycsports.com/premier-league/por-que-en-inglaterra-se-juega-al-futbol-durante-las-fiestas-y-en-argentina-no-id776067.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/partido-mayor-distancia-geografica-de-toda-la-primera-division-id776202.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/el-ranking-de-los-10-jugadores-mas-valiosos-del-futbol-argentino-2026-id776090.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/vota-quienes-fueron-los-mejores-mediocampistas-del-ano-en-el-futbol-argentino-id775982.html",
@@ -1177,59 +1182,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T11:20:52.531Z"
+   "ultima_ok": "2026-12-24T11:31:12.627Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T11:20:52.531Z"
+   "ultima_ok": "2026-12-24T11:31:12.627Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T11:20:52.531Z"
+   "ultima_ok": "2026-12-24T11:31:12.627Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T11:20:52.531Z"
+   "ultima_ok": "2026-12-24T11:31:12.627Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T11:20:52.531Z",
+   "ultima_ok": "2026-12-24T11:31:12.627Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T11:20:52.531Z"
+   "ultima_ok": "2026-12-24T11:31:12.627Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-24T11:20:52.531Z"
+   "ultima_ok": "2026-12-24T11:31:12.627Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T11:20:52.531Z"
+   "ultima_ok": "2026-12-24T11:31:12.627Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T11:20:52.531Z",
+   "ultima_ok": "2026-12-24T11:31:12.627Z",
    "ultima_falla": "2026-12-24T08:01:22.699Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T11:20:52.531Z",
+   "ultima_ok": "2026-12-24T11:31:12.627Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T11:20:52.531Z"
+   "ultima_ok": "2026-12-24T11:31:12.627Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T11:20:52.531Z"
+   "ultima_ok": "2026-12-24T11:31:12.627Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T11:20:52.531Z"
+   "ultima_ok": "2026-12-24T11:31:12.627Z"
   }
  },
  "partidos": {
@@ -1430,7 +1435,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-24T11:20:52.531Z",
+ "ultima_corrida": "2026-12-24T11:31:12.627Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1462,11 +1467,11 @@
    "costo_equivalente_usd": 0.0929
   },
   "24-12-2026": {
-   "llamadas": 9,
-   "titulos": 14,
-   "tokens_entrada": 47800,
-   "tokens_salida": 1846,
-   "costo_equivalente_usd": 0.0093
+   "llamadas": 10,
+   "titulos": 19,
+   "tokens_entrada": 53278,
+   "tokens_salida": 2271,
+   "costo_equivalente_usd": 0.0105
   }
  }
 }
