@@ -47,6 +47,7 @@
    "https://assets1.afa.com.ar/2025/LEA-2026/OCTUBRE/Boletin-6958-Biss.pdf"
   ],
   "AFA Noticias": [
+   "la-asociacion-del-futbol-argentino-su-dirigencia-y-los-clubes-del-pais-hacen-llegar-sus-mejores-deseos-en-estas-fiestas",
    "hace-75-anos-river-consiguio-un-triunfo-historico-ante-real-madrid",
    "todos-los-campeones-del-futbol-juvenil-2026",
    "la-agenda-de-la-afa",
@@ -1171,59 +1172,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T05:01:26.966Z"
+   "ultima_ok": "2026-12-24T05:11:25.744Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T05:01:26.966Z"
+   "ultima_ok": "2026-12-24T05:11:25.744Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T05:01:26.966Z"
+   "ultima_ok": "2026-12-24T05:11:25.744Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T05:01:26.966Z"
+   "ultima_ok": "2026-12-24T05:11:25.744Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T05:01:26.966Z",
+   "ultima_ok": "2026-12-24T05:11:25.744Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T05:01:26.966Z"
+   "ultima_ok": "2026-12-24T05:11:25.744Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-24T05:01:26.966Z"
+   "ultima_ok": "2026-12-24T05:11:25.744Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T05:01:26.966Z"
+   "ultima_ok": "2026-12-24T05:11:25.744Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T05:01:26.966Z",
+   "ultima_ok": "2026-12-24T05:11:25.744Z",
    "ultima_falla": "2026-12-23T21:50:55.154Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T05:01:26.966Z",
+   "ultima_ok": "2026-12-24T05:11:25.744Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T05:01:26.966Z"
+   "ultima_ok": "2026-12-24T05:11:25.744Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T05:01:26.966Z"
+   "ultima_ok": "2026-12-24T05:11:25.744Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T04:50:53.347Z"
+   "ultima_ok": "2026-12-24T05:11:25.744Z"
   }
  },
  "partidos": {
@@ -1424,7 +1425,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-24T05:01:26.966Z",
+ "ultima_corrida": "2026-12-24T05:11:25.744Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1456,11 +1457,11 @@
    "costo_equivalente_usd": 0.0929
   },
   "24-12-2026": {
-   "llamadas": 5,
-   "titulos": 8,
-   "tokens_entrada": 26539,
-   "tokens_salida": 1580,
-   "costo_equivalente_usd": 0.0055
+   "llamadas": 6,
+   "titulos": 9,
+   "tokens_entrada": 31849,
+   "tokens_salida": 1586,
+   "costo_equivalente_usd": 0.0064
   }
  }
 }
