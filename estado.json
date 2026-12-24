@@ -128,6 +128,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/futbol-primera/mapa-tecnicos-primera-division-liga-profesional_0_lagNHOwsFG.html",
    "https://www.ole.com.ar/independiente/independiente-gustavo-alvarez-mercado-pases-rojo-jugadores-refuerzos_0_HYMwKHMHep.html",
    "https://www.ole.com.ar/boca-juniors/boca-competencia-puesto-equipo-lautaro-blanco-malcom-braida-vacaciones-juntos_0_J7WxB9Z5IS.html",
    "https://www.ole.com.ar/futbol-primera/alumni-estudiantil-porteno-futbol-primera-clubes-historicos-desaparecieron-argentina_0_MluWEJK9z4.html",
@@ -661,6 +662,8 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/independiente/gustavo-alvarez-hablo-por-primera-vez-como-dt-de-independiente-fijo-objetivos-id776319.html",
+   "https://www.tycsports.com/river-plate/river-sondeo-alex-arce-independiente-rivadavia-goleador-copa-libertadores-id776307.html",
    "https://www.tycsports.com/san-lorenzo/san-lorenzo-casos-cuello-farias-tripichio-chances-de-que-se-vayan-id776315.html",
    "https://www.tycsports.com/boca-juniors/universidad-de-chile-y-boca-negocianes-camilo-rey-domenech-id776311.html",
    "https://www.tycsports.com/independiente/independiente-ivan-morales-prestamo-rescindido-argentinos-juniors-id776312.html",
@@ -1224,59 +1227,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:01:27.021Z"
+   "ultima_ok": "2026-12-24T17:10:54.791Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:01:27.021Z"
+   "ultima_ok": "2026-12-24T17:10:54.791Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:01:27.021Z"
+   "ultima_ok": "2026-12-24T17:10:54.791Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:01:27.021Z"
+   "ultima_ok": "2026-12-24T17:10:54.791Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:01:27.021Z",
+   "ultima_ok": "2026-12-24T17:10:54.791Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:01:27.021Z"
+   "ultima_ok": "2026-12-24T17:10:54.791Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-24T17:01:27.021Z"
+   "ultima_ok": "2026-12-24T17:10:54.791Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:01:27.021Z"
+   "ultima_ok": "2026-12-24T17:10:54.791Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:01:27.021Z",
+   "ultima_ok": "2026-12-24T17:10:54.791Z",
    "ultima_falla": "2026-12-24T08:01:22.699Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:01:27.021Z",
+   "ultima_ok": "2026-12-24T17:10:54.791Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:01:27.021Z"
+   "ultima_ok": "2026-12-24T17:10:54.791Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:01:27.021Z"
+   "ultima_ok": "2026-12-24T17:10:54.791Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T16:51:02.103Z"
+   "ultima_ok": "2026-12-24T17:10:54.791Z"
   }
  },
  "partidos": {
@@ -1477,7 +1480,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-24T17:01:27.021Z",
+ "ultima_corrida": "2026-12-24T17:10:54.791Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1509,11 +1512,11 @@
    "costo_equivalente_usd": 0.0929
   },
   "24-12-2026": {
-   "llamadas": 33,
-   "titulos": 61,
-   "tokens_entrada": 175717,
-   "tokens_salida": 4671,
-   "costo_equivalente_usd": 0.0334
+   "llamadas": 34,
+   "titulos": 64,
+   "tokens_entrada": 181128,
+   "tokens_salida": 4818,
+   "costo_equivalente_usd": 0.0344
   }
  }
 }
