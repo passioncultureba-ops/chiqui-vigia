@@ -47,11 +47,12 @@
    "https://assets1.afa.com.ar/2025/LEA-2026/OCTUBRE/Boletin-6958-Biss.pdf"
   ],
   "AFA Noticias": [
+   "raul-madero-una-pieza-fundamental-en-el-camino-hacia-mexico-1986",
+   "se-dieron-a-conocer-los-fixtures-de-la-temporada-2027-de-la-primera-nacional-primera-b-y-primera-c",
    "la-asociacion-del-futbol-argentino-su-dirigencia-y-los-clubes-del-pais-hacen-llegar-sus-mejores-deseos-en-estas-fiestas",
    "hace-75-anos-river-consiguio-un-triunfo-historico-ante-real-madrid",
    "todos-los-campeones-del-futbol-juvenil-2026",
    "la-agenda-de-la-afa",
-   "se-dieron-a-conocer-los-fixtures-de-la-temporada-2027-de-la-primera-nacional-primera-b-y-primera-c",
    "sorteo-de-la-liga-profesional-2027",
    "todos-los-campeones-de-los-torneos-conmebol-del-2026",
    "la-afa-y-southgilmore-relanzan-el-proyecto-de-tres-amistosos-de-la-seleccion-argentina-en-asia",
@@ -128,6 +129,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/boca-juniors/interes-boca-tiago-palacios-tomas-aranda-alan-velasco_0_PK5q18zkca.html",
    "https://www.ole.com.ar/futbol-primera/mapa-tecnicos-primera-division-liga-profesional_0_lagNHOwsFG.html",
    "https://www.ole.com.ar/independiente/independiente-gustavo-alvarez-mercado-pases-rojo-jugadores-refuerzos_0_HYMwKHMHep.html",
    "https://www.ole.com.ar/boca-juniors/boca-competencia-puesto-equipo-lautaro-blanco-malcom-braida-vacaciones-juntos_0_J7WxB9Z5IS.html",
@@ -1227,59 +1229,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:10:54.791Z"
+   "ultima_ok": "2026-12-24T17:21:07.772Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:10:54.791Z"
+   "ultima_ok": "2026-12-24T17:21:07.772Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:10:54.791Z"
+   "ultima_ok": "2026-12-24T17:21:07.772Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:10:54.791Z"
+   "ultima_ok": "2026-12-24T17:21:07.772Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:10:54.791Z",
+   "ultima_ok": "2026-12-24T17:21:07.772Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:10:54.791Z"
+   "ultima_ok": "2026-12-24T17:21:07.772Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-24T17:10:54.791Z"
+   "ultima_ok": "2026-12-24T17:21:07.772Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:10:54.791Z"
+   "ultima_ok": "2026-12-24T17:21:07.772Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:10:54.791Z",
+   "ultima_ok": "2026-12-24T17:21:07.772Z",
    "ultima_falla": "2026-12-24T08:01:22.699Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:10:54.791Z",
+   "ultima_ok": "2026-12-24T17:21:07.772Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:10:54.791Z"
+   "ultima_ok": "2026-12-24T17:21:07.772Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:10:54.791Z"
+   "ultima_ok": "2026-12-24T17:21:07.772Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T17:10:54.791Z"
+   "ultima_ok": "2026-12-24T17:21:07.772Z"
   }
  },
  "partidos": {
@@ -1480,7 +1482,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-24T17:10:54.791Z",
+ "ultima_corrida": "2026-12-24T17:21:07.772Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1512,11 +1514,11 @@
    "costo_equivalente_usd": 0.0929
   },
   "24-12-2026": {
-   "llamadas": 34,
-   "titulos": 64,
-   "tokens_entrada": 181128,
-   "tokens_salida": 4818,
-   "costo_equivalente_usd": 0.0344
+   "llamadas": 35,
+   "titulos": 66,
+   "tokens_entrada": 186472,
+   "tokens_salida": 4829,
+   "costo_equivalente_usd": 0.0354
   }
  }
 }
