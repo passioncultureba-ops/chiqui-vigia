@@ -128,6 +128,8 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/rosario-central/rosario-central-festejo-137anos_0_Fjuopf60sV.html",
+   "https://www.ole.com.ar/rosario-central/rosario-central-celebro-137-aniversario_3_sfhpOT9KtK.html",
    "https://www.ole.com.ar/rosario-central/festejos-rosario-central-aniversario_3_wMkX70qcrd.html",
    "https://www.ole.com.ar/futbol-primera/jugadores-argentinos-quedan-libres-11-ideal-pase-poder_0_95p8bwfX8K.html",
    "https://www.ole.com.ar/river-plate/paulo-ferrari-hablo-salida-central-llegada-river-trabajar-ponzio_0_DbWUiEhjwt.html",
@@ -642,12 +644,13 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/gaming/guia-para-padres-como-mejorar-la-motricidad-fina-en-los-ninos-a-traves-de-peppa-pig-id776304.html",
    "https://www.tycsports.com/independiente/matias-abaldo-independiente-grecia-mercado-de-pases--id776303.html",
    "https://www.tycsports.com/gaming/sapo-pepe-3-plantillas-para-imprimir-y-colorear-en-familia-id776301.html",
    "https://www.tycsports.com/gaming/la-granja-de-zenon-3-plantillas-del-caballo-percheron-para-colorear-id776300.html",
    "https://www.tycsports.com/gaming/el-cruce-entre-momo-y-maurito-tras-la-pelea-en-parense-de-manos-id776299.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/los-antecedentes-de-azconzabal-en-el-norte-que-ilusionan-a-central-cordoba-id775454.html",
-   "https://www.tycsports.com/liga-profesional-de-futbol/dupla-orsi-gomez-segunda-temporada-para-platense-el-regalo-de-navidad-es-el-sentido-de-pertenencia-id776276.html",
+   "https://www.tycsports.com/liga-profesional-de-futbol/orsi-gomez-segunda-temporada-para-platense-el-regalo-de-navidad-es-el-sentido-de-pertenencia-id776276.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/volvio-gustavo-quinteros-que-cambios-vienen-velez-id776297.html",
    "https://www.tycsports.com/boca-juniors/conmebol-revelo-la-millonaria-suma-que-gano-boca-por-la-copa-sudamericana-id776270.html",
    "https://www.tycsports.com/premier-league/por-que-en-inglaterra-se-juega-al-futbol-durante-las-fiestas-y-en-argentina-no-id776067.html",
@@ -758,6 +761,7 @@
    "https://www.tycsports.com/san-lorenzo/san-lorenzo-le-rescindio-el-contrato-a-gustavo-del-prete-id776087.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/todas-las-sentencias-en-el-juicio-por-la-muerte-de-maradona-luque-y-cosachov-fueron-declarados-culpables-id776088.html",
    "https://www.tycsports.com/river-plate/cuando-juegan-boca-vs-river-en-la-liga-profesional-2027-fecha-y-sede-de-los-dos-superclasicos-id776047.html",
+   "https://www.tycsports.com/liga-profesional-de-futbol/dupla-orsi-gomez-segunda-temporada-para-platense-el-regalo-de-navidad-es-el-sentido-de-pertenencia-id776276.html",
    "https://www.tycsports.com/river-plate/el-picante-intercambio-entre-equi-fernandez-y-medina-por-boca-y-river-les-rompimos-el-o-id776082.html",
    "https://www.tycsports.com/seleccion-argentina/paredes-revelo-su-charla-con-scaloni-sobre-su-futuro-en-la-seleccion-argentina-quiere-que-sea-parte-id776084.html",
    "https://www.tycsports.com/gaming/la-pelicula-the-legend-of-zelda-presento-su-primer-trailer-cuando-se-estrena-en-argentina-id776083.html",
@@ -1187,59 +1191,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T12:31:14.274Z"
+   "ultima_ok": "2026-12-24T12:40:54.956Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T12:31:14.274Z"
+   "ultima_ok": "2026-12-24T12:40:54.956Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T12:31:14.274Z"
+   "ultima_ok": "2026-12-24T12:40:54.956Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T12:31:14.274Z"
+   "ultima_ok": "2026-12-24T12:40:54.956Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T12:31:14.274Z",
+   "ultima_ok": "2026-12-24T12:40:54.956Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T12:31:14.274Z"
+   "ultima_ok": "2026-12-24T12:40:54.956Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-24T12:31:14.274Z"
+   "ultima_ok": "2026-12-24T12:40:54.956Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T12:31:14.274Z"
+   "ultima_ok": "2026-12-24T12:40:54.956Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T12:31:14.274Z",
+   "ultima_ok": "2026-12-24T12:40:54.956Z",
    "ultima_falla": "2026-12-24T08:01:22.699Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T12:31:14.274Z",
+   "ultima_ok": "2026-12-24T12:40:54.956Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T12:31:14.274Z"
+   "ultima_ok": "2026-12-24T12:40:54.956Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T12:31:14.274Z"
+   "ultima_ok": "2026-12-24T12:40:54.956Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-24T12:31:14.274Z"
+   "ultima_ok": "2026-12-24T12:40:54.956Z"
   }
  },
  "partidos": {
@@ -1440,7 +1444,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-24T12:31:14.274Z",
+ "ultima_corrida": "2026-12-24T12:40:54.956Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1472,11 +1476,11 @@
    "costo_equivalente_usd": 0.0929
   },
   "24-12-2026": {
-   "llamadas": 14,
-   "titulos": 24,
-   "tokens_entrada": 74472,
-   "tokens_salida": 2436,
-   "costo_equivalente_usd": 0.0142
+   "llamadas": 15,
+   "titulos": 28,
+   "tokens_entrada": 79887,
+   "tokens_salida": 2653,
+   "costo_equivalente_usd": 0.0153
   }
  }
 }
