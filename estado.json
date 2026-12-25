@@ -47,6 +47,7 @@
    "https://assets1.afa.com.ar/2025/LEA-2026/OCTUBRE/Boletin-6958-Biss.pdf"
   ],
   "AFA Noticias": [
+   "clubes-afiliados-2025",
    "raul-madero-una-pieza-fundamental-en-el-camino-hacia-mexico-1986",
    "se-dieron-a-conocer-los-fixtures-de-la-temporada-2027-de-la-primera-nacional-primera-b-y-primera-c",
    "la-asociacion-del-futbol-argentino-su-dirigencia-y-los-clubes-del-pais-hacen-llegar-sus-mejores-deseos-en-estas-fiestas",
@@ -1361,59 +1362,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T21:20:52.677Z"
+   "ultima_ok": "2026-12-25T21:31:06.327Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T21:20:52.677Z"
+   "ultima_ok": "2026-12-25T21:31:06.327Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T21:20:52.677Z"
+   "ultima_ok": "2026-12-25T21:31:06.327Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T21:20:52.677Z"
+   "ultima_ok": "2026-12-25T21:31:06.327Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T21:20:52.677Z",
+   "ultima_ok": "2026-12-25T21:31:06.327Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T21:20:52.677Z"
+   "ultima_ok": "2026-12-25T21:31:06.327Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-25T21:20:52.677Z"
+   "ultima_ok": "2026-12-25T21:31:06.327Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T21:20:52.677Z"
+   "ultima_ok": "2026-12-25T21:31:06.327Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T21:20:52.677Z",
+   "ultima_ok": "2026-12-25T21:31:06.327Z",
    "ultima_falla": "2026-12-24T08:01:22.699Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T21:20:52.677Z",
+   "ultima_ok": "2026-12-25T21:31:06.327Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T21:20:52.677Z"
+   "ultima_ok": "2026-12-25T21:31:06.327Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T21:20:52.677Z"
+   "ultima_ok": "2026-12-25T21:31:06.327Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T21:20:52.677Z"
+   "ultima_ok": "2026-12-25T21:31:06.327Z"
   }
  },
  "partidos": {
@@ -1614,7 +1615,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-25T21:20:52.677Z",
+ "ultima_corrida": "2026-12-25T21:31:06.327Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1653,11 +1654,11 @@
    "costo_equivalente_usd": 0.0687
   },
   "25-12-2026": {
-   "llamadas": 40,
-   "titulos": 70,
-   "tokens_entrada": 212977,
-   "tokens_salida": 3979,
-   "costo_equivalente_usd": 0.0396
+   "llamadas": 41,
+   "titulos": 71,
+   "tokens_entrada": 218248,
+   "tokens_salida": 3985,
+   "costo_equivalente_usd": 0.0405
   }
  }
 }
