@@ -129,6 +129,8 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/river-plate/manseros-santiaguenos-river-boca-ponzio-tevez_0_xSqbFCxrZD.html",
+   "https://www.ole.com.ar/racing/racing-san-lorenzo-alexis-cuello_0_gZiWCza8wn.html",
    "https://www.ole.com.ar/godoy-cruz/messi-eldense-compra-pino-godoy-cruz_0_wKA4ySfPeW.html",
    "https://www.ole.com.ar/boca-juniors/boca-juniors-patrice-evra-riquelme-roman-despedida-carlos-tevez_0_ptbwCdXtOa.html",
    "https://www.ole.com.ar/boca-juniors/erica-sonora-banda-di-lollo-llevo-casa-celebrar-navidad_3_2f6b3jydz8.html",
@@ -715,6 +717,8 @@
    "https://www.ole.com.ar/boca-juniors/boca-2027-puesto-puesto-refuerzos-quiere-arruabarrena_0_uOmN4DxHWt.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/river-plate/el-picante-posteo-que-tobias-ramirez-publico-y-luego-borro-quiero-la-libertadores-y-un-bostero-matar-river-id776371.html",
+   "https://www.tycsports.com/seleccion-argentina/seleccion-argentina-lionel-messi-navidad-rosario-id776369.html",
    "https://www.tycsports.com/premier-league/newcastle-vs-manchester-city-en-vivo-donde-ver-por-tv-y-online-id776015.html",
    "https://www.tycsports.com/premier-league/hull-city-vs-liverpool-en-vivo-donde-ver-por-tv-y-online-id776011.html",
    "https://www.tycsports.com/al-angulo/la-tregua-de-navidad-de-1914-el-partido-de-futbol-en-medio-de-la-primera-guerra-mundial-id776095.html",
@@ -1349,59 +1353,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T19:41:24.300Z"
+   "ultima_ok": "2026-12-25T19:51:15.299Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T19:41:24.300Z"
+   "ultima_ok": "2026-12-25T19:51:15.299Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T19:41:24.300Z"
+   "ultima_ok": "2026-12-25T19:51:15.299Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T19:41:24.300Z"
+   "ultima_ok": "2026-12-25T19:51:15.299Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T19:41:24.300Z",
+   "ultima_ok": "2026-12-25T19:51:15.299Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T19:41:24.300Z"
+   "ultima_ok": "2026-12-25T19:51:15.299Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-25T19:41:24.300Z"
+   "ultima_ok": "2026-12-25T19:51:15.299Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T19:41:24.300Z"
+   "ultima_ok": "2026-12-25T19:51:15.299Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T19:41:24.300Z",
+   "ultima_ok": "2026-12-25T19:51:15.299Z",
    "ultima_falla": "2026-12-24T08:01:22.699Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T19:41:24.300Z",
+   "ultima_ok": "2026-12-25T19:51:15.299Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T19:41:24.300Z"
+   "ultima_ok": "2026-12-25T19:51:15.299Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T19:41:24.300Z"
+   "ultima_ok": "2026-12-25T19:51:15.299Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T19:41:24.300Z"
+   "ultima_ok": "2026-12-25T19:51:15.299Z"
   }
  },
  "partidos": {
@@ -1602,7 +1606,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-25T19:41:24.300Z",
+ "ultima_corrida": "2026-12-25T19:51:15.299Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1641,11 +1645,11 @@
    "costo_equivalente_usd": 0.0687
   },
   "25-12-2026": {
-   "llamadas": 33,
-   "titulos": 58,
-   "tokens_entrada": 175738,
-   "tokens_salida": 3276,
-   "costo_equivalente_usd": 0.0327
+   "llamadas": 34,
+   "titulos": 62,
+   "tokens_entrada": 181163,
+   "tokens_salida": 3474,
+   "costo_equivalente_usd": 0.0338
   }
  }
 }
