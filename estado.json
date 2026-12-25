@@ -1056,6 +1056,7 @@
    "235430",
    "235427",
    "235345",
+   "235478",
    "235477",
    "235476",
    "235475",
@@ -1075,8 +1076,8 @@
    "235458",
    "235457",
    "235456",
-   "235455",
    "235467",
+   "235455",
    "235454",
    "235453",
    "235452",
@@ -1087,7 +1088,6 @@
    "235447",
    "235446",
    "235445",
-   "235444",
    "235253",
    "235209",
    "235267",
@@ -1098,6 +1098,7 @@
    "235306",
    "235249",
    "235239",
+   "235444",
    "235443",
    "235442",
    "235441",
@@ -1289,59 +1290,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T00:31:10.604Z"
+   "ultima_ok": "2026-12-25T00:40:55.380Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T00:31:10.604Z"
+   "ultima_ok": "2026-12-25T00:40:55.380Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T00:31:10.604Z"
+   "ultima_ok": "2026-12-25T00:40:55.380Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T00:31:10.604Z"
+   "ultima_ok": "2026-12-25T00:40:55.380Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T00:31:10.604Z",
+   "ultima_ok": "2026-12-25T00:40:55.380Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T00:31:10.604Z"
+   "ultima_ok": "2026-12-25T00:40:55.380Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-25T00:31:10.604Z"
+   "ultima_ok": "2026-12-25T00:40:55.380Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T00:31:10.604Z"
+   "ultima_ok": "2026-12-25T00:40:55.380Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T00:31:10.604Z",
+   "ultima_ok": "2026-12-25T00:40:55.380Z",
    "ultima_falla": "2026-12-24T08:01:22.699Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T00:31:10.604Z",
+   "ultima_ok": "2026-12-25T00:40:55.380Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T00:31:10.604Z"
+   "ultima_ok": "2026-12-25T00:40:55.380Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T00:31:10.604Z"
+   "ultima_ok": "2026-12-25T00:40:55.380Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-25T00:10:55.286Z"
+   "ultima_ok": "2026-12-25T00:40:55.380Z"
   }
  },
  "partidos": {
@@ -1542,7 +1543,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-25T00:31:10.604Z",
+ "ultima_corrida": "2026-12-25T00:40:55.380Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1574,11 +1575,11 @@
    "costo_equivalente_usd": 0.0929
   },
   "24-12-2026": {
-   "llamadas": 65,
-   "titulos": 126,
-   "tokens_entrada": 346325,
-   "tokens_salida": 10518,
-   "costo_equivalente_usd": 0.0667
+   "llamadas": 66,
+   "titulos": 127,
+   "tokens_entrada": 351616,
+   "tokens_salida": 10584,
+   "costo_equivalente_usd": 0.0677
   }
  }
 }
