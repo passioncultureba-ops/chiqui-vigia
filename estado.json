@@ -732,6 +732,8 @@
    "https://www.ole.com.ar/belgrano/tremendo-recibimiento-belgrano-gigante-alberdi_3_VAMsNLCrqv.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/river-plate/bautista-goitia-river-plate-union-de-santa-fe-prestamo-id776391.html",
+   "https://www.tycsports.com/gaming/los-expertos-coinciden-3-dibujos-animados-que-ayudan-a-los-ninos-a-ser-mas-independientes-id776393.html",
    "https://www.tycsports.com/gaming/lilo-y-stitch-3-plantillas-para-imprimir-y-colorear-en-familia-id776392.html",
    "https://www.tycsports.com/gaming/la-creadora-de-harry-potter-defendio-a-la-serie-de-las-criticas-esta-vez-lo-hicimos-bien-id776390.html",
    "https://www.tycsports.com/gaming/guia-para-padres-como-utilizar-las-guerreras-k-pop-como-fuente-de-aprendizaje-id776389.html",
@@ -1144,8 +1146,8 @@
    "https://www.tycsports.com/independiente/independiente-liga-profesional-gustavo-alvarez-flamante-entrenador-id775837.html"
   ],
   "Solo Ascenso": [
+   "235487",
    "235479",
-   "235471",
    "235469",
    "235430",
    "235427",
@@ -1163,13 +1165,14 @@
    "235474",
    "235473",
    "235472",
+   "235471",
    "235470",
    "235468",
-   "235466",
    "235464",
    "235463",
    "235460",
    "235467",
+   "235466",
    "235465",
    "235462",
    "235461",
@@ -1180,7 +1183,6 @@
    "235455",
    "235454",
    "235453",
-   "235452",
    "235253",
    "235267",
    "235280",
@@ -1191,6 +1193,7 @@
    "235309",
    "235300",
    "235347",
+   "235452",
    "235232",
    "235239",
    "235238",
@@ -1392,59 +1395,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:21:15.962Z"
+   "ultima_ok": "2026-12-26T13:31:27.349Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:21:15.962Z"
+   "ultima_ok": "2026-12-26T13:31:27.349Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:21:15.962Z"
+   "ultima_ok": "2026-12-26T13:31:27.349Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:21:15.962Z"
+   "ultima_ok": "2026-12-26T13:31:27.349Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:21:15.962Z",
+   "ultima_ok": "2026-12-26T13:31:27.349Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:21:15.962Z"
+   "ultima_ok": "2026-12-26T13:31:27.349Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-26T13:21:15.962Z"
+   "ultima_ok": "2026-12-26T13:31:27.349Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:21:15.962Z"
+   "ultima_ok": "2026-12-26T13:31:27.349Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:21:15.962Z",
+   "ultima_ok": "2026-12-26T13:31:27.349Z",
    "ultima_falla": "2026-12-24T08:01:22.699Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:21:15.962Z",
+   "ultima_ok": "2026-12-26T13:31:27.349Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:21:15.962Z"
+   "ultima_ok": "2026-12-26T13:31:27.349Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:21:15.962Z"
+   "ultima_ok": "2026-12-26T13:31:27.349Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:10:53.861Z"
+   "ultima_ok": "2026-12-26T13:31:27.349Z"
   }
  },
  "partidos": {
@@ -1645,7 +1648,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-26T13:21:15.962Z",
+ "ultima_corrida": "2026-12-26T13:31:27.349Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1691,11 +1694,11 @@
    "costo_equivalente_usd": 0.0525
   },
   "26-12-2026": {
-   "llamadas": 8,
-   "titulos": 18,
-   "tokens_entrada": 42757,
-   "tokens_salida": 1010,
-   "costo_equivalente_usd": 0.0079
+   "llamadas": 9,
+   "titulos": 21,
+   "tokens_entrada": 48121,
+   "tokens_salida": 1301,
+   "costo_equivalente_usd": 0.009
   }
  }
 }
