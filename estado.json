@@ -131,6 +131,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/boca-juniors/sueno-cumplido-final-inesperado-va-libre-boca-acuerda-fichaje-estudiantes_0_QYq69wmjec.html",
    "https://www.ole.com.ar/river-plate/river-plate-alex-arce-independiente-rivadavia-agente-mercado-pases_0_8Z2Q0phDL6.html",
    "https://www.ole.com.ar/futbol-ascenso/primera-c/lobo-cordone-leandro-alem-entrenador-primera-c_0_LX3Bz7iI5M.html",
    "https://www.ole.com.ar/futbol-primera/deportivo-madryn-refuerzo-fernando-valenzuela-surgio-racing-seleccion-juegos-olimpicos_0_MT4J3A0DZb.html",
@@ -729,10 +730,11 @@
    "https://www.ole.com.ar/boca-juniors/boca-anuncio-tendencia-asistente-virtual-bostero-via-chat-socios-whatsapp_0_aTLL7fNNv0.html",
    "https://www.ole.com.ar/boca-juniors/boca-tatuaje-viral-alan-velasco-sudamericana-copa-argentina-record-25-dias_0_yqZdLRGurL.html",
    "https://www.ole.com.ar/futbol-primera/carlos-tevez-boca-bianchi-seleccion-futbol-primera-ping-pong-ole-test_0_svelNDQJzX.html",
-   "https://www.ole.com.ar/boca-juniors/carlos-tevez-diferencia-jugar-barrio-champions-mona-mejores-companeros_3_RQh7QOjm0N.html",
-   "https://www.ole.com.ar/boca-juniors/miguel-merentiel-futuro-renovacion-contrato-boca-2027-juan-roman-riquelme-leandro-paredes_0_fH8bMSmTz1.html"
+   "https://www.ole.com.ar/boca-juniors/carlos-tevez-diferencia-jugar-barrio-champions-mona-mejores-companeros_3_RQh7QOjm0N.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/serie-a/dybala-balance-ano-roma-revelo-sera-carrera-2027-id776412.html",
+   "https://www.tycsports.com/boca-juniors/la-9-la-11-y-mas-las-camisetas-de-boca-que-tendran-nuevo-dueno-en-2027-id776410.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/tomas-palacios-operacion-estudiantes-de-la-plata-recuperacion-id776405.html",
    "https://www.tycsports.com/serie-a/la-fecha-limite-que-tendra-real-madrid-para-recuperar-a-nico-paz-id776408.html",
    "https://www.tycsports.com/boca-juniors/boca-rechazo-una-oferta-de-europa-y-acordo-la-salida-de-maximiliano-zalazar-a-atletico-tucuman-id776406.html",
@@ -1412,59 +1414,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:02:05.448Z"
+   "ultima_ok": "2026-12-26T18:10:53.941Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:02:05.448Z"
+   "ultima_ok": "2026-12-26T18:10:53.941Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:02:05.448Z"
+   "ultima_ok": "2026-12-26T18:10:53.941Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:02:05.448Z"
+   "ultima_ok": "2026-12-26T18:10:53.941Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:02:05.448Z",
+   "ultima_ok": "2026-12-26T18:10:53.941Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:02:05.448Z"
+   "ultima_ok": "2026-12-26T18:10:53.941Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-26T18:02:05.448Z"
+   "ultima_ok": "2026-12-26T18:10:53.941Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:02:05.448Z"
+   "ultima_ok": "2026-12-26T18:10:53.941Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:02:05.448Z",
+   "ultima_ok": "2026-12-26T18:10:53.941Z",
    "ultima_falla": "2026-12-24T08:01:22.699Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:02:05.448Z",
+   "ultima_ok": "2026-12-26T18:10:53.941Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:02:05.448Z"
+   "ultima_ok": "2026-12-26T18:10:53.941Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:02:05.448Z"
+   "ultima_ok": "2026-12-26T18:10:53.941Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T17:40:59.624Z"
+   "ultima_ok": "2026-12-26T18:10:53.941Z"
   }
  },
  "partidos": {
@@ -1665,7 +1667,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-26T18:02:05.448Z",
+ "ultima_corrida": "2026-12-26T18:10:53.941Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1711,11 +1713,11 @@
    "costo_equivalente_usd": 0.0525
   },
   "26-12-2026": {
-   "llamadas": 30,
-   "titulos": 53,
-   "tokens_entrada": 159801,
-   "tokens_salida": 3291,
-   "costo_equivalente_usd": 0.0297
+   "llamadas": 31,
+   "titulos": 56,
+   "tokens_entrada": 165201,
+   "tokens_salida": 3483,
+   "costo_equivalente_usd": 0.0308
   }
  }
 }
