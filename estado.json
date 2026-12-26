@@ -130,6 +130,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/boca-juniors/picante-video-viral-equi-fernandez-vacaciones-olvida-boca-river_0_Uis82I3vAA.html",
    "https://www.ole.com.ar/boca-juniors/picante-video-viral-equi-fernandez-vacaciones_3_4taNi1NXJZ.html",
    "https://www.ole.com.ar/defensa-y-justicia/defensa-justicia-laburantes-cocineros_0_NrnWHauFkx.html",
    "https://www.ole.com.ar/defensa-y-justicia/licha-martinez-cebaba-mates_3_3nKoIgYRZa.html",
@@ -728,10 +729,10 @@
    "https://www.ole.com.ar/river-plate/lucas-zelarayan-ritmo-hinchada-belgrano-banderazo-previo-final-river_3_1xQTLKILMi.html",
    "https://www.ole.com.ar/futbol-primera/abaldo-independiente-aris-salonica-mercado-pases-salida_0_4iDiYiswDf.html",
    "https://www.ole.com.ar/belgrano/cuadro-foto-plantel-belgrano-gente-previo-trofeo-campeones-river_3_wrhGfUbSr4.html",
-   "https://www.ole.com.ar/belgrano/tremendo-recibimiento-belgrano-gigante-alberdi_3_VAMsNLCrqv.html",
-   "https://www.ole.com.ar/river-plate/santiago-beltran-pura-foto-firmas-hinchas_3_XcEtTCstQA.html"
+   "https://www.ole.com.ar/belgrano/tremendo-recibimiento-belgrano-gigante-alberdi_3_VAMsNLCrqv.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/gaming/lilo-y-stitch-3-plantillas-para-imprimir-y-colorear-en-familia-id776392.html",
    "https://www.tycsports.com/gaming/la-creadora-de-harry-potter-defendio-a-la-serie-de-las-criticas-esta-vez-lo-hicimos-bien-id776390.html",
    "https://www.tycsports.com/gaming/guia-para-padres-como-utilizar-las-guerreras-k-pop-como-fuente-de-aprendizaje-id776389.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/vota-quienes-fueron-los-mejores-delanteros-del-ano-en-el-futbol-argentino-id776232.html",
@@ -1391,59 +1392,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:01:28.475Z"
+   "ultima_ok": "2026-12-26T13:10:53.861Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:01:28.475Z"
+   "ultima_ok": "2026-12-26T13:10:53.861Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:01:28.475Z"
+   "ultima_ok": "2026-12-26T13:10:53.861Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:01:28.475Z"
+   "ultima_ok": "2026-12-26T13:10:53.861Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:01:28.475Z",
+   "ultima_ok": "2026-12-26T13:10:53.861Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:01:28.475Z"
+   "ultima_ok": "2026-12-26T13:10:53.861Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-26T13:01:28.475Z"
+   "ultima_ok": "2026-12-26T13:10:53.861Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:01:28.475Z"
+   "ultima_ok": "2026-12-26T13:10:53.861Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:01:28.475Z",
+   "ultima_ok": "2026-12-26T13:10:53.861Z",
    "ultima_falla": "2026-12-24T08:01:22.699Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:01:28.475Z",
+   "ultima_ok": "2026-12-26T13:10:53.861Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:01:28.475Z"
+   "ultima_ok": "2026-12-26T13:10:53.861Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:01:28.475Z"
+   "ultima_ok": "2026-12-26T13:10:53.861Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T13:01:28.475Z"
+   "ultima_ok": "2026-12-26T13:10:53.861Z"
   }
  },
  "partidos": {
@@ -1644,7 +1645,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-26T13:01:28.475Z",
+ "ultima_corrida": "2026-12-26T13:10:53.861Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1690,11 +1691,11 @@
    "costo_equivalente_usd": 0.0525
   },
   "26-12-2026": {
-   "llamadas": 7,
-   "titulos": 16,
-   "tokens_entrada": 37422,
-   "tokens_salida": 997,
-   "costo_equivalente_usd": 0.007
+   "llamadas": 8,
+   "titulos": 18,
+   "tokens_entrada": 42757,
+   "tokens_salida": 1010,
+   "costo_equivalente_usd": 0.0079
   }
  }
 }
