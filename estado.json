@@ -1414,55 +1414,56 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:10:53.941Z"
+   "ultima_ok": "2026-12-26T18:21:15.211Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:10:53.941Z"
+   "ultima_ok": "2026-12-26T18:21:15.211Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:10:53.941Z"
+   "ultima_ok": "2026-12-26T18:21:15.211Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:10:53.941Z"
+   "ultima_ok": "2026-12-26T18:21:15.211Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:10:53.941Z",
+   "ultima_ok": "2026-12-26T18:21:15.211Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:10:53.941Z"
+   "ultima_ok": "2026-12-26T18:21:15.211Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-26T18:10:53.941Z"
+   "ultima_ok": "2026-12-26T18:21:15.211Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:10:53.941Z"
+   "ultima_ok": "2026-12-26T18:21:15.211Z"
   },
   "Promiedos": {
-   "fallas_seguidas": 0,
+   "fallas_seguidas": 1,
    "ultima_ok": "2026-12-26T18:10:53.941Z",
-   "ultima_falla": "2026-12-24T08:01:22.699Z"
+   "ultima_falla": "2026-12-26T18:21:15.211Z",
+   "ultimo_error": "HTTP 502"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:10:53.941Z",
+   "ultima_ok": "2026-12-26T18:21:15.211Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:10:53.941Z"
+   "ultima_ok": "2026-12-26T18:21:15.211Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T18:10:53.941Z"
+   "ultima_ok": "2026-12-26T18:21:15.211Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
@@ -1667,7 +1668,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-26T18:10:53.941Z",
+ "ultima_corrida": "2026-12-26T18:21:15.211Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
