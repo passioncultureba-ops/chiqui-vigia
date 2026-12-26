@@ -131,6 +131,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/river-plate/river-estadio-monumental-club-convocante-mundo-ranking-di-carlo-frase-movimiento-popular_0_EYfXb78Flg.html",
    "https://www.ole.com.ar/river-plate/river-plate-museo-copas-trofeo-campeones-clausura-mudanza_0_7O0y2HPFfO.html",
    "https://www.ole.com.ar/boca-juniors/sueno-cumplido-final-inesperado-va-libre-boca-acuerda-fichaje-estudiantes_0_QYq69wmjec.html",
    "https://www.ole.com.ar/river-plate/river-plate-alex-arce-independiente-rivadavia-agente-mercado-pases_0_8Z2Q0phDL6.html",
@@ -243,7 +244,6 @@
    "https://www.ole.com.ar/rosario-central/festejos-rosario-central-aniversario_3_wMkX70qcrd.html",
    "https://www.ole.com.ar/futbol-primera/jugadores-argentinos-quedan-libres-11-ideal-pase-poder_0_95p8bwfX8K.html",
    "https://www.ole.com.ar/river-plate/paulo-ferrari-hablo-salida-central-llegada-river-trabajar-ponzio_0_DbWUiEhjwt.html",
-   "https://www.ole.com.ar/river-plate/river-estadio-monumental-club-convocante-mundo-ranking-di-carlo-frase-movimiento-popular_0_EYfXb78Flg.html",
    "https://www.ole.com.ar/huracan/huracan-abel-poza-presidente-galindez_0_MPVbDgEG3H.html",
    "https://www.ole.com.ar/futbol-primera/sanlorenzo-fifa-nicolastripichio-inhibicion-matiascaruzzo_0_OClN7ICbgX.html",
    "https://www.ole.com.ar/boca-juniors/imagenes-ineditas-despedida-carlos-tevez_0_ZB3xeG9X78.html",
@@ -733,6 +733,7 @@
    "https://www.ole.com.ar/futbol-primera/carlos-tevez-boca-bianchi-seleccion-futbol-primera-ping-pong-ole-test_0_svelNDQJzX.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/liga-profesional-de-futbol/newells-cristian-tarragona-union-liga-profesional-id776415.html",
    "https://www.tycsports.com/premier-league/manchester-united-vs-nottingham-en-vivo-donde-ver-por-tv-y-online-id776159.html",
    "https://www.tycsports.com/premier-league/coventry-city-vs-chelsea-en-vivo-donde-ver-por-tv-y-online-id776154.html",
    "https://www.tycsports.com/premier-league/unai-emery-expuso-terminante-decision-garnacho-sin-minutos-aston-villa-id776418.html",
@@ -1420,59 +1421,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T19:51:47.607Z"
+   "ultima_ok": "2026-12-26T20:01:21.131Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T19:51:47.607Z"
+   "ultima_ok": "2026-12-26T20:01:21.131Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T19:51:47.607Z"
+   "ultima_ok": "2026-12-26T20:01:21.131Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T19:51:47.607Z"
+   "ultima_ok": "2026-12-26T20:01:21.131Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T19:51:47.607Z",
+   "ultima_ok": "2026-12-26T20:01:21.131Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T19:51:47.607Z"
+   "ultima_ok": "2026-12-26T20:01:21.131Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-26T19:51:47.607Z"
+   "ultima_ok": "2026-12-26T20:01:21.131Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T19:51:47.607Z"
+   "ultima_ok": "2026-12-26T20:01:21.131Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T19:51:47.607Z",
+   "ultima_ok": "2026-12-26T20:01:21.131Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T19:51:47.607Z",
+   "ultima_ok": "2026-12-26T20:01:21.131Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T19:51:47.607Z"
+   "ultima_ok": "2026-12-26T20:01:21.131Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T19:51:47.607Z"
+   "ultima_ok": "2026-12-26T20:01:21.131Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-26T19:51:47.607Z"
+   "ultima_ok": "2026-12-26T20:01:21.131Z"
   }
  },
  "partidos": {
@@ -1673,7 +1674,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-26T19:51:47.607Z",
+ "ultima_corrida": "2026-12-26T20:01:21.131Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1719,11 +1720,11 @@
    "costo_equivalente_usd": 0.0525
   },
   "26-12-2026": {
-   "llamadas": 36,
-   "titulos": 63,
-   "tokens_entrada": 191772,
-   "tokens_salida": 4174,
-   "costo_equivalente_usd": 0.0358
+   "llamadas": 37,
+   "titulos": 64,
+   "tokens_entrada": 197069,
+   "tokens_salida": 4302,
+   "costo_equivalente_usd": 0.0368
   }
  }
 }
