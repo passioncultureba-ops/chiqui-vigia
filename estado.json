@@ -131,6 +131,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/velez/quinteros-repetir-conseguimos-2024_3_Mh0swIfLHh.html",
    "https://www.ole.com.ar/river-plate/river-driussi-ponzio-lucasbeltran_0_kQNGHheeNr.html",
    "https://www.ole.com.ar/racing/racing-ubeda-campeon-2001_0_74TZieCl2u.html",
    "https://www.ole.com.ar/rosario-central/werner-dolor-titulos-perdidos-river-boca-rosario-central-2027-imagino-jugando-todas-finales_0_6KnC6jplf3.html",
@@ -729,10 +730,10 @@
    "https://www.ole.com.ar/belgrano/venimos-resultado_3_Oe5piPhw8r.html",
    "https://www.ole.com.ar/futbol-primera/matiascaruzzo-sanlorenzo-manager-ciclon-azulgrana_0_1RHfprMtKz.html",
    "https://www.ole.com.ar/river-plate/gesto-beltran-previa-river-vs-belgrano_3_iEmboOLjVy.html",
-   "https://www.ole.com.ar/colon/bonansea-colon-deportivo-madryn-final-primera-nacional-reducido_0_AZh1MzdTbc.html",
-   "https://www.ole.com.ar/futbol-ascenso/b-nacional/1-1-colon-madryn_3_MSbj9QuiUi.html"
+   "https://www.ole.com.ar/colon/bonansea-colon-deportivo-madryn-final-primera-nacional-reducido_0_AZh1MzdTbc.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/ecuador/futbol-de-ecuador/ecuador-club-futbol-acepto-ser-una-sad-sociedad-anonima-deportiva-id776451.html",
    "https://www.tycsports.com/gaming/el-juegazo-con-slimes-que-cuesta-menos-de-2-mil-pesos-id776452.html",
    "https://www.tycsports.com/serie-a/garnacho-presiona-irse-aston-villa-y-vuelve-a-estar-en-la-orbita-de-un-grande-de-italia-id776450.html",
    "https://www.tycsports.com/gaming/se-cayo-x-que-paso-y-cuando-vuelve-id776449.html",
@@ -1457,59 +1458,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:10:53.662Z"
+   "ultima_ok": "2026-12-27T15:20:55.315Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:10:53.662Z"
+   "ultima_ok": "2026-12-27T15:20:55.315Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:10:53.662Z"
+   "ultima_ok": "2026-12-27T15:20:55.315Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:10:53.662Z"
+   "ultima_ok": "2026-12-27T15:20:55.315Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:10:53.662Z",
+   "ultima_ok": "2026-12-27T15:20:55.315Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:10:53.662Z"
+   "ultima_ok": "2026-12-27T15:20:55.315Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-27T15:10:53.662Z"
+   "ultima_ok": "2026-12-27T15:20:55.315Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:10:53.662Z"
+   "ultima_ok": "2026-12-27T15:20:55.315Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:10:53.662Z",
+   "ultima_ok": "2026-12-27T15:20:55.315Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:10:53.662Z",
+   "ultima_ok": "2026-12-27T15:20:55.315Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:10:53.662Z"
+   "ultima_ok": "2026-12-27T15:20:55.315Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:10:53.662Z"
+   "ultima_ok": "2026-12-27T15:20:55.315Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:10:53.662Z"
+   "ultima_ok": "2026-12-27T15:20:55.315Z"
   }
  },
  "partidos": {
@@ -1710,7 +1711,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-27T15:10:53.662Z",
+ "ultima_corrida": "2026-12-27T15:20:55.315Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1763,11 +1764,11 @@
    "costo_equivalente_usd": 0.0537
   },
   "27-12-2026": {
-   "llamadas": 24,
-   "titulos": 38,
-   "tokens_entrada": 127551,
-   "tokens_salida": 2889,
-   "costo_equivalente_usd": 0.0241
+   "llamadas": 25,
+   "titulos": 40,
+   "tokens_entrada": 132866,
+   "tokens_salida": 2900,
+   "costo_equivalente_usd": 0.025
   }
  }
 }
