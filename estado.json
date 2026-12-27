@@ -131,6 +131,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/futbol-ascenso/pablolavallen-ferro-primeradivision-primeranacional-reducido-ascenso_0_kL1dpQZKxr.html",
    "https://www.ole.com.ar/estudiantes/tomas-palacios-operacion-rodilla-estudiantes-compra_0_nMY574RlRi.html",
    "https://www.ole.com.ar/boca-juniors/vuelven-van-boca-analiza-ofertas-jugadores-vasco-cuenta_0_ZTGVppJwYx.html",
    "https://www.ole.com.ar/independiente/independiente-gustavoalvarez-lucianonakis-pretemporada_0_XD5BxySuzY.html",
@@ -729,8 +730,7 @@
    "https://www.ole.com.ar/river-plate/river-plate-belgrano-trofeo-campeones_0_P9kV0nVYhy.html",
    "https://www.ole.com.ar/futbol-primera/gustavo-alvarez-entrenador-independiente-nakis_0_gjSAMT4qXv.html",
    "https://www.ole.com.ar/boca-juniors/boca-declaraciones-claudio-ubeda-copa-sudamericana-arriba-torneo-local_0_4ERektai7w.html",
-   "https://www.ole.com.ar/futbol-ascenso/deportivo-madryn-colon-primera-nacional-final-reducido-hora-ver-vivo-directo_0_QE1YZvPmO4.html",
-   "https://www.ole.com.ar/racing/racing-velez-guillermo-barros-schelotto_0_jaGdIMKjwO.html"
+   "https://www.ole.com.ar/futbol-ascenso/deportivo-madryn-colon-primera-nacional-final-reducido-hora-ver-vivo-directo_0_QE1YZvPmO4.html"
   ],
   "TyC Sports": [
    "https://www.tycsports.com/espana/la-liga/que-dijo-raphinha-sobre-la-chance-de-romper-el-record-de-messi-en-barcelona-id776433.html",
@@ -1431,59 +1431,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T00:31:12.323Z"
+   "ultima_ok": "2026-12-27T00:40:49.003Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T00:31:12.323Z"
+   "ultima_ok": "2026-12-27T00:40:49.003Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T00:31:12.323Z"
+   "ultima_ok": "2026-12-27T00:40:49.003Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T00:31:12.323Z"
+   "ultima_ok": "2026-12-27T00:40:49.003Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T00:31:12.323Z",
+   "ultima_ok": "2026-12-27T00:40:49.003Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T00:31:12.323Z"
+   "ultima_ok": "2026-12-27T00:40:49.003Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-27T00:31:12.323Z"
+   "ultima_ok": "2026-12-27T00:40:49.003Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T00:31:12.323Z"
+   "ultima_ok": "2026-12-27T00:40:49.003Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T00:31:12.323Z",
+   "ultima_ok": "2026-12-27T00:40:49.003Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T00:31:12.323Z",
+   "ultima_ok": "2026-12-27T00:40:49.003Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T00:31:12.323Z"
+   "ultima_ok": "2026-12-27T00:40:49.003Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T00:31:12.323Z"
+   "ultima_ok": "2026-12-27T00:40:49.003Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T00:31:12.323Z"
+   "ultima_ok": "2026-12-27T00:40:49.003Z"
   }
  },
  "partidos": {
@@ -1684,7 +1684,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-27T00:31:12.323Z",
+ "ultima_corrida": "2026-12-27T00:40:49.003Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1730,11 +1730,11 @@
    "costo_equivalente_usd": 0.0525
   },
   "26-12-2026": {
-   "llamadas": 50,
-   "titulos": 84,
-   "tokens_entrada": 266085,
-   "tokens_salida": 5063,
-   "costo_equivalente_usd": 0.0493
+   "llamadas": 51,
+   "titulos": 85,
+   "tokens_entrada": 271383,
+   "tokens_salida": 5193,
+   "costo_equivalente_usd": 0.0503
   }
  }
 }
