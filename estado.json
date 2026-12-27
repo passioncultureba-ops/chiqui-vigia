@@ -131,6 +131,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/velez/puso-exigencia-pelear-sudamericana_3_1KEAgfGB5U.html",
    "https://www.ole.com.ar/velez/quinteros-repetir-conseguimos-2024_3_Mh0swIfLHh.html",
    "https://www.ole.com.ar/river-plate/river-driussi-ponzio-lucasbeltran_0_kQNGHheeNr.html",
    "https://www.ole.com.ar/racing/racing-ubeda-campeon-2001_0_74TZieCl2u.html",
@@ -729,8 +730,7 @@
    "https://www.ole.com.ar/belgrano/llego-micro-belgrano-kempes_3_px6vFit5TS.html",
    "https://www.ole.com.ar/belgrano/venimos-resultado_3_Oe5piPhw8r.html",
    "https://www.ole.com.ar/futbol-primera/matiascaruzzo-sanlorenzo-manager-ciclon-azulgrana_0_1RHfprMtKz.html",
-   "https://www.ole.com.ar/river-plate/gesto-beltran-previa-river-vs-belgrano_3_iEmboOLjVy.html",
-   "https://www.ole.com.ar/colon/bonansea-colon-deportivo-madryn-final-primera-nacional-reducido_0_AZh1MzdTbc.html"
+   "https://www.ole.com.ar/river-plate/gesto-beltran-previa-river-vs-belgrano_3_iEmboOLjVy.html"
   ],
   "TyC Sports": [
    "https://www.tycsports.com/al-angulo/max-verstappen-jugara-la-copinha-el-curioso-homenaje-al-tetracampeon-de-la-formula-1-en-brasil-id776454.html",
@@ -1459,59 +1459,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:40:51.153Z"
+   "ultima_ok": "2026-12-27T15:51:14.986Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:40:51.153Z"
+   "ultima_ok": "2026-12-27T15:51:14.986Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:40:51.153Z"
+   "ultima_ok": "2026-12-27T15:51:14.986Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:40:51.153Z"
+   "ultima_ok": "2026-12-27T15:51:14.986Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:40:51.153Z",
+   "ultima_ok": "2026-12-27T15:51:14.986Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:40:51.153Z"
+   "ultima_ok": "2026-12-27T15:51:14.986Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-27T15:40:51.153Z"
+   "ultima_ok": "2026-12-27T15:51:14.986Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:40:51.153Z"
+   "ultima_ok": "2026-12-27T15:51:14.986Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:40:51.153Z",
+   "ultima_ok": "2026-12-27T15:51:14.986Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:40:51.153Z",
+   "ultima_ok": "2026-12-27T15:51:14.986Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:40:51.153Z"
+   "ultima_ok": "2026-12-27T15:51:14.986Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:40:51.153Z"
+   "ultima_ok": "2026-12-27T15:51:14.986Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T15:40:51.153Z"
+   "ultima_ok": "2026-12-27T15:51:14.986Z"
   }
  },
  "partidos": {
@@ -1712,7 +1712,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-27T15:40:51.153Z",
+ "ultima_corrida": "2026-12-27T15:51:14.986Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1765,11 +1765,11 @@
    "costo_equivalente_usd": 0.0537
   },
   "27-12-2026": {
-   "llamadas": 26,
-   "titulos": 41,
-   "tokens_entrada": 138174,
-   "tokens_salida": 3047,
-   "costo_equivalente_usd": 0.026
+   "llamadas": 27,
+   "titulos": 42,
+   "tokens_entrada": 143454,
+   "tokens_salida": 3171,
+   "costo_equivalente_usd": 0.027
   }
  }
 }
