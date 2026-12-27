@@ -131,6 +131,8 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/river-plate/river-plate-santiago-espindola_0_TmT4wr9YDQ.html",
+   "https://www.ole.com.ar/estudiantes/estudiantes-marchesin-acordado-sucesor-muslera_0_n36FLiVCCo.html",
    "https://www.ole.com.ar/talleres/talleres-frank-kudelka-primera-entrenamiento_0_bRnqblU9OY.html",
    "https://www.ole.com.ar/river-plate/cristianmedina-nicolastagliafico-leonardoponzio-stefanodicarlo-alexarce-yassinebounou-alvaromontoro-maurocoronel-lucasmartinezquarta-franciscoalvarez_0_WiHJAyrVeo.html",
    "https://www.ole.com.ar/racing/racing-mostaza-merlo-2001_0_XsFgXhIQaK.html",
@@ -728,11 +730,12 @@
    "https://www.ole.com.ar/futbol-ascenso/primera-nacional-deportivo-madryn-colon-partido-resultado-gol-36-segundos-reducido-ascenso_0_aYuNYwKfVX.html",
    "https://www.ole.com.ar/futbol-ascenso/b-nacional/polemica-previo-gol-madryn_3_jonzik868f.html",
    "https://www.ole.com.ar/futbol-ascenso/b-nacional/gol-36-segundos-madryn-metio-colon-final-reducido_3_nBlZFuCiRD.html",
-   "https://www.ole.com.ar/belgrano/belgrano-mona-cordoba_3_lDIDxI4M9N.html",
-   "https://www.ole.com.ar/belgrano/previa-belgrano-refresco-dia-sol_3_bXLXBIdgwA.html",
-   "https://www.ole.com.ar/futbol-primera/kempes-prepara-final_3_8pWe9nWNiA.html"
+   "https://www.ole.com.ar/belgrano/belgrano-mona-cordoba_3_lDIDxI4M9N.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/liga-profesional-de-futbol/vota-quien-fue-el-mejor-entrenador-del-ano-en-el-futbol-argentino-id776357.html",
+   "https://www.tycsports.com/river-plate/calendario-river-2027-rivales-fechas-claves-id776352.html",
+   "https://www.tycsports.com/boca-juniors/calendario-boca-2027-rivales-fechas-claves-id776254.html",
    "https://www.tycsports.com/gaming/manualidades-para-ninos-3-plantillas-de-hello-kitty-para-imprimir-y-colorear-id776444.html",
    "https://www.tycsports.com/espana/la-liga/que-dijo-raphinha-sobre-la-chance-de-romper-el-record-de-messi-en-barcelona-id776433.html",
    "https://www.tycsports.com/san-lorenzo/racing-san-lorenzo-cuello-compra-pase-reunion-mercado-de-pases-liga-profesional-id776431.html",
@@ -1440,59 +1443,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T12:20:50.648Z"
+   "ultima_ok": "2026-12-27T12:31:40.303Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T12:20:50.648Z"
+   "ultima_ok": "2026-12-27T12:31:40.303Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T12:20:50.648Z"
+   "ultima_ok": "2026-12-27T12:31:40.303Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T12:20:50.648Z"
+   "ultima_ok": "2026-12-27T12:31:40.303Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T12:20:50.648Z",
+   "ultima_ok": "2026-12-27T12:31:40.303Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T12:20:50.648Z"
+   "ultima_ok": "2026-12-27T12:31:40.303Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-27T12:20:50.648Z"
+   "ultima_ok": "2026-12-27T12:31:40.303Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T12:20:50.648Z"
+   "ultima_ok": "2026-12-27T12:31:40.303Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T12:20:50.648Z",
+   "ultima_ok": "2026-12-27T12:31:40.303Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T12:20:50.648Z",
+   "ultima_ok": "2026-12-27T12:31:40.303Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T12:20:50.648Z"
+   "ultima_ok": "2026-12-27T12:31:40.303Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T12:20:50.648Z"
+   "ultima_ok": "2026-12-27T12:31:40.303Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-27T12:20:50.648Z"
+   "ultima_ok": "2026-12-27T12:31:40.303Z"
   }
  },
  "partidos": {
@@ -1693,7 +1696,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-27T12:20:50.648Z",
+ "ultima_corrida": "2026-12-27T12:31:40.303Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1746,11 +1749,11 @@
    "costo_equivalente_usd": 0.0537
   },
   "27-12-2026": {
-   "llamadas": 10,
-   "titulos": 11,
-   "tokens_entrada": 52940,
-   "tokens_salida": 797,
-   "costo_equivalente_usd": 0.0099
+   "llamadas": 11,
+   "titulos": 16,
+   "tokens_entrada": 58391,
+   "tokens_salida": 1379,
+   "costo_equivalente_usd": 0.0112
   }
  }
 }
