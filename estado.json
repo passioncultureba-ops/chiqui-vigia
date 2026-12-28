@@ -131,6 +131,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/boca-juniors/colo-barco-vinculo-paredes-aranda-promesa-voy-volver-boca_3_t5rgVSlQWZ.html",
    "https://www.ole.com.ar/boca-juniors/refuerzo-millonario-palmeiras-recopa-sudamericana-boca-2027_0_7v3kN2rh0k.html",
    "https://www.ole.com.ar/river-plate/thiagoalmada-river-europa-olympiquedelyon-atleticodemadrid-atlantaunited-botafogo-velez_0_6KjVlpLWpY.html",
    "https://www.ole.com.ar/lanus/nicolasrusso-lanus-publicovisitante-partidos-torneoapertura-ligaprofesional_0_5MT8KA5nPl.html",
@@ -729,8 +730,7 @@
    "https://www.ole.com.ar/river-plate/besos-montiel-famoso-river_3_cgTIJD1sUG.html",
    "https://www.ole.com.ar/river-plate/gran-jugada-river-gol-montiel-tercero_3_cw4tPvIPPs.html",
    "https://www.ole.com.ar/river-plate/fiesta-tribuna-river_3_wBHTzFeJ0n.html",
-   "https://www.ole.com.ar/futbol-ascenso/mauro-peinipil-colon-santa-fe-final-deportivo-madryn-sabalero-negro_0_tAcJTFjPWC.html",
-   "https://www.ole.com.ar/river-plate/golazo-river_3_wBqphx9Yx0.html"
+   "https://www.ole.com.ar/futbol-ascenso/mauro-peinipil-colon-santa-fe-final-deportivo-madryn-sabalero-negro_0_tAcJTFjPWC.html"
   ],
   "TyC Sports": [
    "https://www.tycsports.com/premier-league/la-mejor-actuacion-en-meses-una-leyenda-de-manchester-united-banco-a-mauricio-pochettino-id776488.html",
@@ -1495,59 +1495,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T01:01:33.291Z"
+   "ultima_ok": "2026-12-28T01:10:51.011Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T01:01:33.291Z"
+   "ultima_ok": "2026-12-28T01:10:51.011Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T01:01:33.291Z"
+   "ultima_ok": "2026-12-28T01:10:51.011Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T01:01:33.291Z"
+   "ultima_ok": "2026-12-28T01:10:51.011Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T01:01:33.291Z",
+   "ultima_ok": "2026-12-28T01:10:51.011Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T01:01:33.291Z"
+   "ultima_ok": "2026-12-28T01:10:51.011Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-28T01:01:33.291Z"
+   "ultima_ok": "2026-12-28T01:10:51.011Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T01:01:33.291Z"
+   "ultima_ok": "2026-12-28T01:10:51.011Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T01:01:33.291Z",
+   "ultima_ok": "2026-12-28T01:10:51.011Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T01:01:33.291Z",
+   "ultima_ok": "2026-12-28T01:10:51.011Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T01:01:33.291Z"
+   "ultima_ok": "2026-12-28T01:10:51.011Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T01:01:33.291Z"
+   "ultima_ok": "2026-12-28T01:10:51.011Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T01:01:33.291Z"
+   "ultima_ok": "2026-12-28T01:10:51.011Z"
   }
  },
  "partidos": {
@@ -1748,7 +1748,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-28T01:01:33.291Z",
+ "ultima_corrida": "2026-12-28T01:10:51.011Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1801,11 +1801,11 @@
    "costo_equivalente_usd": 0.0537
   },
   "27-12-2026": {
-   "llamadas": 65,
-   "titulos": 110,
-   "tokens_entrada": 345879,
-   "tokens_salida": 9467,
-   "costo_equivalente_usd": 0.0657
+   "llamadas": 66,
+   "titulos": 111,
+   "tokens_entrada": 351179,
+   "tokens_salida": 9541,
+   "costo_equivalente_usd": 0.0667
   }
  }
 }
