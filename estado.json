@@ -135,6 +135,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/river-plate/river-cristianmedina-botafogo-leonardoponzio-boca_0_9DSe7AQKkX.html",
    "https://www.ole.com.ar/futbol-primera/entrenar-messi-dibu-martinez-qatar-quedar-libre-union-dificil-momento-federico-gomes-gerth_0_llE3V8AdGz.html",
    "https://www.ole.com.ar/lanus/lanus-acordo-llegada-cristian-tarragona-maximo-goleador-futbol-argentino-2026_0_LDa7EpLIPh.html",
    "https://www.ole.com.ar/river-plate/river-martinez-quarta-kimberley-mar-plata_0_F7kycj29k6.html",
@@ -733,8 +734,7 @@
    "https://www.ole.com.ar/futbol-primera/angelcorrea-gesto-jugadores-belgrano-river-campeon-trofeo-campeones_0_QweJyjtJfH.html",
    "https://www.ole.com.ar/river-plate/river-festeja-prepara-vuelta-olimpica-kempes_3_lQRsog3vnl.html",
    "https://www.ole.com.ar/river-plate/video-otamendi-chiqui-tapia-saludaron-trofeo-campeones_0_soKbxWA16Q.html",
-   "https://www.ole.com.ar/belgrano/belgrano-river-trofeo-campeones_0_Os4BDS4Thz.html",
-   "https://www.ole.com.ar/river-plate/lindo-gesto-correa-jugadores-belgrano-luego-ganar-trofeo-campeones_3_A8N6pUX3cq.html"
+   "https://www.ole.com.ar/belgrano/belgrano-river-trofeo-campeones_0_Os4BDS4Thz.html"
   ],
   "TyC Sports": [
    "https://www.tycsports.com/boca-juniors/se-estanco-la-llegada-de-tiago-palacios-a-boca--id776561.html",
@@ -1559,59 +1559,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T20:11:10.385Z"
+   "ultima_ok": "2026-12-28T20:20:56.878Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T20:11:10.385Z"
+   "ultima_ok": "2026-12-28T20:20:56.878Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T20:11:10.385Z"
+   "ultima_ok": "2026-12-28T20:20:56.878Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T20:11:10.385Z"
+   "ultima_ok": "2026-12-28T20:20:56.878Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T20:11:10.385Z",
+   "ultima_ok": "2026-12-28T20:20:56.878Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T20:11:10.385Z"
+   "ultima_ok": "2026-12-28T20:20:56.878Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-28T20:11:10.385Z"
+   "ultima_ok": "2026-12-28T20:20:56.878Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T20:11:10.385Z"
+   "ultima_ok": "2026-12-28T20:20:56.878Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T20:11:10.385Z",
+   "ultima_ok": "2026-12-28T20:20:56.878Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T20:11:10.385Z",
+   "ultima_ok": "2026-12-28T20:20:56.878Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T20:11:10.385Z"
+   "ultima_ok": "2026-12-28T20:20:56.878Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T20:11:10.385Z"
+   "ultima_ok": "2026-12-28T20:20:56.878Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T20:11:10.385Z"
+   "ultima_ok": "2026-12-28T20:20:56.878Z"
   }
  },
  "partidos": {
@@ -1812,7 +1812,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-28T20:11:10.385Z",
+ "ultima_corrida": "2026-12-28T20:20:56.878Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1872,11 +1872,11 @@
    "costo_equivalente_usd": 0.0728
   },
   "28-12-2026": {
-   "llamadas": 52,
-   "titulos": 97,
-   "tokens_entrada": 277379,
-   "tokens_salida": 5610,
-   "costo_equivalente_usd": 0.0523
+   "llamadas": 53,
+   "titulos": 98,
+   "tokens_entrada": 282660,
+   "tokens_salida": 5672,
+   "costo_equivalente_usd": 0.0533
   }
  }
 }
