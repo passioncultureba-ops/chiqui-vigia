@@ -131,6 +131,9 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/godoy-cruz/godoy-cruz-cerca-repatriar-fernando-zuqui-viejo-conocido-decada_0_4llMTSbz3Z.html",
+   "https://www.ole.com.ar/futbol-primera/rayos-x-ole-arbitraje-2026_3_t7Cj0MZfHN.html",
+   "https://www.ole.com.ar/boca-juniors/estadio-olimpico-monumental-gremio-20-anos-despues-utima-copa-libertadores-ganada-boca-cancha_3_CwBIzhYFW8.html",
    "https://www.ole.com.ar/river-plate/river-plate-ultimas-noticias-vivo-lunes-28-diciembre-mercado-pases-amistoso_0_dEdfp9hgCD.html",
    "https://www.ole.com.ar/boca-juniors/cifra-millonaria-salida-miguel-merentiel-boca-tigres-mercado-pases_0_6KeJg5SBDO.html",
    "https://www.ole.com.ar/san-lorenzo/san-lorenzo-facundo-farias-esposa-rumores-advertencia_0_7bUvVKKuTu.html",
@@ -727,12 +730,11 @@
    "https://www.ole.com.ar/river-plate/golazo-almada-2-0-river_3_P0wYssbwG0.html",
    "https://www.ole.com.ar/futbol-primera/montiel-anoto-tercero_3_wBSRhlyOXR.html",
    "https://www.ole.com.ar/river-plate/river-plate-leonardo-ponzio_0_fKozlgMpYD.html",
-   "https://www.ole.com.ar/futbol-primera/river-puso-arriba-belgrano_3_q7zjOmNJ6K.html",
-   "https://www.ole.com.ar/futbol-primera/montiel-desgarro-central-gol-asistencia-belgrano_0_tG5T7J2YkR.html",
-   "https://www.ole.com.ar/futbol-primera/trofeodecampeones-river-belgrano-cruce-jugadores-montiel-huevoacuna-ricardozielinski-juancarlosolave_0_lT4V2zXxur.html",
-   "https://www.ole.com.ar/river-plate/acuna-zielinski-dijeron_3_FtsWkcDMM3.html"
+   "https://www.ole.com.ar/futbol-primera/river-puso-arriba-belgrano_3_q7zjOmNJ6K.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/serie-a/fiorentina-real-madrid-mastantuono-mercado-de-pases-fichajes-id776501.html",
+   "https://www.tycsports.com/liga-profesional-de-futbol/fernando-zuqui-refuerzo-godoy-cruz-id776500.html",
    "https://www.tycsports.com/espana/la-liga/coudet-river-elche-espana-la-liga-id776499.html",
    "https://www.tycsports.com/curiosidades/el-homenaje-del-flaco-lopez-a-martin-palermo-y-la-respuesta-del-titan-id776496.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/julian-palacios-accidente-general-pico--id776494.html",
@@ -1517,59 +1519,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T12:20:50.422Z"
+   "ultima_ok": "2026-12-28T12:31:50.965Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T12:20:50.422Z"
+   "ultima_ok": "2026-12-28T12:31:50.965Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T12:20:50.422Z"
+   "ultima_ok": "2026-12-28T12:31:50.965Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T12:20:50.422Z"
+   "ultima_ok": "2026-12-28T12:31:50.965Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T12:20:50.422Z",
+   "ultima_ok": "2026-12-28T12:31:50.965Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T12:20:50.422Z"
+   "ultima_ok": "2026-12-28T12:31:50.965Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-28T12:20:50.422Z"
+   "ultima_ok": "2026-12-28T12:31:50.965Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T12:20:50.422Z"
+   "ultima_ok": "2026-12-28T12:31:50.965Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T12:20:50.422Z",
+   "ultima_ok": "2026-12-28T12:31:50.965Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T12:20:50.422Z",
+   "ultima_ok": "2026-12-28T12:31:50.965Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T12:20:50.422Z"
+   "ultima_ok": "2026-12-28T12:31:50.965Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T12:20:50.422Z"
+   "ultima_ok": "2026-12-28T12:31:50.965Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T12:20:50.422Z"
+   "ultima_ok": "2026-12-28T12:31:50.965Z"
   }
  },
  "partidos": {
@@ -1770,7 +1772,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-28T12:20:50.422Z",
+ "ultima_corrida": "2026-12-28T12:31:50.965Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1830,11 +1832,11 @@
    "costo_equivalente_usd": 0.0728
   },
   "28-12-2026": {
-   "llamadas": 14,
-   "titulos": 21,
-   "tokens_entrada": 74408,
-   "tokens_salida": 1162,
-   "costo_equivalente_usd": 0.0137
+   "llamadas": 15,
+   "titulos": 26,
+   "tokens_entrada": 79867,
+   "tokens_salida": 1442,
+   "costo_equivalente_usd": 0.0148
   }
  }
 }
