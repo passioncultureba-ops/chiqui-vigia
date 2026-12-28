@@ -131,6 +131,8 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/boca-juniors/aranda-flores-pibes-boca-mandan-mundo_0_PuRCWAKYPR.html",
+   "https://www.ole.com.ar/estudiantes/jugadores-estudiantes-empezaron-pretemporada_3_7izz6a2QNp.html",
    "https://www.ole.com.ar/boca-juniors/boca-declaraciones-valentin-colo-barco_0_DaE24UaY6K.html",
    "https://www.ole.com.ar/atletico-tucuman/argentino-juega-atletico-tucuman-representar-bolivia-seleccion-mundial_0_nBfm9ka5vr.html",
    "https://www.ole.com.ar/river-plate/river-leonardo-ponzio-entrevista-grupo-mercado-jugadores-futuro-objetivos_0_Y7L8eg4PNG.html",
@@ -728,11 +730,10 @@
    "https://www.ole.com.ar/belgrano/atajadon-cardozo_3_AVxDAtFFiE.html",
    "https://www.ole.com.ar/river-plate/correa-marco-4-0-definitivo_3_x3P43q3wro.html",
    "https://www.ole.com.ar/futbol-primera/trofeo-campeones-2026-ganadores-titulos-ano-ano_0_HsXDgCZdQX.html",
-   "https://www.ole.com.ar/futbol-primera/river-plate-belgrano-trofeo-campeones-memes-viral-goleada-pelea-olave_0_jv8innyaWc.html",
-   "https://www.ole.com.ar/futbol-primera/river-boca-torneos-ganados-2026-anual-sudamericana-clausura-copa-argentina-trofeo-campeones_0_XE8ZeyWRBn.html",
-   "https://www.ole.com.ar/river-plate/river-trofeo-campeones-2026-titulos-largo-historia_0_fhAfh3Q4T7.html"
+   "https://www.ole.com.ar/futbol-primera/river-plate-belgrano-trofeo-campeones-memes-viral-goleada-pelea-olave_0_jv8innyaWc.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/uruguay/futbol-de-uruguay/uruguay-nacional-renato-sanches-bayern-munich-id776515.html",
    "https://www.tycsports.com/estados-unidos/nba/la-figura-de-la-nba-que-uso-un-calzado-de-los-60-y-brillo-en-el-triunfo-de-su-equipo-id776514.html",
    "https://www.tycsports.com/boca-juniors/boca-juniors-atenas-de-rio-cuarto-copa-argentina-refuerzos-id776508.html",
    "https://www.tycsports.com/boca-juniors/la-estadistica-en-la-que-paredes-vencio-a-messi-neymar-y-de-paul-y-demuestra-su-importancia-en-boca-id776505.html",
@@ -1524,59 +1525,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T14:31:14.044Z"
+   "ultima_ok": "2026-12-28T14:40:50.932Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T14:31:14.044Z"
+   "ultima_ok": "2026-12-28T14:40:50.932Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T14:31:14.044Z"
+   "ultima_ok": "2026-12-28T14:40:50.932Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T14:31:14.044Z"
+   "ultima_ok": "2026-12-28T14:40:50.932Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T14:31:14.044Z",
+   "ultima_ok": "2026-12-28T14:40:50.932Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T14:31:14.044Z"
+   "ultima_ok": "2026-12-28T14:40:50.932Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-28T14:31:14.044Z"
+   "ultima_ok": "2026-12-28T14:40:50.932Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T14:31:14.044Z"
+   "ultima_ok": "2026-12-28T14:40:50.932Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T14:31:14.044Z",
+   "ultima_ok": "2026-12-28T14:40:50.932Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T14:31:14.044Z",
+   "ultima_ok": "2026-12-28T14:40:50.932Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T14:31:14.044Z"
+   "ultima_ok": "2026-12-28T14:40:50.932Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T14:31:14.044Z"
+   "ultima_ok": "2026-12-28T14:40:50.932Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-28T14:31:14.044Z"
+   "ultima_ok": "2026-12-28T14:40:50.932Z"
   }
  },
  "partidos": {
@@ -1777,7 +1778,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-28T14:31:14.044Z",
+ "ultima_corrida": "2026-12-28T14:40:50.932Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1837,11 +1838,11 @@
    "costo_equivalente_usd": 0.0728
   },
   "28-12-2026": {
-   "llamadas": 24,
-   "titulos": 37,
-   "tokens_entrada": 127632,
-   "tokens_salida": 2750,
-   "costo_equivalente_usd": 0.024
+   "llamadas": 25,
+   "titulos": 40,
+   "tokens_entrada": 133018,
+   "tokens_salida": 2880,
+   "costo_equivalente_usd": 0.025
   }
  }
 }
