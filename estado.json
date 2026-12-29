@@ -136,6 +136,8 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/boca-juniors/mateodelblanco-boca-anderherrera-lautaroblanco-racingdeestrasburgo-uniondesantafe-juanromanriquelme-realzaragoza-rodolfoarruabarrena-valentinbarco-malcombraida-davoxeneize-lateralizquierdo-xeneize_0_NrDHxpfayO.html",
+   "https://www.ole.com.ar/independiente/gustavoalvarez-independiente-sergioaguero-lucianonakis_0_cN8W6TKfdM.html",
    "https://www.ole.com.ar/newells-old-boys/newells-facundoguch-lucaregiardo-jeronimogomezmattar-futbolargentino-ligaprofesional-sub20-semillero-inferiores-juveniles-lepra-minutosjugados_0_9WjisjUuBw.html",
    "https://www.ole.com.ar/futbol-primera/lanus-dylanaquino-boca-alanlescano-argentinosjuniors-ezequielzeballos-mikelamondarain-estudiantes-union-joaquinfreitas-velez-mahercarrizo-godoycruz-mateodelblanco-river-santinoandino_0_dFNJHyEOYd.html",
    "https://www.ole.com.ar/river-plate/river-paradela-nacho-fernandez-entrevista-dijo-hablo_0_cym9vrVpni.html",
@@ -733,9 +735,7 @@
    "https://www.ole.com.ar/boca-juniors/battaglia-lindo-momento-disfrute_3_t97QXhaB78.html",
    "https://www.ole.com.ar/boca-juniors/foto-bostera-subio-merentiel-rodeado-goleadores-boca_0_kGqQ4YkQ4S.html",
    "https://www.ole.com.ar/boca-juniors/osvaldo-ole-despedida-tevez-hermano_3_IOQvjg1iDx.html",
-   "https://www.ole.com.ar/boca-juniors/carlos-bianchi-bombonera_3_h2Cojugauk.html",
-   "https://www.ole.com.ar/river-plate/river-plate-lionel-messi-inter-miami-amistoso-river_0_sQsUxlHvis.html",
-   "https://www.ole.com.ar/arsenal/gran-recibimiento-arsenal-sarandi_3_pUSCA5JmvF.html"
+   "https://www.ole.com.ar/boca-juniors/carlos-bianchi-bombonera_3_h2Cojugauk.html"
   ],
   "TyC Sports": [
    "https://www.tycsports.com/liga-profesional-de-futbol/gimnasia-anuncio-el-plan-de-ampliacion-de-su-estadio-id776686.html",
@@ -1656,59 +1656,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T22:20:53.705Z"
+   "ultima_ok": "2026-12-29T22:27:19.026Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T22:20:53.705Z"
+   "ultima_ok": "2026-12-29T22:27:19.026Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T22:20:53.705Z"
+   "ultima_ok": "2026-12-29T22:27:19.026Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T22:20:53.705Z"
+   "ultima_ok": "2026-12-29T22:27:19.026Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T22:20:53.705Z",
+   "ultima_ok": "2026-12-29T22:27:19.026Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T22:20:53.705Z"
+   "ultima_ok": "2026-12-29T22:27:19.026Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-29T22:20:53.705Z"
+   "ultima_ok": "2026-12-29T22:27:19.026Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T22:20:53.705Z"
+   "ultima_ok": "2026-12-29T22:27:19.026Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T22:20:53.705Z",
+   "ultima_ok": "2026-12-29T22:27:19.026Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T22:20:53.705Z",
+   "ultima_ok": "2026-12-29T22:27:19.026Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T22:20:53.705Z"
+   "ultima_ok": "2026-12-29T22:27:19.026Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T22:20:53.705Z"
+   "ultima_ok": "2026-12-29T22:27:19.026Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T22:20:53.705Z"
+   "ultima_ok": "2026-12-29T22:27:19.026Z"
   }
  },
  "partidos": {
@@ -1906,10 +1906,17 @@
     "estadio": "sin estadio"
    }
   },
-  "Promiedos": {},
+  "Promiedos": {
+   "prom-ejdddjb": {
+    "id": "prom-ejdddjb",
+    "fecha": "09-01-2027 13:00",
+    "texto": "Independiente vs Comunicaciones",
+    "estadio": "Partido Amistoso"
+   }
+  },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-29T22:20:53.705Z",
+ "ultima_corrida": "2026-12-29T22:27:19.026Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1976,11 +1983,11 @@
    "costo_equivalente_usd": 0.0864
   },
   "29-12-2026": {
-   "llamadas": 52,
-   "titulos": 107,
-   "tokens_entrada": 277808,
-   "tokens_salida": 9907,
-   "costo_equivalente_usd": 0.0542
+   "llamadas": 53,
+   "titulos": 109,
+   "tokens_entrada": 283148,
+   "tokens_salida": 9918,
+   "costo_equivalente_usd": 0.0551
   }
  }
 }
