@@ -737,6 +737,11 @@
    "https://www.ole.com.ar/futbol-ascenso/dia-clave-finales-ascenso-primerab-regional-amateur-arsenal-camioneros_0_ICFABl5lmu.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/liga-profesional-de-futbol/rosario-central-y-la-elevada-vara-que-dejo-en-2026-id776434.html",
+   "https://www.tycsports.com/liga-profesional-de-futbol/la-dupla-orsi-gomez-presentada-en-platense-y-enfocada-en-el-mercado-de-pases-siempre-hablamos-de-caracteristicas-no-de-posiciones-id776583.html",
+   "https://www.tycsports.com/liga-profesional-de-futbol/los-clubes-del-futbol-argentino-que-llevan-mas-tiempo-sin-salir-campeones-id776507.html",
+   "https://www.tycsports.com/liga-profesional-de-futbol/los-equipos-que-cambiaron-mas-veces-de-entrenador-durante-2026-id776517.html",
+   "https://www.tycsports.com/river-plate/asi-fue-el-fin-de-ano-de-las-barras-de-boca-y-river-una-bandera-robada-hace-33-anos-y-un-nuevo-capo-op-id776602.html",
    "https://www.tycsports.com/al-angulo/surgio-de-boca-pero-solo-jugo-un-partido-deslumbro-al-chelsea-y-se-entreno-con-frank-lampard-juan-pablo-caffa-id776516.html",
    "https://www.tycsports.com/boca-juniors/quien-es-mateo-del-blanco-como-juega-lateral-que-quiere-boca--id776509.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/los-equipos-argentinos-que-volveran-a-una-copa-internacional-tras-varios-anos-y-los-debutantes-id776233.html",
@@ -1595,59 +1600,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T10:20:57.362Z"
+   "ultima_ok": "2026-12-29T10:31:13.707Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T10:20:57.362Z"
+   "ultima_ok": "2026-12-29T10:31:13.707Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T10:20:57.362Z"
+   "ultima_ok": "2026-12-29T10:31:13.707Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T10:20:57.362Z"
+   "ultima_ok": "2026-12-29T10:31:13.707Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T10:20:57.362Z",
+   "ultima_ok": "2026-12-29T10:31:13.707Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T10:20:57.362Z"
+   "ultima_ok": "2026-12-29T10:31:13.707Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-29T10:20:57.362Z"
+   "ultima_ok": "2026-12-29T10:31:13.707Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T10:20:57.362Z"
+   "ultima_ok": "2026-12-29T10:31:13.707Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T10:20:57.362Z",
+   "ultima_ok": "2026-12-29T10:31:13.707Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T10:20:57.362Z",
+   "ultima_ok": "2026-12-29T10:31:13.707Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T10:20:57.362Z"
+   "ultima_ok": "2026-12-29T10:31:13.707Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T10:20:57.362Z"
+   "ultima_ok": "2026-12-29T10:31:13.707Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-29T10:20:57.362Z"
+   "ultima_ok": "2026-12-29T10:31:13.707Z"
   }
  },
  "partidos": {
@@ -1848,7 +1853,7 @@
   "Promiedos": {},
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-29T10:20:57.362Z",
+ "ultima_corrida": "2026-12-29T10:31:13.707Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -1915,11 +1920,11 @@
    "costo_equivalente_usd": 0.0864
   },
   "29-12-2026": {
-   "llamadas": 4,
-   "titulos": 8,
-   "tokens_entrada": 21383,
-   "tokens_salida": 534,
-   "costo_equivalente_usd": 0.0041
+   "llamadas": 5,
+   "titulos": 13,
+   "tokens_entrada": 26857,
+   "tokens_salida": 727,
+   "costo_equivalente_usd": 0.0052
   }
  }
 }
