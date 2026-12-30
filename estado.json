@@ -743,6 +743,7 @@
    "https://www.ole.com.ar/boca-juniors/bombonera-repleta-despedida-tevez_3_bldUbO8kTB.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/premier-league/manchester-united-victoria-pochettino-premier-league-sunderland-descenso-id776812.html",
    "https://www.tycsports.com/independiente/independiente-fabricio-bustos-mercado-de-pases-fichajes-id776811.html",
    "https://www.tycsports.com/uruguay/futbol-de-uruguay/fernando-cavenaghi-renuncio-a-racing-de-montevideo-tras-un-historico-ciclo-id776810.html",
    "https://www.tycsports.com/estados-unidos/mls/san-lorenzo-mls-inter-miami-lionel-messi-elias-baez-id776800.html",
@@ -1341,8 +1342,7 @@
    "https://www.tycsports.com/boca-juniors/a-que-hora-es-la-despedida-de-tevez-en-boca-id775492.html",
    "https://www.tycsports.com/boca-juniors/que-bandas-tocan-en-la-despedida-de-tevez-de-boca-id775483.html",
    "https://www.tycsports.com/river-plate/boca-vs-river-por-la-supercopa-internacional-cuando-se-juega-y-fecha-op-id775777.html",
-   "https://www.tycsports.com/river-plate/boca-vs-river-por-la-supercopa-argentina-cuando-se-juega-y-fecha-op-id775770.html",
-   "https://www.tycsports.com/river-plate/insultos-empujones-y-tres-expulsados-el-picante-cruce-en-la-final-entre-river-y-belgrano-id775883.html"
+   "https://www.tycsports.com/river-plate/boca-vs-river-por-la-supercopa-argentina-cuando-se-juega-y-fecha-op-id775770.html"
   ],
   "Solo Ascenso": [
    "235585",
@@ -1699,59 +1699,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:51:14.010Z"
+   "ultima_ok": "2026-12-30T22:01:21.296Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:51:14.010Z"
+   "ultima_ok": "2026-12-30T22:01:21.296Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:51:14.010Z"
+   "ultima_ok": "2026-12-30T22:01:21.296Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:51:14.010Z"
+   "ultima_ok": "2026-12-30T22:01:21.296Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:51:14.010Z",
+   "ultima_ok": "2026-12-30T22:01:21.296Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:51:14.010Z"
+   "ultima_ok": "2026-12-30T22:01:21.296Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-30T21:51:14.010Z"
+   "ultima_ok": "2026-12-30T22:01:21.296Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:51:14.010Z"
+   "ultima_ok": "2026-12-30T22:01:21.296Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:51:14.010Z",
+   "ultima_ok": "2026-12-30T22:01:21.296Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:51:14.010Z",
+   "ultima_ok": "2026-12-30T22:01:21.296Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:51:14.010Z"
+   "ultima_ok": "2026-12-30T22:01:21.296Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:51:14.010Z"
+   "ultima_ok": "2026-12-30T22:01:21.296Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:41:09.532Z"
+   "ultima_ok": "2026-12-30T22:01:21.296Z"
   }
  },
  "partidos": {
@@ -2013,7 +2013,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-30T21:51:14.010Z",
+ "ultima_corrida": "2026-12-30T22:01:21.296Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2087,11 +2087,11 @@
    "costo_equivalente_usd": 0.0727
   },
   "30-12-2026": {
-   "llamadas": 55,
-   "titulos": 123,
-   "tokens_entrada": 304707,
-   "tokens_salida": 6578,
-   "costo_equivalente_usd": 0.0579
+   "llamadas": 56,
+   "titulos": 124,
+   "tokens_entrada": 310285,
+   "tokens_salida": 6584,
+   "costo_equivalente_usd": 0.0589
   }
  }
 }
