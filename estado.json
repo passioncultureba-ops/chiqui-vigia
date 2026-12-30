@@ -136,6 +136,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/boca-juniors/30-jugadores-boca-prestamo-deben-volver-futuro_0_WF5g55j9oO.html",
    "https://www.ole.com.ar/futbol-primera/ignacio-fernandez-renueva-gimnasia-contrato-diciembre-2028-refuerzos-casco-thaller-alanis-miramon_0_OhwWYJ7dBC.html",
    "https://www.ole.com.ar/river-plate/river-plate-mauro-arambarri-osasuna-pase-trabado_0_YkGHqGQrlg.html",
    "https://www.ole.com.ar/talleres/talleres-belgrano-instituto-cristian-pavon-frank-kudelka_0_dLdCHxkOjz.html",
@@ -734,10 +735,10 @@
    "https://www.ole.com.ar/boca-juniors/leandro-paredes-finales-boca-river-2027-despedida-carlos-tevez_0_D5seL8ZB24.html",
    "https://www.ole.com.ar/boca-juniors/x-saludos-messi-llegada-despedida-tevez_0_q3UfvYVvOD.html",
    "https://www.ole.com.ar/messi/lionel-messi-llego-despedida-carlos-tevez_3_lJVm7geFZH.html",
-   "https://www.ole.com.ar/boca-juniors/chicho-serna-ole-despedida-tevez-dejo-colores-argentina-bien-representados_3_tuAc50PRlh.html",
-   "https://www.ole.com.ar/boca-juniors/paredes-refirio-finales-river-2027-lindo-jugar-final-mejor-maximo-rival_3_ftWM2XSPX7.html"
+   "https://www.ole.com.ar/boca-juniors/chicho-serna-ole-despedida-tevez-dejo-colores-argentina-bien-representados_3_tuAc50PRlh.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/futbol-de-brasil/reaccion-neymar-muerte-diogenes-vinicius-arquero-santos-gesto-tuvo-ayudar-busqueda-id776725.html",
    "https://www.tycsports.com/gaming/imagenes-de-bluey-para-colorear-como-crear-tus-versiones-en-gemini-y-chatgpt-id776706.html",
    "https://www.tycsports.com/gaming/como-crear-laminas-para-colorear-de-paw-patrol-en-whatsapp-en-segundos-id776707.html",
    "https://www.tycsports.com/boca-juniors/tres-jugadores-de-boca-podrian-pasar-a-barracas-central-id776716.html",
@@ -1336,8 +1337,7 @@
    "https://www.tycsports.com/premier-league/arsenal-vs-manchester-united-en-vivo-donde-ver-por-tv-y-online-id775446.html",
    "https://www.tycsports.com/espana/la-liga/deportivo-vs-real-madrid-en-vivo-donde-ver-por-tv-y-online-id775444.html",
    "https://www.tycsports.com/espana/la-liga/celta-de-vigo-vs-atletico-de-madrid-en-vivo-donde-ver-por-tv-y-online-id775443.html",
-   "https://www.tycsports.com/serie-a/el-gran-gesto-de-dybala-visito-un-hospital-de-ninos-en-roma-id775866.html",
-   "https://www.tycsports.com/san-lorenzo/matias-caruzzo-decidido-ante-su-inminente-vuelta-a-san-lorenzo-no-soy-de-tener-miedo-id775862.html"
+   "https://www.tycsports.com/serie-a/el-gran-gesto-de-dybala-visito-un-hospital-de-ninos-en-roma-id775866.html"
   ],
   "Solo Ascenso": [
    "235561",
@@ -1664,59 +1664,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T13:40:58.550Z"
+   "ultima_ok": "2026-12-30T13:50:50.255Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T13:40:58.550Z"
+   "ultima_ok": "2026-12-30T13:50:50.255Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T13:40:58.550Z"
+   "ultima_ok": "2026-12-30T13:50:50.255Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T13:40:58.550Z"
+   "ultima_ok": "2026-12-30T13:50:50.255Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T13:40:58.550Z",
+   "ultima_ok": "2026-12-30T13:50:50.255Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T13:40:58.550Z"
+   "ultima_ok": "2026-12-30T13:50:50.255Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-30T13:40:58.550Z"
+   "ultima_ok": "2026-12-30T13:50:50.255Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T13:40:58.550Z"
+   "ultima_ok": "2026-12-30T13:50:50.255Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T13:40:58.550Z",
+   "ultima_ok": "2026-12-30T13:50:50.255Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T13:40:58.550Z",
+   "ultima_ok": "2026-12-30T13:50:50.255Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T13:40:58.550Z"
+   "ultima_ok": "2026-12-30T13:50:50.255Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T13:40:58.550Z"
+   "ultima_ok": "2026-12-30T13:50:50.255Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T13:40:58.550Z"
+   "ultima_ok": "2026-12-30T13:50:50.255Z"
   }
  },
  "partidos": {
@@ -1948,7 +1948,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-30T13:40:58.550Z",
+ "ultima_corrida": "2026-12-30T13:50:50.255Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2022,11 +2022,11 @@
    "costo_equivalente_usd": 0.0727
   },
   "30-12-2026": {
-   "llamadas": 17,
-   "titulos": 30,
-   "tokens_entrada": 92849,
-   "tokens_salida": 1238,
-   "costo_equivalente_usd": 0.0173
+   "llamadas": 18,
+   "titulos": 32,
+   "tokens_entrada": 98351,
+   "tokens_salida": 1249,
+   "costo_equivalente_usd": 0.0183
   }
  }
 }
