@@ -141,6 +141,8 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/boca-juniors/tomasaranda-facundoherrera-leonelflores-claudioubeda-bocapredio-vascoarruabarrena-copalibertadores_0_c7NxSnraQH.html",
+   "https://www.ole.com.ar/river-plate/river-marcelobarovero-trapito-leonardoponzio-santiagobeltran-marcelogallardo_0_VdmWMTQ2xI.html",
    "https://www.ole.com.ar/rosario-central/jugador-pierde-central-2027-julian-fernandez-mls-new-york_0_ex08B1RrQC.html",
    "https://www.ole.com.ar/futbol-primera/matias-pellegrini-despidio-velez-va-atlas-junto-franco-ibarra-rosario-central_0_N9yFZFvuKm.html",
    "https://www.ole.com.ar/estudiantes/campeon-queda-castro-renovo-estudiantes-2028_0_9kDEp2FTxx.html",
@@ -738,11 +740,10 @@
    "https://www.ole.com.ar/boca-juniors/carlos-bianchi-retorno-despedida-carlos-tevez-bombonera-canticos_0_TYowGiq4wt.html",
    "https://www.ole.com.ar/boca-juniors/boca-juniors-carlos-tevez-despedida-ryan-giggs-salta-ingles-gales-video_0_0pkNtj5UTI.html",
    "https://www.ole.com.ar/boca-juniors/emocion-palermo-bombonera_3_c2h2MLg727.html",
-   "https://www.ole.com.ar/futbol-primera/river-boca-superclasicos-trofeodecampeones-leonardoponzio-rodolfoarruabarrena_0_favC1DSTB7.html",
-   "https://www.ole.com.ar/boca-juniors/carlos-tevez-despedida-martin-palermo-emocion_0_cyCKY0jU4L.html",
-   "https://www.ole.com.ar/messi/messi-despedida-tevez-reencuentro-seleccion-argentina-salida_0_aRNKCVRK6j.html"
+   "https://www.ole.com.ar/futbol-primera/river-boca-superclasicos-trofeodecampeones-leonardoponzio-rodolfoarruabarrena_0_favC1DSTB7.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/futbol-de-brasil/la-tragedia-de-diogenes-y-el-relato-de-su-representante-sobre-el-intento-de-salvar-a-su-hijo-en-el-mar-id776802.html",
    "https://www.tycsports.com/boca-juniors/amargo-reves-para-boca-en-la-demanda-contra-talleres-por-cristian-pavon-que-dijo-la-justicia-id776796.html",
    "https://www.tycsports.com/gaming/como-se-verian-bluey-y-bingo-si-fueran-personajes-de-la-granja-de-zenon-id776714.html",
    "https://www.tycsports.com/gaming/tutorial-de-crochet-como-tejer-un-llavero-de-masha-de-masha-y-el-oso-paso-a-paso-id776711.html",
@@ -1341,8 +1342,7 @@
    "https://www.tycsports.com/futbol-femenino/racing-le-gano-a-boca-el-trofeo-de-campeones-por-penales-y-jugara-la-copa-libertadores-2027-id775879.html",
    "https://www.tycsports.com/river-plate/river-belgrano-trofeo-de-campeones-goles-id775880.html",
    "https://www.tycsports.com/primera-nacional/deportivo-madryn-historia-primera-nacional-club-nunca-descendio-id775877.html",
-   "https://www.tycsports.com/serie-a/impresionante-lesion-de-rodilla-en-milan-vs-como-fuerte-imagen-gritos-y-conmocion-id775876.html",
-   "https://www.tycsports.com/boca-juniors/espn-en-vivo-como-ver-la-despedida-de-tevez-por-tv-y-online-id775832.html"
+   "https://www.tycsports.com/serie-a/impresionante-lesion-de-rodilla-en-milan-vs-como-fuerte-imagen-gritos-y-conmocion-id775876.html"
   ],
   "Solo Ascenso": [
    "235571",
@@ -1367,9 +1367,10 @@
    "235564",
    "235563",
    "235562",
-   "235560",
    "235558",
    "235555",
+   "235554",
+   "235560",
    "235559",
    "235557",
    "235553",
@@ -1381,7 +1382,6 @@
    "235545",
    "235544",
    "235543",
-   "235542",
    "235505",
    "235439",
    "235471",
@@ -1392,7 +1392,7 @@
    "235529",
    "235427",
    "235492",
-   "235554",
+   "235542",
    "235541",
    "235540",
    "235539",
@@ -1687,59 +1687,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:23:35.494Z"
+   "ultima_ok": "2026-12-30T20:31:13.732Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:23:35.494Z"
+   "ultima_ok": "2026-12-30T20:31:13.732Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:23:35.494Z"
+   "ultima_ok": "2026-12-30T20:31:13.732Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:23:35.494Z"
+   "ultima_ok": "2026-12-30T20:31:13.732Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:23:35.494Z",
+   "ultima_ok": "2026-12-30T20:31:13.732Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:23:35.494Z"
+   "ultima_ok": "2026-12-30T20:31:13.732Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-30T20:23:35.494Z"
+   "ultima_ok": "2026-12-30T20:31:13.732Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:23:35.494Z"
+   "ultima_ok": "2026-12-30T20:31:13.732Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:23:35.494Z",
+   "ultima_ok": "2026-12-30T20:31:13.732Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:23:35.494Z",
+   "ultima_ok": "2026-12-30T20:31:13.732Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:23:35.494Z"
+   "ultima_ok": "2026-12-30T20:31:13.732Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:23:35.494Z"
+   "ultima_ok": "2026-12-30T20:31:13.732Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:23:35.494Z"
+   "ultima_ok": "2026-12-30T20:31:13.732Z"
   }
  },
  "partidos": {
@@ -1995,7 +1995,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-30T20:23:35.494Z",
+ "ultima_corrida": "2026-12-30T20:31:13.732Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2069,11 +2069,11 @@
    "costo_equivalente_usd": 0.0727
   },
   "30-12-2026": {
-   "llamadas": 47,
-   "titulos": 96,
-   "tokens_entrada": 259451,
-   "tokens_salida": 4797,
-   "costo_equivalente_usd": 0.0488
+   "llamadas": 48,
+   "titulos": 99,
+   "tokens_entrada": 265093,
+   "tokens_salida": 4910,
+   "costo_equivalente_usd": 0.0499
   }
  }
 }
