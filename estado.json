@@ -738,6 +738,7 @@
    "https://www.ole.com.ar/boca-juniors/peque-schwartzman-venia-fascinado-micro_3_lcbDjNDf4E.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/premier-league/elogios-tecnico-manchester-city-geronimo-rulli-su-debut-premier-league-id776698.html",
    "https://www.tycsports.com/river-plate/el-gesto-solidario-de-river-para-con-los-afectados-por-las-inundaciones-como-ayudar-id776695.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/por-que-lanus-descarto-milton-gimenez-interesa-pero-id776694.html",
    "https://www.tycsports.com/boca-juniors/tigres-presiona-a-boca-le-ofrecio-un-elevado-contrato-a-miguel-merentiel-id776690.html",
@@ -1336,8 +1337,7 @@
    "https://www.tycsports.com/gaming/tutorial-de-crochet-como-tejer-a-rubble-de-paw-patrol-con-gorro-navideno-paso-a-paso-id775839.html",
    "https://www.tycsports.com/gaming/como-dibujar-a-el-payaso-plim-plim-en-cinco-pasos-simples-guia-practica-con-lapiz-y-papel-id775843.html",
    "https://www.tycsports.com/primera-division-b/arsenal-vs-camioneros-por-la-final-del-reducido-de-la-primera-b-donde-ver-en-vivo-horario-y-formaciones-id775846.html",
-   "https://www.tycsports.com/estados-unidos/mls/vancouver-es-campeon-de-la-mls-otro-titulo-para-thomas-mueller-id775842.html",
-   "https://www.tycsports.com/espana/la-liga/el-reconocimiento-de-la-liga-para-simeone-por-su-record-de-victorias-id775841.html"
+   "https://www.tycsports.com/estados-unidos/mls/vancouver-es-campeon-de-la-mls-otro-titulo-para-thomas-mueller-id775842.html"
   ],
   "Solo Ascenso": [
    "235556",
@@ -1660,59 +1660,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:51:27.253Z"
+   "ultima_ok": "2026-12-30T02:01:23.877Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:51:27.253Z"
+   "ultima_ok": "2026-12-30T02:01:23.877Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:51:27.253Z"
+   "ultima_ok": "2026-12-30T02:01:23.877Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:51:27.253Z"
+   "ultima_ok": "2026-12-30T02:01:23.877Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:51:27.253Z",
+   "ultima_ok": "2026-12-30T02:01:23.877Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:51:27.253Z"
+   "ultima_ok": "2026-12-30T02:01:23.877Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-30T01:51:27.253Z"
+   "ultima_ok": "2026-12-30T02:01:23.877Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:51:27.253Z"
+   "ultima_ok": "2026-12-30T02:01:23.877Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:51:27.253Z",
+   "ultima_ok": "2026-12-30T02:01:23.877Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:51:27.253Z",
+   "ultima_ok": "2026-12-30T02:01:23.877Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:51:27.253Z"
+   "ultima_ok": "2026-12-30T02:01:23.877Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:51:27.253Z"
+   "ultima_ok": "2026-12-30T02:01:23.877Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:51:27.253Z"
+   "ultima_ok": "2026-12-30T02:01:23.877Z"
   }
  },
  "partidos": {
@@ -1938,7 +1938,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-30T01:51:27.253Z",
+ "ultima_corrida": "2026-12-30T02:01:23.877Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2005,11 +2005,11 @@
    "costo_equivalente_usd": 0.0864
   },
   "29-12-2026": {
-   "llamadas": 66,
-   "titulos": 126,
-   "tokens_entrada": 353151,
-   "tokens_salida": 12049,
-   "costo_equivalente_usd": 0.0687
+   "llamadas": 67,
+   "titulos": 127,
+   "tokens_entrada": 358549,
+   "tokens_salida": 12055,
+   "costo_equivalente_usd": 0.0697
   }
  }
 }
