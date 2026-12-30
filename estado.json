@@ -140,6 +140,8 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/futbol-primera/racing-cuello-san-lorenzo-mercado-pases_0_X4f5LAZX4T.html",
+   "https://www.ole.com.ar/boca-juniors/atajadas-josue-ayala-torneos-potrero_3_JaNQsKWwMk.html",
    "https://www.ole.com.ar/independiente/faustovera-independiente-interesa-river-damianalbil-buen-jugador-mercadodepases_0_8bg0lPnnoI.html",
    "https://www.ole.com.ar/boca-juniors/canchas-dificiles-arquero-bombas-pis_3_eUkrD83QHm.html",
    "https://www.ole.com.ar/boca-juniors/cordialidad-riquelme-josue-ayala_3_E3Z2JgHAbn.html",
@@ -737,11 +739,10 @@
    "https://www.ole.com.ar/boca-juniors/llego-roman-bombonera_3_z1QIvoSrPi.html",
    "https://www.ole.com.ar/boca-juniors/carlos-tevez-manseros-santiaguenos-regalo-despedida-boca_0_3fEm4BrEmP.html",
    "https://www.ole.com.ar/boca-juniors/fiesta-bombonera_3_yWHDQxbX7K.html",
-   "https://www.ole.com.ar/boca-juniors/paredes-refirio-finales-river-2027-digo-siempre-lindo-jugar-final-mejor-maximo-rival_3_NoxfeuWt5t.html",
-   "https://www.ole.com.ar/boca-juniors/previa-micro-tevez_3_eLKaLVDA3p.html",
-   "https://www.ole.com.ar/river-plate/river-otamendi-afa-chiqui-tapia-di-carlo-trofeo-campeones_0_nicXr3Gw8b.html"
+   "https://www.ole.com.ar/boca-juniors/paredes-refirio-finales-river-2027-digo-siempre-lindo-jugar-final-mejor-maximo-rival_3_NoxfeuWt5t.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/boca-juniors/blondel-con-chances-de-quedarse-a-pelearla-en-boca--id776727.html",
    "https://www.tycsports.com/al-angulo/tiene-17-anos-lo-apodan-el-kaka-colombiano-y-lo-compro-liverpool-id776629.html",
    "https://www.tycsports.com/seleccion-argentina/fue-una-de-las-sorpresas-de-la-lista-de-la-seleccion-argentina-en-el-mundial-pero-hoy-no-juega-en-su-equipo-id776637.html",
    "https://www.tycsports.com/al-angulo/las-cinco-grandes-promesas-del-futbol-argentino-que-pueden-explotar-en-2027-id776647.html",
@@ -1340,8 +1341,7 @@
    "https://www.tycsports.com/river-plate/river-cuerpo-tecnico-ponzio-ariel-rojas-y-jonatan-maidana-2027-id775867.html",
    "https://www.tycsports.com/boca-juniors/quienes-cantan-en-la-despedida-de-tevez-de-boca-id775482.html",
    "https://www.tycsports.com/boca-juniors/show-despedida-de-tevez-en-boca-quienes-tocan-y-horario-id775486.html",
-   "https://www.tycsports.com/primera-division-b/final-de-la-primera-b-en-vivo-donde-ver-por-tv-y-online-id775534.html",
-   "https://www.tycsports.com/primera-division-b/arsenal-vs-camioneros-en-vivo-donde-ver-por-tv-y-online-id775533.html"
+   "https://www.tycsports.com/primera-division-b/final-de-la-primera-b-en-vivo-donde-ver-por-tv-y-online-id775534.html"
   ],
   "Solo Ascenso": [
    "235561",
@@ -1669,59 +1669,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:10:56.283Z"
+   "ultima_ok": "2026-12-30T15:20:56.901Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:10:56.283Z"
+   "ultima_ok": "2026-12-30T15:20:56.901Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:10:56.283Z"
+   "ultima_ok": "2026-12-30T15:20:56.901Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:10:56.283Z"
+   "ultima_ok": "2026-12-30T15:20:56.901Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:10:56.283Z",
+   "ultima_ok": "2026-12-30T15:20:56.901Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:10:56.283Z"
+   "ultima_ok": "2026-12-30T15:20:56.901Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-30T15:10:56.283Z"
+   "ultima_ok": "2026-12-30T15:20:56.901Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:10:56.283Z"
+   "ultima_ok": "2026-12-30T15:20:56.901Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:10:56.283Z",
+   "ultima_ok": "2026-12-30T15:20:56.901Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:10:56.283Z",
+   "ultima_ok": "2026-12-30T15:20:56.901Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:10:56.283Z"
+   "ultima_ok": "2026-12-30T15:20:56.901Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:10:56.283Z"
+   "ultima_ok": "2026-12-30T15:20:56.901Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:10:56.283Z"
+   "ultima_ok": "2026-12-30T15:20:56.901Z"
   }
  },
  "partidos": {
@@ -1949,11 +1949,17 @@
     "fecha": "12-01-2027 19:00",
     "texto": "Colo Colo vs Estudiantes de La Plata",
     "estadio": "Partido Amistoso"
+   },
+   "prom-ejddjjf": {
+    "id": "prom-ejddjjf",
+    "fecha": "12-01-2027 20:30",
+    "texto": "Talleres vs Estudiantes de La Plata",
+    "estadio": "Partido Amistoso"
    }
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-30T15:10:56.283Z",
+ "ultima_corrida": "2026-12-30T15:20:56.901Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2027,11 +2033,11 @@
    "costo_equivalente_usd": 0.0727
   },
   "30-12-2026": {
-   "llamadas": 25,
-   "titulos": 48,
-   "tokens_entrada": 136697,
-   "tokens_salida": 1872,
-   "costo_equivalente_usd": 0.0255
+   "llamadas": 26,
+   "titulos": 51,
+   "tokens_entrada": 142212,
+   "tokens_salida": 1888,
+   "costo_equivalente_usd": 0.0265
   }
  }
 }
