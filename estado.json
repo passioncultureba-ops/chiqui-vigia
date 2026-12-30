@@ -1340,11 +1340,11 @@
    "https://www.tycsports.com/espana/la-liga/el-reconocimiento-de-la-liga-para-simeone-por-su-record-de-victorias-id775841.html"
   ],
   "Solo Ascenso": [
+   "235556",
    "235552",
    "235548",
    "235529",
    "235512",
-   "235488",
    "235555",
    "235554",
    "235553",
@@ -1364,10 +1364,11 @@
    "235536",
    "235534",
    "235532",
-   "235531",
+   "235488",
    "235544",
    "235535",
    "235533",
+   "235531",
    "235530",
    "235528",
    "235527",
@@ -1376,7 +1377,6 @@
    "235524",
    "235523",
    "235522",
-   "235521",
    "235505",
    "235439",
    "235347",
@@ -1387,6 +1387,7 @@
    "235381",
    "235424",
    "235346",
+   "235521",
    "235520",
    "235519",
    "235518",
@@ -1658,59 +1659,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:31:47.144Z"
+   "ultima_ok": "2026-12-30T01:40:53.263Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:31:47.144Z"
+   "ultima_ok": "2026-12-30T01:40:53.263Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:31:47.144Z"
+   "ultima_ok": "2026-12-30T01:40:53.263Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:31:47.144Z"
+   "ultima_ok": "2026-12-30T01:40:53.263Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:31:47.144Z",
+   "ultima_ok": "2026-12-30T01:40:53.263Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:31:47.144Z"
+   "ultima_ok": "2026-12-30T01:40:53.263Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-30T01:31:47.144Z"
+   "ultima_ok": "2026-12-30T01:40:53.263Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:31:47.144Z"
+   "ultima_ok": "2026-12-30T01:40:53.263Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:31:47.144Z",
+   "ultima_ok": "2026-12-30T01:40:53.263Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:31:47.144Z",
+   "ultima_ok": "2026-12-30T01:40:53.263Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:31:47.144Z"
+   "ultima_ok": "2026-12-30T01:40:53.263Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:31:47.144Z"
+   "ultima_ok": "2026-12-30T01:40:53.263Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T01:10:54.089Z"
+   "ultima_ok": "2026-12-30T01:40:53.263Z"
   }
  },
  "partidos": {
@@ -1936,7 +1937,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-30T01:31:47.144Z",
+ "ultima_corrida": "2026-12-30T01:40:53.263Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2003,11 +2004,11 @@
    "costo_equivalente_usd": 0.0864
   },
   "29-12-2026": {
-   "llamadas": 64,
-   "titulos": 124,
-   "tokens_entrada": 342378,
-   "tokens_salida": 11887,
-   "costo_equivalente_usd": 0.0667
+   "llamadas": 65,
+   "titulos": 125,
+   "tokens_entrada": 347765,
+   "tokens_salida": 11974,
+   "costo_equivalente_usd": 0.0677
   }
  }
 }
