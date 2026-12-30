@@ -1345,11 +1345,12 @@
    "https://www.tycsports.com/futbol-femenino/racing-le-gano-a-boca-el-trofeo-de-campeones-por-penales-y-jugara-la-copa-libertadores-2027-id775879.html"
   ],
   "Solo Ascenso": [
+   "235585",
    "235580",
    "235571",
    "235561",
-   "235556",
    "235552",
+   "235586",
    "235584",
    "235583",
    "235582",
@@ -1366,10 +1367,10 @@
    "235569",
    "235568",
    "235567",
-   "235566",
    "235558",
+   "235556",
    "235555",
-   "235548",
+   "235566",
    "235565",
    "235564",
    "235563",
@@ -1381,7 +1382,6 @@
    "235553",
    "235551",
    "235550",
-   "235549",
    "235505",
    "235439",
    "235471",
@@ -1392,6 +1392,8 @@
    "235529",
    "235427",
    "235492",
+   "235548",
+   "235549",
    "235547",
    "235546",
    "235545",
@@ -1692,59 +1694,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:10:50.063Z"
+   "ultima_ok": "2026-12-30T21:20:49.351Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:10:50.063Z"
+   "ultima_ok": "2026-12-30T21:20:49.351Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:10:50.063Z"
+   "ultima_ok": "2026-12-30T21:20:49.351Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:10:50.063Z"
+   "ultima_ok": "2026-12-30T21:20:49.351Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:10:50.063Z",
+   "ultima_ok": "2026-12-30T21:20:49.351Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:10:50.063Z"
+   "ultima_ok": "2026-12-30T21:20:49.351Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-30T21:10:50.063Z"
+   "ultima_ok": "2026-12-30T21:20:49.351Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:10:50.063Z"
+   "ultima_ok": "2026-12-30T21:20:49.351Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:10:50.063Z",
+   "ultima_ok": "2026-12-30T21:20:49.351Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:10:50.063Z",
+   "ultima_ok": "2026-12-30T21:20:49.351Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:10:50.063Z"
+   "ultima_ok": "2026-12-30T21:20:49.351Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:10:50.063Z"
+   "ultima_ok": "2026-12-30T21:20:49.351Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T21:10:50.063Z"
+   "ultima_ok": "2026-12-30T21:20:49.351Z"
   }
  },
  "partidos": {
@@ -2006,7 +2008,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-30T21:10:50.063Z",
+ "ultima_corrida": "2026-12-30T21:20:49.351Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2080,11 +2082,11 @@
    "costo_equivalente_usd": 0.0727
   },
   "30-12-2026": {
-   "llamadas": 52,
-   "titulos": 111,
-   "tokens_entrada": 287688,
-   "tokens_salida": 5943,
-   "costo_equivalente_usd": 0.0546
+   "llamadas": 53,
+   "titulos": 113,
+   "tokens_entrada": 293290,
+   "tokens_salida": 6067,
+   "costo_equivalente_usd": 0.0557
   }
  }
 }
