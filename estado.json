@@ -738,6 +738,8 @@
    "https://www.ole.com.ar/boca-juniors/carlos-tevez-despedida-botines-especiales-bombonera-ultimo-partido_0_QFILI1DSEj.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/liga-profesional-de-futbol/julian-fernandez-rosario-central-id776704.html",
+   "https://www.tycsports.com/boca-juniors/la-postura-de-boca-ante-el-interes-de-otros-clubes-por-tiago-palacios-id776684.html",
    "https://www.tycsports.com/independiente/damian-albil-independiente-refuerzos-mercado-de-pases-id776703.html",
    "https://www.tycsports.com/boca-juniors/boca-y-nacional-inician-un-nuevo-capitulo-los-antecedentes-de-torneos-entre-argentina-y-uruguay-id776697.html",
    "https://www.tycsports.com/river-plate/cerro-porteno-quiere-a-galarza-fonda-quien-debe-volver-a-river-id776651.html",
@@ -1335,9 +1337,7 @@
    "https://www.tycsports.com/boca-juniors/buffon-bonucci-y-chiellini-tres-visitantes-de-lujo-en-boca-antes-de-la-despedida-de-tevez-id775861.html",
    "https://www.tycsports.com/boca-juniors/u-de-chile-y-boca-negocian-por-camilo-rey-domenech-id775860.html",
    "https://www.tycsports.com/mundial/la-historia-detras-de-la-imagen-viral-de-marcelo-bielsa-en-el-mundial-2026-la-revelacion-del-fotografo-id775853.html",
-   "https://www.tycsports.com/gaming/momo-rompio-el-silencio-en-instagram-tras-perder-ante-maurito-en-parense-de-manos-iv-id775848.html",
-   "https://www.tycsports.com/boca-juniors/rodrigo-battaglia-a-un-paso-de-cerrar-su-renovacion-en-boca-id775852.html",
-   "https://www.tycsports.com/river-plate/river-mira-de-reojo-el-precio-que-botafogo-le-puso-a-alvaro-montoro-id775850.html"
+   "https://www.tycsports.com/gaming/momo-rompio-el-silencio-en-instagram-tras-perder-ante-maurito-en-parense-de-manos-iv-id775848.html"
   ],
   "Solo Ascenso": [
    "235561",
@@ -1664,59 +1664,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T11:10:52.060Z"
+   "ultima_ok": "2026-12-30T11:20:55.367Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T11:10:52.060Z"
+   "ultima_ok": "2026-12-30T11:20:55.367Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T11:10:52.060Z"
+   "ultima_ok": "2026-12-30T11:20:55.367Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T11:10:52.060Z"
+   "ultima_ok": "2026-12-30T11:20:55.367Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T11:10:52.060Z",
+   "ultima_ok": "2026-12-30T11:20:55.367Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T11:10:52.060Z"
+   "ultima_ok": "2026-12-30T11:20:55.367Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-30T11:10:52.060Z"
+   "ultima_ok": "2026-12-30T11:20:55.367Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T11:10:52.060Z"
+   "ultima_ok": "2026-12-30T11:20:55.367Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T11:10:52.060Z",
+   "ultima_ok": "2026-12-30T11:20:55.367Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T11:10:52.060Z",
+   "ultima_ok": "2026-12-30T11:20:55.367Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T11:10:52.060Z"
+   "ultima_ok": "2026-12-30T11:20:55.367Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T11:10:52.060Z"
+   "ultima_ok": "2026-12-30T11:20:55.367Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T10:50:56.641Z"
+   "ultima_ok": "2026-12-30T11:20:55.367Z"
   }
  },
  "partidos": {
@@ -1948,7 +1948,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-30T11:10:52.060Z",
+ "ultima_corrida": "2026-12-30T11:20:55.367Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2022,11 +2022,11 @@
    "costo_equivalente_usd": 0.0727
   },
   "30-12-2026": {
-   "llamadas": 8,
-   "titulos": 13,
-   "tokens_entrada": 43644,
-   "tokens_salida": 835,
-   "costo_equivalente_usd": 0.0083
+   "llamadas": 9,
+   "titulos": 15,
+   "tokens_entrada": 49107,
+   "tokens_salida": 846,
+   "costo_equivalente_usd": 0.0093
   }
  }
 }
