@@ -1379,13 +1379,15 @@
    "235525",
    "235505",
    "235439",
-   "235347",
-   "235345",
    "235471",
    "235453",
-   "235324",
    "235381",
    "235424",
+   "235427",
+   "235492",
+   "235347",
+   "235345",
+   "235324",
    "235346",
    "235524",
    "235523",
@@ -1422,7 +1424,6 @@
    "235495",
    "235494",
    "235493",
-   "235492",
    "235491",
    "235490",
    "235489",
@@ -1435,7 +1436,6 @@
    "235283",
    "235484",
    "235483",
-   "235427",
    "235482",
    "235481",
    "235480",
@@ -1662,55 +1662,55 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T02:52:46.115Z"
+   "ultima_ok": "2026-12-30T03:01:52.698Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T02:52:46.115Z"
+   "ultima_ok": "2026-12-30T03:01:52.698Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T02:52:46.115Z"
+   "ultima_ok": "2026-12-30T03:01:52.698Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T02:52:46.115Z"
+   "ultima_ok": "2026-12-30T03:01:52.698Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T02:52:46.115Z",
+   "ultima_ok": "2026-12-30T03:01:52.698Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T02:52:46.115Z"
+   "ultima_ok": "2026-12-30T03:01:52.698Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-30T02:52:46.115Z"
+   "ultima_ok": "2026-12-30T03:01:52.698Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T02:52:46.115Z"
+   "ultima_ok": "2026-12-30T03:01:52.698Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T02:52:46.115Z",
+   "ultima_ok": "2026-12-30T03:01:52.698Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T02:52:46.115Z",
+   "ultima_ok": "2026-12-30T03:01:52.698Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T02:52:46.115Z"
+   "ultima_ok": "2026-12-30T03:01:52.698Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T02:52:46.115Z"
+   "ultima_ok": "2026-12-30T03:01:52.698Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
@@ -1936,11 +1936,17 @@
     "fecha": "09-01-2027 19:00",
     "texto": "Albion vs Huracán",
     "estadio": "Partido Amistoso"
+   },
+   "prom-ejdddji": {
+    "id": "prom-ejdddji",
+    "fecha": "12-01-2027 19:00",
+    "texto": "Colo Colo vs Estudiantes de La Plata",
+    "estadio": "Partido Amistoso"
    }
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-30T02:52:46.115Z",
+ "ultima_corrida": "2026-12-30T03:01:52.698Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
