@@ -123,6 +123,7 @@
    "https://www.mseg.gba.gov.ar/prensa/aprevide/28-05-24aprevide.html"
   ],
   "CONMEBOL": [
+   "https://www.conmebol.com/noticias/la-conmebol-solicita-la-remocion-del-juez-osmar-legal-por-su-actuacion-en-el-caso-banco-atlas/",
    "https://www.conmebol.com/noticias/estos-son-los-campeones-del-2026/",
    "https://www.conmebol.com/noticias/hbo-max-to-broadcast-conmebol-libertadores-starting-in-2027/",
    "https://www.conmebol.com/noticias/hbo-max-transmitira-la-conmebol-libertadores-desde-2027/",
@@ -738,6 +739,9 @@
    "https://www.ole.com.ar/boca-juniors/chicho-serna-ole-despedida-tevez-dejo-colores-argentina-bien-representados_3_tuAc50PRlh.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/al-angulo/tiene-17-anos-lo-apodan-el-kaka-colombiano-y-lo-compro-liverpool-id776629.html",
+   "https://www.tycsports.com/seleccion-argentina/fue-una-de-las-sorpresas-de-la-lista-de-la-seleccion-argentina-en-el-mundial-pero-hoy-no-juega-en-su-equipo-id776637.html",
+   "https://www.tycsports.com/al-angulo/las-cinco-grandes-promesas-del-futbol-argentino-que-pueden-explotar-en-2027-id776647.html",
    "https://www.tycsports.com/futbol-de-brasil/lancha-accidente-santos-arquero-diogenes-vinicius-id776724.html",
    "https://www.tycsports.com/futbol-de-brasil/reaccion-neymar-muerte-diogenes-vinicius-arquero-santos-gesto-tuvo-ayudar-busqueda-id776725.html",
    "https://www.tycsports.com/gaming/imagenes-de-bluey-para-colorear-como-crear-tus-versiones-en-gemini-y-chatgpt-id776706.html",
@@ -1334,10 +1338,7 @@
    "https://www.tycsports.com/boca-juniors/quienes-cantan-en-la-despedida-de-tevez-de-boca-id775482.html",
    "https://www.tycsports.com/boca-juniors/show-despedida-de-tevez-en-boca-quienes-tocan-y-horario-id775486.html",
    "https://www.tycsports.com/primera-division-b/final-de-la-primera-b-en-vivo-donde-ver-por-tv-y-online-id775534.html",
-   "https://www.tycsports.com/primera-division-b/arsenal-vs-camioneros-en-vivo-donde-ver-por-tv-y-online-id775533.html",
-   "https://www.tycsports.com/premier-league/arsenal-vs-manchester-united-en-vivo-donde-ver-por-tv-y-online-id775446.html",
-   "https://www.tycsports.com/espana/la-liga/deportivo-vs-real-madrid-en-vivo-donde-ver-por-tv-y-online-id775444.html",
-   "https://www.tycsports.com/espana/la-liga/celta-de-vigo-vs-atletico-de-madrid-en-vivo-donde-ver-por-tv-y-online-id775443.html"
+   "https://www.tycsports.com/primera-division-b/arsenal-vs-camioneros-en-vivo-donde-ver-por-tv-y-online-id775533.html"
   ],
   "Solo Ascenso": [
    "235561",
@@ -1664,59 +1665,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T14:01:47.163Z"
+   "ultima_ok": "2026-12-30T14:11:04.457Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T14:01:47.163Z"
+   "ultima_ok": "2026-12-30T14:11:04.457Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T14:01:47.163Z"
+   "ultima_ok": "2026-12-30T14:11:04.457Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T14:01:47.163Z"
+   "ultima_ok": "2026-12-30T14:11:04.457Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T14:01:47.163Z",
+   "ultima_ok": "2026-12-30T14:11:04.457Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T14:01:47.163Z"
+   "ultima_ok": "2026-12-30T14:11:04.457Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-30T14:01:47.163Z"
+   "ultima_ok": "2026-12-30T14:11:04.457Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T14:01:47.163Z"
+   "ultima_ok": "2026-12-30T14:11:04.457Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T14:01:47.163Z",
+   "ultima_ok": "2026-12-30T14:11:04.457Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T14:01:47.163Z",
+   "ultima_ok": "2026-12-30T14:11:04.457Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T14:01:47.163Z"
+   "ultima_ok": "2026-12-30T14:11:04.457Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T14:01:47.163Z"
+   "ultima_ok": "2026-12-30T14:11:04.457Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T14:01:47.163Z"
+   "ultima_ok": "2026-12-30T14:11:04.457Z"
   }
  },
  "partidos": {
@@ -1948,7 +1949,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-30T14:01:47.163Z",
+ "ultima_corrida": "2026-12-30T14:11:04.457Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2022,11 +2023,11 @@
    "costo_equivalente_usd": 0.0727
   },
   "30-12-2026": {
-   "llamadas": 19,
-   "titulos": 33,
-   "tokens_entrada": 103783,
-   "tokens_salida": 1255,
-   "costo_equivalente_usd": 0.0193
+   "llamadas": 20,
+   "titulos": 37,
+   "tokens_entrada": 109357,
+   "tokens_salida": 1276,
+   "costo_equivalente_usd": 0.0203
   }
  }
 }
