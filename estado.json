@@ -140,6 +140,11 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/independiente/faustovera-independiente-interesa-river-damianalbil-buen-jugador-mercadodepases_0_8bg0lPnnoI.html",
+   "https://www.ole.com.ar/boca-juniors/canchas-dificiles-arquero-bombas-pis_3_eUkrD83QHm.html",
+   "https://www.ole.com.ar/boca-juniors/cordialidad-riquelme-josue-ayala_3_E3Z2JgHAbn.html",
+   "https://www.ole.com.ar/boca-juniors/buzo-final-2008-josue-ayala-conserva-tesoro_3_UC23brlG1z.html",
+   "https://www.ole.com.ar/boca-juniors/josue-ayala-debut-emergencia-final-vuela-olimpica_3_y2d6Fz9dhZ.html",
    "https://www.ole.com.ar/boca-juniors/vida-josue-ayala-arquero-debuto-emergencia-final-campeon-boca_0_W4ox8mgqhB.html",
    "https://www.ole.com.ar/river-plate/river-plate-copa-argentina-entrenador-sol-america-formosa_0_eewkaVUhqQ.html",
    "https://www.ole.com.ar/boca-juniors/30-jugadores-boca-prestamo-deben-volver-futuro_0_WF5g55j9oO.html",
@@ -734,12 +739,7 @@
    "https://www.ole.com.ar/boca-juniors/fiesta-bombonera_3_yWHDQxbX7K.html",
    "https://www.ole.com.ar/boca-juniors/paredes-refirio-finales-river-2027-digo-siempre-lindo-jugar-final-mejor-maximo-rival_3_NoxfeuWt5t.html",
    "https://www.ole.com.ar/boca-juniors/previa-micro-tevez_3_eLKaLVDA3p.html",
-   "https://www.ole.com.ar/river-plate/river-otamendi-afa-chiqui-tapia-di-carlo-trofeo-campeones_0_nicXr3Gw8b.html",
-   "https://www.ole.com.ar/boca-juniors/himno-nacional-bombonera_3_QyYDJgW3dH.html",
-   "https://www.ole.com.ar/boca-juniors/manseros-santiaguenos-presentes-bombonera_3_BB3r2leFzs.html",
-   "https://www.ole.com.ar/boca-juniors/potro-hinchas-boca-siempre-vamos-agradecidos_3_594FT46KOn.html",
-   "https://www.ole.com.ar/boca-juniors/leandro-paredes-finales-boca-river-2027-despedida-carlos-tevez_0_D5seL8ZB24.html",
-   "https://www.ole.com.ar/boca-juniors/x-saludos-messi-llegada-despedida-tevez_0_q3UfvYVvOD.html"
+   "https://www.ole.com.ar/river-plate/river-otamendi-afa-chiqui-tapia-di-carlo-trofeo-campeones_0_nicXr3Gw8b.html"
   ],
   "TyC Sports": [
    "https://www.tycsports.com/al-angulo/tiene-17-anos-lo-apodan-el-kaka-colombiano-y-lo-compro-liverpool-id776629.html",
@@ -1669,59 +1669,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:02:08.357Z"
+   "ultima_ok": "2026-12-30T15:10:56.283Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:02:08.357Z"
+   "ultima_ok": "2026-12-30T15:10:56.283Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:02:08.357Z"
+   "ultima_ok": "2026-12-30T15:10:56.283Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:02:08.357Z"
+   "ultima_ok": "2026-12-30T15:10:56.283Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:02:08.357Z",
+   "ultima_ok": "2026-12-30T15:10:56.283Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:02:08.357Z"
+   "ultima_ok": "2026-12-30T15:10:56.283Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-30T15:02:08.357Z"
+   "ultima_ok": "2026-12-30T15:10:56.283Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:02:08.357Z"
+   "ultima_ok": "2026-12-30T15:10:56.283Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:02:08.357Z",
+   "ultima_ok": "2026-12-30T15:10:56.283Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:02:08.357Z",
+   "ultima_ok": "2026-12-30T15:10:56.283Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:02:08.357Z"
+   "ultima_ok": "2026-12-30T15:10:56.283Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T15:02:08.357Z"
+   "ultima_ok": "2026-12-30T15:10:56.283Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T14:51:35.059Z"
+   "ultima_ok": "2026-12-30T15:10:56.283Z"
   }
  },
  "partidos": {
@@ -1953,7 +1953,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-30T15:02:08.357Z",
+ "ultima_corrida": "2026-12-30T15:10:56.283Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2027,11 +2027,11 @@
    "costo_equivalente_usd": 0.0727
   },
   "30-12-2026": {
-   "llamadas": 24,
-   "titulos": 43,
-   "tokens_entrada": 131133,
-   "tokens_salida": 1661,
-   "costo_equivalente_usd": 0.0244
+   "llamadas": 25,
+   "titulos": 48,
+   "tokens_entrada": 136697,
+   "tokens_salida": 1872,
+   "costo_equivalente_usd": 0.0255
   }
  }
 }
