@@ -743,6 +743,7 @@
    "https://www.ole.com.ar/boca-juniors/aplausometro-bombonera-campeones-boca_0_EfMcaKnk7x.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/premier-league/mac-allister-cometio-un-penal-genero-una-expulsion-y-marco-un-gol-en-el-triunfazo-de-liverpool-id776816.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/un-multicampeon-con-river-desmintio-su-regreso-al-futbol-argentino-no-es-verdad-id776814.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/atlas-mexico-franco-ibarra-matias-pellegrini-velez-rosario-central-id776808.html",
    "https://www.tycsports.com/premier-league/manchester-united-victoria-pochettino-premier-league-sunderland-descenso-id776812.html",
@@ -1341,8 +1342,7 @@
    "https://www.tycsports.com/river-plate/la-tremenda-estadistica-de-santiago-espindola-en-river-tiene-mas-titulos-que-derrotas-id775887.html",
    "https://www.tycsports.com/river-plate/felicidad-ponzio-trofeo-de-campeones-river-belgrano-id775886.html",
    "https://www.tycsports.com/river-plate/por-que-boca-y-river-juegan-dos-finales-id775884.html",
-   "https://www.tycsports.com/boca-juniors/a-que-hora-es-la-despedida-de-tevez-en-boca-id775492.html",
-   "https://www.tycsports.com/boca-juniors/que-bandas-tocan-en-la-despedida-de-tevez-de-boca-id775483.html"
+   "https://www.tycsports.com/boca-juniors/a-que-hora-es-la-despedida-de-tevez-en-boca-id775492.html"
   ],
   "Solo Ascenso": [
    "235585",
@@ -1705,59 +1705,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T22:50:51.217Z"
+   "ultima_ok": "2026-12-30T22:56:10.043Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T22:50:51.217Z"
+   "ultima_ok": "2026-12-30T22:56:10.043Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T22:50:51.217Z"
+   "ultima_ok": "2026-12-30T22:56:10.043Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T22:50:51.217Z"
+   "ultima_ok": "2026-12-30T22:56:10.043Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T22:50:51.217Z",
+   "ultima_ok": "2026-12-30T22:56:10.043Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T22:50:51.217Z"
+   "ultima_ok": "2026-12-30T22:56:10.043Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-30T22:50:51.217Z"
+   "ultima_ok": "2026-12-30T22:56:10.043Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T22:50:51.217Z"
+   "ultima_ok": "2026-12-30T22:56:10.043Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T22:50:51.217Z",
+   "ultima_ok": "2026-12-30T22:56:10.043Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T22:50:51.217Z",
+   "ultima_ok": "2026-12-30T22:56:10.043Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T22:50:51.217Z"
+   "ultima_ok": "2026-12-30T22:56:10.043Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T22:50:51.217Z"
+   "ultima_ok": "2026-12-30T22:56:10.043Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T22:50:51.217Z"
+   "ultima_ok": "2026-12-30T22:56:10.043Z"
   }
  },
  "partidos": {
@@ -2019,7 +2019,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-30T22:50:51.217Z",
+ "ultima_corrida": "2026-12-30T22:56:10.043Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2093,11 +2093,11 @@
    "costo_equivalente_usd": 0.0727
   },
   "30-12-2026": {
-   "llamadas": 60,
-   "titulos": 134,
-   "tokens_entrada": 332815,
-   "tokens_salida": 7141,
-   "costo_equivalente_usd": 0.0632
+   "llamadas": 61,
+   "titulos": 135,
+   "tokens_entrada": 338396,
+   "tokens_salida": 7190,
+   "costo_equivalente_usd": 0.0642
   }
  }
 }
