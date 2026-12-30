@@ -742,6 +742,7 @@
    "https://www.ole.com.ar/boca-juniors/declaraciones-messi-previo-despedida-tevez_3_W68x6pZtoH.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/espana/la-liga/coudet-espana-elche-conferencia-prensa-id776792.html",
    "https://www.tycsports.com/independiente/marchesin-jugara-en-independiente-tras-no-renovar-con-boca-id776787.html",
    "https://www.tycsports.com/racing-club/enzo-diaz-se-hizo-la-revision-medica-y-sera-el-primer-refuerzo-de-racing-id776786.html",
    "https://www.tycsports.com/san-lorenzo/san-lorenzo-amistosos-uruguay-serie-rio-de-la-plata-id776782.html",
@@ -1340,8 +1341,7 @@
    "https://www.tycsports.com/boca-juniors/partido-despedida-de-tevez-de-boca-en-vivo-donde-ver-por-tv-y-online-id775606.html",
    "https://www.tycsports.com/boca-juniors/por-donde-pasan-la-despedida-de-tevez-y-que-canal-la-transmite-en-vivo-por-tv-id775604.html",
    "https://www.tycsports.com/serie-a/un-gol-de-nico-paz-y-una-escalofriante-lesion-en-el-empate-de-como-con-milan-por-la-serie-a-id775875.html",
-   "https://www.tycsports.com/river-plate/futbol-libre-de-riesgo-en-vivo-donde-ver-river-vs-belgrano-por-tv-y-online-id775874.html",
-   "https://www.tycsports.com/river-plate/eduardo-coudet-fue-anunciado-como-nuevo-entrenador-de-elche-a-meses-de-su-salida-de-river-id775871.html"
+   "https://www.tycsports.com/river-plate/futbol-libre-de-riesgo-en-vivo-donde-ver-river-vs-belgrano-por-tv-y-online-id775874.html"
   ],
   "Solo Ascenso": [
    "235561",
@@ -1677,59 +1677,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T18:20:55.695Z"
+   "ultima_ok": "2026-12-30T18:31:16.859Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T18:20:55.695Z"
+   "ultima_ok": "2026-12-30T18:31:16.859Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T18:20:55.695Z"
+   "ultima_ok": "2026-12-30T18:31:16.859Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T18:20:55.695Z"
+   "ultima_ok": "2026-12-30T18:31:16.859Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T18:20:55.695Z",
+   "ultima_ok": "2026-12-30T18:31:16.859Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T18:20:55.695Z"
+   "ultima_ok": "2026-12-30T18:31:16.859Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-30T18:20:55.695Z"
+   "ultima_ok": "2026-12-30T18:31:16.859Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T18:20:55.695Z"
+   "ultima_ok": "2026-12-30T18:31:16.859Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T18:20:55.695Z",
+   "ultima_ok": "2026-12-30T18:31:16.859Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T18:20:55.695Z",
+   "ultima_ok": "2026-12-30T18:31:16.859Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T18:20:55.695Z"
+   "ultima_ok": "2026-12-30T18:31:16.859Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T18:20:55.695Z"
+   "ultima_ok": "2026-12-30T18:31:16.859Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T18:20:55.695Z"
+   "ultima_ok": "2026-12-30T18:31:16.859Z"
   }
  },
  "partidos": {
@@ -1985,7 +1985,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-30T18:20:55.695Z",
+ "ultima_corrida": "2026-12-30T18:31:16.859Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2059,11 +2059,11 @@
    "costo_equivalente_usd": 0.0727
   },
   "30-12-2026": {
-   "llamadas": 38,
-   "titulos": 76,
-   "tokens_entrada": 209136,
-   "tokens_salida": 4005,
-   "costo_equivalente_usd": 0.0396
+   "llamadas": 39,
+   "titulos": 77,
+   "tokens_entrada": 214685,
+   "tokens_salida": 4073,
+   "costo_equivalente_usd": 0.0406
   }
  }
 }
