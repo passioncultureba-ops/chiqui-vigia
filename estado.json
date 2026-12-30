@@ -738,6 +738,10 @@
    "https://www.ole.com.ar/boca-juniors/carlos-tevez-despedida-botines-especiales-bombonera-ultimo-partido_0_QFILI1DSEj.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/boca-juniors/boca-y-nacional-inician-un-nuevo-capitulo-los-antecedentes-de-torneos-entre-argentina-y-uruguay-id776697.html",
+   "https://www.tycsports.com/river-plate/cerro-porteno-quiere-a-galarza-fonda-quien-debe-volver-a-river-id776651.html",
+   "https://www.tycsports.com/liga-profesional-de-futbol/godoy-cruz-cierra-el-ano-con-el-deber-cumplido-del-ascenso-y-el-desafio-de-volver-a-ser-id776310.html",
+   "https://www.tycsports.com/primera-nacional/clubes-historicos-ascenso-regresar-a-primera-2027-nacional--id776559.html",
    "https://www.tycsports.com/al-angulo/con-faustino-oro-los-10-deportistas-argentinos-que-hay-que-seguir-en-2027-id776366.html",
    "https://www.tycsports.com/al-angulo/protagonizo-una-de-las-lesiones-mas-impactantes-en-un-mundial-y-hoy-se-dedica-al-cultivo-de-frutas-id776623.html",
    "https://www.tycsports.com/gaming/free-fire-codigos-de-hoy-de-diciembre-de-2026-todas-las-skins-diamantes-y-recompensas-gratis-id776523.html",
@@ -1333,11 +1337,7 @@
    "https://www.tycsports.com/gaming/momo-rompio-el-silencio-en-instagram-tras-perder-ante-maurito-en-parense-de-manos-iv-id775848.html",
    "https://www.tycsports.com/boca-juniors/rodrigo-battaglia-a-un-paso-de-cerrar-su-renovacion-en-boca-id775852.html",
    "https://www.tycsports.com/river-plate/river-mira-de-reojo-el-precio-que-botafogo-le-puso-a-alvaro-montoro-id775850.html",
-   "https://www.tycsports.com/boca-juniors/las-formaciones-en-la-despedida-de-tevez-equipos-boca-vs-los-amigos-del-apache-id775758.html",
-   "https://www.tycsports.com/espana/la-liga/la-curiosa-respuesta-de-mourinho-cuando-le-preguntaron-que-fue-lo-peor-del-ano-id775849.html",
-   "https://www.tycsports.com/gaming/como-se-verian-peppa-pig-y-george-si-fueran-personajes-de-el-payaso-plim-plim-id775845.html",
-   "https://www.tycsports.com/gaming/ni-la-granja-de-zenon-ni-peppa-pig-tres-dibujos-animados-que-ayudan-a-los-chicos-a-reconocer-un-error-id775844.html",
-   "https://www.tycsports.com/liga-profesional-de-futbol/almiron-no-sera-dt-de-tigres-y-crece-la-expectativa-en-central-por-su-posible-renovacion-id775847.html"
+   "https://www.tycsports.com/boca-juniors/las-formaciones-en-la-despedida-de-tevez-equipos-boca-vs-los-amigos-del-apache-id775758.html"
   ],
   "Solo Ascenso": [
    "235561",
@@ -1664,59 +1664,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T10:31:12.867Z"
+   "ultima_ok": "2026-12-30T10:41:27.652Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T10:31:12.867Z"
+   "ultima_ok": "2026-12-30T10:41:27.652Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T10:31:12.867Z"
+   "ultima_ok": "2026-12-30T10:41:27.652Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T10:31:12.867Z"
+   "ultima_ok": "2026-12-30T10:41:27.652Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T10:31:12.867Z",
+   "ultima_ok": "2026-12-30T10:41:27.652Z",
    "ultima_falla": "2026-12-23T20:10:48.842Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T10:31:12.867Z"
+   "ultima_ok": "2026-12-30T10:41:27.652Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-30T10:31:12.867Z"
+   "ultima_ok": "2026-12-30T10:41:27.652Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T10:31:12.867Z"
+   "ultima_ok": "2026-12-30T10:41:27.652Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T10:31:12.867Z",
+   "ultima_ok": "2026-12-30T10:41:27.652Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T10:31:12.867Z",
+   "ultima_ok": "2026-12-30T10:41:27.652Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T10:31:12.867Z"
+   "ultima_ok": "2026-12-30T10:41:27.652Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T10:31:12.867Z"
+   "ultima_ok": "2026-12-30T10:41:27.652Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T10:11:01.475Z"
+   "ultima_ok": "2026-12-30T10:41:27.652Z"
   }
  },
  "partidos": {
@@ -1948,7 +1948,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-30T10:31:12.867Z",
+ "ultima_corrida": "2026-12-30T10:41:27.652Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2022,11 +2022,11 @@
    "costo_equivalente_usd": 0.0727
   },
   "30-12-2026": {
-   "llamadas": 6,
-   "titulos": 8,
-   "tokens_entrada": 32667,
-   "tokens_salida": 736,
-   "costo_equivalente_usd": 0.0063
+   "llamadas": 7,
+   "titulos": 12,
+   "tokens_entrada": 38230,
+   "tokens_salida": 757,
+   "costo_equivalente_usd": 0.0073
   }
  }
 }
