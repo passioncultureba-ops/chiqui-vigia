@@ -743,6 +743,7 @@
    "https://www.ole.com.ar/futbol-primera/river-boca-superclasicos-trofeodecampeones-leonardoponzio-rodolfoarruabarrena_0_favC1DSTB7.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/san-lorenzo/la-reaccion-de-merolla-al-llamado-de-san-lorenzo-bajo-la-mirada-de-los-hinchas-de-huracan-id776804.html",
    "https://www.tycsports.com/futbol-de-brasil/la-tragedia-de-diogenes-y-el-relato-de-su-representante-sobre-el-intento-de-salvar-a-su-hijo-en-el-mar-id776802.html",
    "https://www.tycsports.com/boca-juniors/amargo-reves-para-boca-en-la-demanda-contra-talleres-por-cristian-pavon-que-dijo-la-justicia-id776796.html",
    "https://www.tycsports.com/gaming/como-se-verian-bluey-y-bingo-si-fueran-personajes-de-la-granja-de-zenon-id776714.html",
@@ -1341,8 +1342,7 @@
    "https://www.tycsports.com/river-plate/gol-thiago-almada-river-belgrano-trofeo-de-campeones-id775882.html",
    "https://www.tycsports.com/futbol-femenino/racing-le-gano-a-boca-el-trofeo-de-campeones-por-penales-y-jugara-la-copa-libertadores-2027-id775879.html",
    "https://www.tycsports.com/river-plate/river-belgrano-trofeo-de-campeones-goles-id775880.html",
-   "https://www.tycsports.com/primera-nacional/deportivo-madryn-historia-primera-nacional-club-nunca-descendio-id775877.html",
-   "https://www.tycsports.com/serie-a/impresionante-lesion-de-rodilla-en-milan-vs-como-fuerte-imagen-gritos-y-conmocion-id775876.html"
+   "https://www.tycsports.com/primera-nacional/deportivo-madryn-historia-primera-nacional-club-nunca-descendio-id775877.html"
   ],
   "Solo Ascenso": [
    "235571",
@@ -1687,59 +1687,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:31:13.732Z"
+   "ultima_ok": "2026-12-30T20:40:50.403Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:31:13.732Z"
+   "ultima_ok": "2026-12-30T20:40:50.403Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:31:13.732Z"
+   "ultima_ok": "2026-12-30T20:40:50.403Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:31:13.732Z"
+   "ultima_ok": "2026-12-30T20:40:50.403Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:31:13.732Z",
+   "ultima_ok": "2026-12-30T20:40:50.403Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:31:13.732Z"
+   "ultima_ok": "2026-12-30T20:40:50.403Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-30T20:31:13.732Z"
+   "ultima_ok": "2026-12-30T20:40:50.403Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:31:13.732Z"
+   "ultima_ok": "2026-12-30T20:40:50.403Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:31:13.732Z",
+   "ultima_ok": "2026-12-30T20:40:50.403Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:31:13.732Z",
+   "ultima_ok": "2026-12-30T20:40:50.403Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:31:13.732Z"
+   "ultima_ok": "2026-12-30T20:40:50.403Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:31:13.732Z"
+   "ultima_ok": "2026-12-30T20:40:50.403Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-30T20:31:13.732Z"
+   "ultima_ok": "2026-12-30T20:40:50.403Z"
   }
  },
  "partidos": {
@@ -1968,6 +1968,12 @@
     "texto": "Juventud vs Vélez Sarsfield",
     "estadio": "Partido Amistoso"
    },
+   "prom-ejdeaei": {
+    "id": "prom-ejdeaei",
+    "fecha": "10-01-2027 20:30",
+    "texto": "Cerro vs Gimnasia y Esgrima La Plata",
+    "estadio": "Partido Amistoso"
+   },
    "prom-ejddjjb": {
     "id": "prom-ejddjjb",
     "fecha": "11-01-2027 19:00",
@@ -1995,7 +2001,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-30T20:31:13.732Z",
+ "ultima_corrida": "2026-12-30T20:40:50.403Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2069,11 +2075,11 @@
    "costo_equivalente_usd": 0.0727
   },
   "30-12-2026": {
-   "llamadas": 48,
-   "titulos": 99,
-   "tokens_entrada": 265093,
-   "tokens_salida": 4910,
-   "costo_equivalente_usd": 0.0499
+   "llamadas": 49,
+   "titulos": 100,
+   "tokens_entrada": 270674,
+   "tokens_salida": 5255,
+   "costo_equivalente_usd": 0.0511
   }
  }
 }
