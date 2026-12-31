@@ -141,6 +141,8 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/river-plate/river-velez-nelson-pugliese-bomba-denuncia-botafogo-estafo_0_iWVZVmOz8N.html",
+   "https://www.ole.com.ar/independiente-rivadavia/calido-encuentro-berti-hinchas-independiente-rivadavia-regalaron-sanguche-lomito_3_4VaRAegvCF.html",
    "https://www.ole.com.ar/river-plate/river-plate-fixture-enero-amistosos-inter-miami-messi-penarol-apertura-2027_0_mOxxWha9YY.html",
    "https://www.ole.com.ar/futbol-primera/nuevas-obras-platense-estadio-vicente-lopez_0_fG88cDq35E.html",
    "https://www.ole.com.ar/boca-juniors/leandroparedes-reydeamerica-copasudamericana-gustavogomez-copalibertadores-rodolfoarruabarrena_0_Vo3wCZjcRq.html",
@@ -738,11 +740,10 @@
    "https://www.ole.com.ar/boca-juniors/ingreso-carlos-tevez-partido-despedida_3_lyJdxwKqsE.html",
    "https://www.ole.com.ar/boca-juniors/quedate-mire-carlos-bianchi-bombonera_3_QUTEPqTPmE.html",
    "https://www.ole.com.ar/boca-juniors/ryan-giggs-cantaron-salta-ingles_3_syQboBTJcT.html",
-   "https://www.ole.com.ar/boca-juniors/entro-paredes-bombonera-exploto_3_lwazr2ZQMS.html",
-   "https://www.ole.com.ar/boca-juniors/salio-kun-aguero-cancha-despedida-tevez_3_bCxPapxJxK.html",
-   "https://www.ole.com.ar/boca-juniors/bombonera-recibio-dale-campeon-merentiel_3_AiHdH7aP6Q.html"
+   "https://www.ole.com.ar/boca-juniors/entro-paredes-bombonera-exploto_3_lwazr2ZQMS.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/al-angulo/los-10-momentos-que-marcaron-al-deporte-argentino-en-2026-id776536.html",
    "https://www.tycsports.com/boca-juniors/leandro-paredes-fue-elegido-rey-de-america-2026-y-corto-una-larga-sequia-para-boca-id776849.html",
    "https://www.tycsports.com/river-plate/mauro-icardi-desmintio-haber-sido-ofrecido-a-river-id776845.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/union-en-el-2026-los-numeros-de-una-temporada-con-altibajos-id776631.html",
@@ -1341,8 +1342,7 @@
    "https://www.tycsports.com/gaming/guia-para-padres-como-convertir-paw-patrol-en-una-fuente-de-aprendizaje-id775906.html",
    "https://www.tycsports.com/river-plate/este-es-el-famoso-river-id775905.html",
    "https://www.tycsports.com/gaming/guia-para-padres-como-convertir-peppa-pig-en-una-fuente-de-aprendizaje-id775904.html",
-   "https://www.tycsports.com/gaming/pinkfong-3-plantillas-para-colorear-en-familia-id775903.html",
-   "https://www.tycsports.com/liga-profesional-de-futbol/uvita-fernandez-apunto-contra-zielinski-tras-la-derrota-de-belgrano-ante-river-se-equivoco-bastante-id775902.html"
+   "https://www.tycsports.com/gaming/pinkfong-3-plantillas-para-colorear-en-familia-id775903.html"
   ],
   "Solo Ascenso": [
    "235608",
@@ -1724,59 +1724,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T13:10:52.307Z"
+   "ultima_ok": "2026-12-31T13:21:17.469Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T13:10:52.307Z"
+   "ultima_ok": "2026-12-31T13:21:17.469Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T13:10:52.307Z"
+   "ultima_ok": "2026-12-31T13:21:17.469Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T13:10:52.307Z"
+   "ultima_ok": "2026-12-31T13:21:17.469Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T13:10:52.307Z",
+   "ultima_ok": "2026-12-31T13:21:17.469Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T13:10:52.307Z"
+   "ultima_ok": "2026-12-31T13:21:17.469Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-31T13:10:52.307Z"
+   "ultima_ok": "2026-12-31T13:21:17.469Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T13:10:52.307Z"
+   "ultima_ok": "2026-12-31T13:21:17.469Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T13:10:52.307Z",
+   "ultima_ok": "2026-12-31T13:21:17.469Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T13:10:52.307Z",
+   "ultima_ok": "2026-12-31T13:21:17.469Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T13:10:52.307Z"
+   "ultima_ok": "2026-12-31T13:21:17.469Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T13:10:52.307Z"
+   "ultima_ok": "2026-12-31T13:21:17.469Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T13:10:52.307Z"
+   "ultima_ok": "2026-12-31T13:21:17.469Z"
   }
  },
  "partidos": {
@@ -2056,7 +2056,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-31T13:10:52.307Z",
+ "ultima_corrida": "2026-12-31T13:21:17.469Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2137,11 +2137,11 @@
    "costo_equivalente_usd": 0.0816
   },
   "31-12-2026": {
-   "llamadas": 15,
-   "titulos": 22,
-   "tokens_entrada": 85360,
-   "tokens_salida": 1346,
-   "costo_equivalente_usd": 0.0159
+   "llamadas": 16,
+   "titulos": 25,
+   "tokens_entrada": 91127,
+   "tokens_salida": 1523,
+   "costo_equivalente_usd": 0.017
   }
  }
 }
