@@ -743,6 +743,7 @@
    "https://www.ole.com.ar/boca-juniors/riquelme-jugo-despedida-tevez-vio-palco_0_Z650n6K2Qd.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/river-plate/mauro-icardi-desmintio-haber-sido-ofrecido-a-river-id776845.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/union-en-el-2026-los-numeros-de-una-temporada-con-altibajos-id776631.html",
    "https://www.tycsports.com/primera-nacional/colon-2026-una-temporada-de-recuperacion-que-termino-con-otro-golpe-en-la-final-id776632.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/el-traumatico-ano-de-transicion-de-central-cordoba-id776842.html",
@@ -1341,8 +1342,7 @@
    "https://www.tycsports.com/gaming/guia-para-padres-como-convertir-peppa-pig-en-una-fuente-de-aprendizaje-id775904.html",
    "https://www.tycsports.com/gaming/pinkfong-3-plantillas-para-colorear-en-familia-id775903.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/uvita-fernandez-apunto-contra-zielinski-tras-la-derrota-de-belgrano-ante-river-se-equivoco-bastante-id775902.html",
-   "https://www.tycsports.com/gaming/el-payaso-plim-plim-kawaii-3-plantillas-para-imprimir-y-colorear-en-familia-id775901.html",
-   "https://www.tycsports.com/gaming/la-critica-de-davo-xeneize-a-parense-de-manos-me-parece-demasiado-id775900.html"
+   "https://www.tycsports.com/gaming/el-payaso-plim-plim-kawaii-3-plantillas-para-imprimir-y-colorear-en-familia-id775901.html"
   ],
   "Solo Ascenso": [
    "235608",
@@ -1724,59 +1724,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T12:01:27.474Z"
+   "ultima_ok": "2026-12-31T12:11:21.276Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T12:01:27.474Z"
+   "ultima_ok": "2026-12-31T12:11:21.276Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T12:01:27.474Z"
+   "ultima_ok": "2026-12-31T12:11:21.276Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T12:01:27.474Z"
+   "ultima_ok": "2026-12-31T12:11:21.276Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T12:01:27.474Z",
+   "ultima_ok": "2026-12-31T12:11:21.276Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T12:01:27.474Z"
+   "ultima_ok": "2026-12-31T12:11:21.276Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-31T12:01:27.474Z"
+   "ultima_ok": "2026-12-31T12:11:21.276Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T12:01:27.474Z"
+   "ultima_ok": "2026-12-31T12:11:21.276Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T12:01:27.474Z",
+   "ultima_ok": "2026-12-31T12:11:21.276Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T12:01:27.474Z",
+   "ultima_ok": "2026-12-31T12:11:21.276Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T12:01:27.474Z"
+   "ultima_ok": "2026-12-31T12:11:21.276Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T12:01:27.474Z"
+   "ultima_ok": "2026-12-31T12:11:21.276Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T11:40:50.265Z"
+   "ultima_ok": "2026-12-31T12:11:21.276Z"
   }
  },
  "partidos": {
@@ -2056,7 +2056,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-31T12:01:27.474Z",
+ "ultima_corrida": "2026-12-31T12:11:21.276Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2137,11 +2137,11 @@
    "costo_equivalente_usd": 0.0816
   },
   "31-12-2026": {
-   "llamadas": 12,
-   "titulos": 19,
-   "tokens_entrada": 68311,
-   "tokens_salida": 975,
-   "costo_equivalente_usd": 0.0127
+   "llamadas": 13,
+   "titulos": 20,
+   "tokens_entrada": 74001,
+   "tokens_salida": 981,
+   "costo_equivalente_usd": 0.0137
   }
  }
 }
