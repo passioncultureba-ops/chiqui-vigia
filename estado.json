@@ -1345,11 +1345,12 @@
    "https://www.tycsports.com/liga-profesional-de-futbol/vuelve-a-casa-cristian-pavon-fue-oficializado-como-refuerzo-de-talleres-id775913.html"
   ],
   "Solo Ascenso": [
-   "235621",
    "235619",
    "235608",
    "235607",
    "235605",
+   "235580",
+   "235621",
    "235620",
    "235618",
    "235617",
@@ -1369,7 +1370,6 @@
    "235598",
    "235595",
    "235593",
-   "235585",
    "235601",
    "235599",
    "235597",
@@ -1392,7 +1392,7 @@
    "235492",
    "235552",
    "235512",
-   "235580",
+   "235585",
    "235584",
    "235583",
    "235582",
@@ -1729,55 +1729,55 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:40:49.788Z"
+   "ultima_ok": "2026-12-31T17:50:52.061Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:40:49.788Z"
+   "ultima_ok": "2026-12-31T17:50:52.061Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:40:49.788Z"
+   "ultima_ok": "2026-12-31T17:50:52.061Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:40:49.788Z"
+   "ultima_ok": "2026-12-31T17:50:52.061Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:40:49.788Z",
+   "ultima_ok": "2026-12-31T17:50:52.061Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:40:49.788Z"
+   "ultima_ok": "2026-12-31T17:50:52.061Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-31T17:40:49.788Z"
+   "ultima_ok": "2026-12-31T17:50:52.061Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:40:49.788Z"
+   "ultima_ok": "2026-12-31T17:50:52.061Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:40:49.788Z",
+   "ultima_ok": "2026-12-31T17:50:52.061Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:40:49.788Z",
+   "ultima_ok": "2026-12-31T17:50:52.061Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:40:49.788Z"
+   "ultima_ok": "2026-12-31T17:50:52.061Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:40:49.788Z"
+   "ultima_ok": "2026-12-31T17:50:52.061Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
@@ -2061,7 +2061,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-31T17:40:49.788Z",
+ "ultima_corrida": "2026-12-31T17:50:52.061Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
