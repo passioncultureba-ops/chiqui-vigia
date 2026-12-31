@@ -1345,10 +1345,10 @@
    "https://www.tycsports.com/liga-profesional-de-futbol/ricardo-zelinski-hablo-tumulto-con-gonzalo-montiel-y-marcos-acuna-hay-cosas-que-uno-tolera-y-otras-no-id775891.html"
   ],
   "Solo Ascenso": [
+   "235605",
    "235585",
    "235580",
    "235571",
-   "235561",
    "235552",
    "235604",
    "235603",
@@ -1366,22 +1366,22 @@
    "235590",
    "235589",
    "235588",
-   "235586",
    "235584",
    "235581",
    "235579",
+   "235561",
    "235597",
    "235587",
+   "235586",
    "235583",
    "235582",
+   "235578",
    "235577",
    "235576",
    "235575",
    "235574",
    "235573",
    "235572",
-   "235570",
-   "235569",
    "235505",
    "235439",
    "235471",
@@ -1392,10 +1392,11 @@
    "235529",
    "235492",
    "235427",
+   "235570",
+   "235569",
    "235568",
    "235567",
    "235566",
-   "235578",
    "235565",
    "235564",
    "235563",
@@ -1712,59 +1713,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T01:01:19.138Z"
+   "ultima_ok": "2026-12-31T01:11:00.372Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T01:01:19.138Z"
+   "ultima_ok": "2026-12-31T01:11:00.372Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T01:01:19.138Z"
+   "ultima_ok": "2026-12-31T01:11:00.372Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T01:01:19.138Z"
+   "ultima_ok": "2026-12-31T01:11:00.372Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T01:01:19.138Z",
+   "ultima_ok": "2026-12-31T01:11:00.372Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T01:01:19.138Z"
+   "ultima_ok": "2026-12-31T01:11:00.372Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-31T01:01:19.138Z"
+   "ultima_ok": "2026-12-31T01:11:00.372Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T01:01:19.138Z"
+   "ultima_ok": "2026-12-31T01:11:00.372Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T01:01:19.138Z",
+   "ultima_ok": "2026-12-31T01:11:00.372Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T01:01:19.138Z",
+   "ultima_ok": "2026-12-31T01:11:00.372Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T01:01:19.138Z"
+   "ultima_ok": "2026-12-31T01:11:00.372Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T01:01:19.138Z"
+   "ultima_ok": "2026-12-31T01:11:00.372Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T01:01:19.138Z"
+   "ultima_ok": "2026-12-31T01:11:00.372Z"
   }
  },
  "partidos": {
@@ -2026,7 +2027,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-31T01:01:19.138Z",
+ "ultima_corrida": "2026-12-31T01:11:00.372Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2100,11 +2101,11 @@
    "costo_equivalente_usd": 0.0727
   },
   "30-12-2026": {
-   "llamadas": 70,
-   "titulos": 160,
-   "tokens_entrada": 389162,
-   "tokens_salida": 7978,
-   "costo_equivalente_usd": 0.0735
+   "llamadas": 71,
+   "titulos": 161,
+   "tokens_entrada": 394730,
+   "tokens_salida": 7984,
+   "costo_equivalente_usd": 0.0745
   }
  }
 }
