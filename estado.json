@@ -743,6 +743,7 @@
    "https://www.ole.com.ar/boca-juniors/paredes-bianchi-papelito-bombonera_0_5KcjkpowGq.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/espana/la-liga/dia-para-el-olvido-para-real-madrid-se-lesionaron-courtois-y-endrick-id776872.html",
    "https://www.tycsports.com/independiente/oficial-ivan-marcone-renovo-su-contrato-con-independiente-id776871.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/nuevo-refuerzo-newells-deschavado-por-su-abuela-tv-ya-dijo-todo-id776870.html",
    "https://www.tycsports.com/river-plate/tomas-nasif-bautista-dadin-dos-jugadores-regresaran-river-se-volveran-a-ir-a-prestamo-id776868.html",
@@ -1341,8 +1342,7 @@
    "https://www.tycsports.com/boca-juniors/ovaciones-aplausometro-despedida-carlos-tevez-bombonera-palermo-bianchi-messi-id775936.html",
    "https://www.tycsports.com/primera-nacional/la-contundente-postura-de-colon-con-mauro-peinipil-tras-las-criticas-sospechas-expulsion-final-reducido-id775938.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/juan-carlos-olave-belgrano-river-mensaje--id775934.html",
-   "https://www.tycsports.com/independiente/liga-de-quito-salida-de-gustavo-alvarez-dirigir-a-independiente-dt-entrenador-id775935.html",
-   "https://www.tycsports.com/boca-juniors/carlos-tevez-despedida-bombonera-amigos-futbolistas-invitados-id775933.html"
+   "https://www.tycsports.com/independiente/liga-de-quito-salida-de-gustavo-alvarez-dirigir-a-independiente-dt-entrenador-id775935.html"
   ],
   "Solo Ascenso": [
    "235619",
@@ -1367,10 +1367,11 @@
    "235610",
    "235609",
    "235604",
-   "235603",
    "235602",
    "235598",
+   "235585",
    "235606",
+   "235603",
    "235601",
    "235600",
    "235599",
@@ -1381,7 +1382,6 @@
    "235593",
    "235592",
    "235591",
-   "235590",
    "235505",
    "235439",
    "235471",
@@ -1391,7 +1391,7 @@
    "235488",
    "235552",
    "235492",
-   "235585",
+   "235590",
    "235589",
    "235588",
    "235587",
@@ -1733,59 +1733,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:50:50.255Z"
+   "ultima_ok": "2026-12-31T21:01:27.696Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:50:50.255Z"
+   "ultima_ok": "2026-12-31T21:01:27.696Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:50:50.255Z"
+   "ultima_ok": "2026-12-31T21:01:27.696Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:50:50.255Z"
+   "ultima_ok": "2026-12-31T21:01:27.696Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:50:50.255Z",
+   "ultima_ok": "2026-12-31T21:01:27.696Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:50:50.255Z"
+   "ultima_ok": "2026-12-31T21:01:27.696Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-31T20:50:50.255Z"
+   "ultima_ok": "2026-12-31T21:01:27.696Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:50:50.255Z"
+   "ultima_ok": "2026-12-31T21:01:27.696Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:50:50.255Z",
+   "ultima_ok": "2026-12-31T21:01:27.696Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:50:50.255Z",
+   "ultima_ok": "2026-12-31T21:01:27.696Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:50:50.255Z"
+   "ultima_ok": "2026-12-31T21:01:27.696Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:50:50.255Z"
+   "ultima_ok": "2026-12-31T21:01:27.696Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:50:50.255Z"
+   "ultima_ok": "2026-12-31T21:01:27.696Z"
   }
  },
  "partidos": {
@@ -2065,7 +2065,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-31T20:50:50.255Z",
+ "ultima_corrida": "2026-12-31T21:01:27.696Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2146,11 +2146,11 @@
    "costo_equivalente_usd": 0.0816
   },
   "31-12-2026": {
-   "llamadas": 50,
-   "titulos": 104,
-   "tokens_entrada": 286098,
-   "tokens_salida": 6967,
-   "costo_equivalente_usd": 0.0544
+   "llamadas": 51,
+   "titulos": 105,
+   "tokens_entrada": 291773,
+   "tokens_salida": 6973,
+   "costo_equivalente_usd": 0.0554
   }
  }
 }
