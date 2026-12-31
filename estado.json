@@ -744,7 +744,6 @@
   ],
   "TyC Sports": [
    "https://www.tycsports.com/boca-juniors/cuatro-jugadores-de-boca-en-el-once-ideal-de-america-en-2026-id776852.html",
-   "https://www.tycsports.com/primera-c/lionel-messi-en-leones-fc-familia-primera-c-id776853.html",
    "https://www.tycsports.com/gaming/con-cartulina-y-papel-glace-como-armar-un-bonete-de-ano-nuevo-de-masha-y-el-oso-paso-a-paso-id776848.html",
    "https://www.tycsports.com/gaming/actividad-para-la-previa-de-ano-nuevo-tres-dibujos-kawaii-de-bartolito-y-la-vaca-lola-listos-para-pintar-id776844.html",
    "https://www.tycsports.com/al-angulo/los-diez-maximos-goleadores-del-2026-a-nivel-mundial-id776798.html",
@@ -844,6 +843,7 @@
    "https://www.tycsports.com/gaming/con-rollos-de-carton-y-papel-glace-como-armar-a-peppa-pig-en-casa-paso-a-paso-id776625.html",
    "https://www.tycsports.com/gaming/como-hacer-stickers-con-audio-de-paw-patrol-gratis-y-sin-apps-externas-para-ano-nuevo-id776630.html",
    "https://www.tycsports.com/gaming/bluey-kawaii-tres-plantillas-para-imprimir-y-colorear-en-familia-id776627.html",
+   "https://www.tycsports.com/primera-c/lionel-messi-en-leones-fc-familia-primera-c-id776853.html",
    "https://www.tycsports.com/boca-juniors/boca-nacional-nueva-copa--id776662.html",
    "https://www.tycsports.com/gaming/daniel-tigre-3-plantillas-para-imprimir-y-colorear-id776661.html",
    "https://www.tycsports.com/estados-unidos/mls/lo-quiso-boca-amargo-a-river-y-jugara-con-messi-en-inter-miami-id776659.html",
@@ -1725,55 +1725,55 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T14:50:50.587Z"
+   "ultima_ok": "2026-12-31T15:01:27.590Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T14:50:50.587Z"
+   "ultima_ok": "2026-12-31T15:01:27.590Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T14:50:50.587Z"
+   "ultima_ok": "2026-12-31T15:01:27.590Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T14:50:50.587Z"
+   "ultima_ok": "2026-12-31T15:01:27.590Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T14:50:50.587Z",
+   "ultima_ok": "2026-12-31T15:01:27.590Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T14:50:50.587Z"
+   "ultima_ok": "2026-12-31T15:01:27.590Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-31T14:50:50.587Z"
+   "ultima_ok": "2026-12-31T15:01:27.590Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T14:50:50.587Z"
+   "ultima_ok": "2026-12-31T15:01:27.590Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T14:50:50.587Z",
+   "ultima_ok": "2026-12-31T15:01:27.590Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T14:50:50.587Z",
+   "ultima_ok": "2026-12-31T15:01:27.590Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T14:50:50.587Z"
+   "ultima_ok": "2026-12-31T15:01:27.590Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T14:50:50.587Z"
+   "ultima_ok": "2026-12-31T15:01:27.590Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
@@ -2057,7 +2057,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-31T14:50:50.587Z",
+ "ultima_corrida": "2026-12-31T15:01:27.590Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
