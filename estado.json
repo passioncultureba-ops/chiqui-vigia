@@ -141,6 +141,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/futbol-primera/tomasgalvan-ennervalencia-river-boca-ronaldomartinez-velez-alexiscastro-estudiantes-ignaciofernandez-gimnasia-matiasgallardo-instituto-axelwerner-rosariocentral-juniormarabel-agustinmodica_0_8dzH21w6qN.html",
    "https://www.ole.com.ar/river-plate/river-mateo-retegui-posteo-instagram-posteo-vemos-pronto_0_vycPkkyemy.html",
    "https://www.ole.com.ar/river-plate/river-river-plate-river-2026-linea-tiempo-river-river-campeon-torneo-clausura-2026-trofeo-campeones-2026-liga-profesional-leonardo-ponzio-marcelo-gallardo-eduardo-coudet-angel-correa-superclasico-balance-ano-titulos-river_0_FdSdbpQw3v.html",
    "https://www.ole.com.ar/boca-juniors/boca-boca-juniors-boca-2026-linea-tiempo-boca-boca-campeon-copa-sudamericana-2026-copa-argentina-2026-liga-profesional-tabla-anual-rodolfo-arruabarrena-leandro-paredes-miguel-merentiel-superclasico-balance-ano-titulos-boca_0_zZ7ZNsT5bS.html",
@@ -739,8 +740,7 @@
    "https://www.ole.com.ar/boca-juniors/tevez-mona-jimenez-juntos-bombonera_3_9TmLOkzMao.html",
    "https://www.ole.com.ar/boca-juniors/ritmo-mona-entretiempo_3_PaeWKQ452Z.html",
    "https://www.ole.com.ar/boca-juniors/intimidad-charla-messi-tevez-despedida-apache_3_eRu4R9SpYn.html",
-   "https://www.ole.com.ar/boca-juniors/colapinto-intenta-ahora-suerte_3_yLAkZxstKO.html",
-   "https://www.ole.com.ar/boca-juniors/gol-tevez-camiseta-diego-maradona_3_GEPebnN2pF.html"
+   "https://www.ole.com.ar/boca-juniors/colapinto-intenta-ahora-suerte_3_yLAkZxstKO.html"
   ],
   "TyC Sports": [
    "https://www.tycsports.com/boca-juniors/julian-messi-atenas-rio-cuarto-boca-copa-argentina-id776861.html",
@@ -1727,59 +1727,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:10:52.176Z"
+   "ultima_ok": "2026-12-31T17:20:49.319Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:10:52.176Z"
+   "ultima_ok": "2026-12-31T17:20:49.319Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:10:52.176Z"
+   "ultima_ok": "2026-12-31T17:20:49.319Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:10:52.176Z"
+   "ultima_ok": "2026-12-31T17:20:49.319Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:10:52.176Z",
+   "ultima_ok": "2026-12-31T17:20:49.319Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:10:52.176Z"
+   "ultima_ok": "2026-12-31T17:20:49.319Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-31T17:10:52.176Z"
+   "ultima_ok": "2026-12-31T17:20:49.319Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:10:52.176Z"
+   "ultima_ok": "2026-12-31T17:20:49.319Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:10:52.176Z",
+   "ultima_ok": "2026-12-31T17:20:49.319Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:10:52.176Z",
+   "ultima_ok": "2026-12-31T17:20:49.319Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:10:52.176Z"
+   "ultima_ok": "2026-12-31T17:20:49.319Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:10:52.176Z"
+   "ultima_ok": "2026-12-31T17:20:49.319Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T17:10:52.176Z"
+   "ultima_ok": "2026-12-31T17:20:49.319Z"
   }
  },
  "partidos": {
@@ -2059,7 +2059,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-31T17:10:52.176Z",
+ "ultima_corrida": "2026-12-31T17:20:49.319Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2140,11 +2140,11 @@
    "costo_equivalente_usd": 0.0816
   },
   "31-12-2026": {
-   "llamadas": 33,
-   "titulos": 60,
-   "tokens_entrada": 188467,
-   "tokens_salida": 4278,
-   "costo_equivalente_usd": 0.0356
+   "llamadas": 34,
+   "titulos": 61,
+   "tokens_entrada": 194142,
+   "tokens_salida": 4349,
+   "costo_equivalente_usd": 0.0366
   }
  }
 }
