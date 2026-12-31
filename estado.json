@@ -743,6 +743,7 @@
    "https://www.ole.com.ar/river-plate/river-leonardo-ponzio-stefano-di-carlo-reunion-cumbre-futuro-refuerzos-mercado-2027_0_Fy7sSZVy0e.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/river-plate/tomas-nasif-bautista-dadin-dos-jugadores-regresaran-river-se-volveran-a-ir-a-prestamo-id776868.html",
    "https://www.tycsports.com/espana/la-liga/jj-gabriel-firmo-con-real-madrid-tras-su-salida-del-manchester-united-cumplo-un-sueno-id776867.html",
    "https://www.tycsports.com/gaming/psicologia-infantil-por-que-anticipar-la-noche-del-31-ayuda-a-evitar-desbordes-y-como-acompanarlo-con-paw-patrol-id776847.html",
    "https://www.tycsports.com/gaming/stickers-con-sonido-de-bluey-en-whatsapp-como-crearlos-paso-a-paso-para-saludar-en-ano-nuevo-id776846.html",
@@ -1341,8 +1342,7 @@
    "https://www.tycsports.com/independiente/liga-de-quito-salida-de-gustavo-alvarez-dirigir-a-independiente-dt-entrenador-id775935.html",
    "https://www.tycsports.com/boca-juniors/carlos-tevez-despedida-bombonera-amigos-futbolistas-invitados-id775933.html",
    "https://www.tycsports.com/boca-juniors/tevez-revelo-los-botines-especiales-que-usara-en-su-despedida-en-la-bombonera-id775932.html",
-   "https://www.tycsports.com/boca-juniors/la-emocion-de-tevez-antes-de-su-despedida-id775931.html",
-   "https://www.tycsports.com/boca-juniors/el-mensaje-de-los-hinchas-para-tevez-antes-de-su-despedida-id775926.html"
+   "https://www.tycsports.com/boca-juniors/la-emocion-de-tevez-antes-de-su-despedida-id775931.html"
   ],
   "Solo Ascenso": [
    "235619",
@@ -1732,59 +1732,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T19:51:08.173Z"
+   "ultima_ok": "2026-12-31T20:01:27.676Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T19:51:08.173Z"
+   "ultima_ok": "2026-12-31T20:01:27.676Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T19:51:08.173Z"
+   "ultima_ok": "2026-12-31T20:01:27.676Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T19:51:08.173Z"
+   "ultima_ok": "2026-12-31T20:01:27.676Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T19:51:08.173Z",
+   "ultima_ok": "2026-12-31T20:01:27.676Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T19:51:08.173Z"
+   "ultima_ok": "2026-12-31T20:01:27.676Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-31T19:51:08.173Z"
+   "ultima_ok": "2026-12-31T20:01:27.676Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T19:51:08.173Z"
+   "ultima_ok": "2026-12-31T20:01:27.676Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T19:51:08.173Z",
+   "ultima_ok": "2026-12-31T20:01:27.676Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T19:51:08.173Z",
+   "ultima_ok": "2026-12-31T20:01:27.676Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T19:51:08.173Z"
+   "ultima_ok": "2026-12-31T20:01:27.676Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T19:51:08.173Z"
+   "ultima_ok": "2026-12-31T20:01:27.676Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T19:51:08.173Z"
+   "ultima_ok": "2026-12-31T20:01:27.676Z"
   }
  },
  "partidos": {
@@ -2064,7 +2064,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-31T19:51:08.173Z",
+ "ultima_corrida": "2026-12-31T20:01:27.676Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2145,11 +2145,11 @@
    "costo_equivalente_usd": 0.0816
   },
   "31-12-2026": {
-   "llamadas": 46,
-   "titulos": 97,
-   "tokens_entrada": 263241,
-   "tokens_salida": 6613,
-   "costo_equivalente_usd": 0.0501
+   "llamadas": 47,
+   "titulos": 98,
+   "tokens_entrada": 268931,
+   "tokens_salida": 6619,
+   "costo_equivalente_usd": 0.0511
   }
  }
 }
