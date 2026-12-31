@@ -743,6 +743,7 @@
    "https://www.ole.com.ar/futbol-primera/pretemporada-2027-liga-profesional_0_TOOFnL1Uck.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/boca-juniors/el-emotivo-posteo-de-fin-de-ano-de-paredes-y-la-frase-que-ilusiona-a-los-hinchas-de-boca-id776877.html",
    "https://www.tycsports.com/river-plate/thiago-almada-y-angel-correa-se-entrenaron-con-exjugador-boca-ultimo-dia-ano-id776878.html",
    "https://www.tycsports.com/river-plate/el-especial-mensaje-de-fin-de-ano-de-ponzio-para-los-hinchas-de-river--id776876.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/sigue-2024-recargado-para-velez-afirman-que-va-por-chiqui-bouzat-id776875.html",
@@ -1341,8 +1342,7 @@
    "https://www.tycsports.com/liga-profesional-de-futbol/omar-de-felippe-talleres-de-cordoba-entrenador-despido-id775941.html",
    "https://www.tycsports.com/boca-juniors/carlos-tevez-despedida-bombonera-camiseta-diego-maradona-boca-id775939.html",
    "https://www.tycsports.com/boca-juniors/el-que-no-salta-es-un-ingles-desopilante-cantico-bombonera-ryan-giggs-id775940.html",
-   "https://www.tycsports.com/liga-profesional-de-futbol/lionel-messi-carlos-tevez-seleccion-argentina-id775937.html",
-   "https://www.tycsports.com/boca-juniors/ovaciones-aplausometro-despedida-carlos-tevez-bombonera-palermo-bianchi-messi-id775936.html"
+   "https://www.tycsports.com/liga-profesional-de-futbol/lionel-messi-carlos-tevez-seleccion-argentina-id775937.html"
   ],
   "Solo Ascenso": [
    "235619",
@@ -1733,59 +1733,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T22:40:49.426Z"
+   "ultima_ok": "2026-12-31T22:50:52.320Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T22:40:49.426Z"
+   "ultima_ok": "2026-12-31T22:50:52.320Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T22:40:49.426Z"
+   "ultima_ok": "2026-12-31T22:50:52.320Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T22:40:49.426Z"
+   "ultima_ok": "2026-12-31T22:50:52.320Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T22:40:49.426Z",
+   "ultima_ok": "2026-12-31T22:50:52.320Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T22:40:49.426Z"
+   "ultima_ok": "2026-12-31T22:50:52.320Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-31T22:40:49.426Z"
+   "ultima_ok": "2026-12-31T22:50:52.320Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T22:40:49.426Z"
+   "ultima_ok": "2026-12-31T22:50:52.320Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T22:40:49.426Z",
+   "ultima_ok": "2026-12-31T22:50:52.320Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T22:40:49.426Z",
+   "ultima_ok": "2026-12-31T22:50:52.320Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T22:40:49.426Z"
+   "ultima_ok": "2026-12-31T22:50:52.320Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T22:40:49.426Z"
+   "ultima_ok": "2026-12-31T22:50:52.320Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T22:21:01.145Z"
+   "ultima_ok": "2026-12-31T22:50:52.320Z"
   }
  },
  "partidos": {
@@ -2065,7 +2065,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-31T22:40:49.426Z",
+ "ultima_corrida": "2026-12-31T22:50:52.320Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2146,11 +2146,11 @@
    "costo_equivalente_usd": 0.0816
   },
   "31-12-2026": {
-   "llamadas": 59,
-   "titulos": 117,
-   "tokens_entrada": 337342,
-   "tokens_salida": 7461,
-   "costo_equivalente_usd": 0.0637
+   "llamadas": 60,
+   "titulos": 118,
+   "tokens_entrada": 343021,
+   "tokens_salida": 7534,
+   "costo_equivalente_usd": 0.0647
   }
  }
 }
