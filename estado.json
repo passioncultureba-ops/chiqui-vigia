@@ -1345,11 +1345,12 @@
    "https://www.tycsports.com/river-plate/como-es-estadio-deportivo-madryn-boca-river-jugaran-primera-vez-en-su-historia-id775881.html"
   ],
   "Solo Ascenso": [
+   "235608",
    "235607",
    "235605",
    "235585",
    "235580",
-   "235552",
+   "235609",
    "235606",
    "235604",
    "235603",
@@ -1367,30 +1368,33 @@
    "235590",
    "235589",
    "235588",
-   "235584",
-   "235581",
    "235571",
+   "235552",
    "235597",
    "235587",
    "235586",
+   "235584",
    "235583",
    "235582",
+   "235581",
    "235579",
    "235578",
    "235577",
    "235576",
    "235575",
-   "235574",
-   "235573",
    "235505",
    "235439",
    "235471",
    "235453",
-   "235381",
-   "235424",
    "235488",
    "235529",
    "235492",
+   "235512",
+   "235556",
+   "235574",
+   "235573",
+   "235381",
+   "235424",
    "235427",
    "235572",
    "235561",
@@ -1407,7 +1411,6 @@
    "235559",
    "235558",
    "235557",
-   "235556",
    "235555",
    "235554",
    "235553",
@@ -1435,7 +1438,6 @@
    "235530",
    "235528",
    "235527",
-   "235512",
    "235526",
    "235525",
    "235347",
@@ -1715,59 +1717,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T02:50:53.226Z"
+   "ultima_ok": "2026-12-31T03:01:26.039Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T02:50:53.226Z"
+   "ultima_ok": "2026-12-31T03:01:26.039Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T02:50:53.226Z"
+   "ultima_ok": "2026-12-31T03:01:26.039Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T02:50:53.226Z"
+   "ultima_ok": "2026-12-31T03:01:26.039Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T02:50:53.226Z",
+   "ultima_ok": "2026-12-31T03:01:26.039Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T02:50:53.226Z"
+   "ultima_ok": "2026-12-31T03:01:26.039Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-31T02:50:53.226Z"
+   "ultima_ok": "2026-12-31T03:01:26.039Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T02:50:53.226Z"
+   "ultima_ok": "2026-12-31T03:01:26.039Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T02:50:53.226Z",
+   "ultima_ok": "2026-12-31T03:01:26.039Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T02:50:53.226Z",
+   "ultima_ok": "2026-12-31T03:01:26.039Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T02:50:53.226Z"
+   "ultima_ok": "2026-12-31T03:01:26.039Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T02:50:53.226Z"
+   "ultima_ok": "2026-12-31T03:01:26.039Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T02:50:53.226Z"
+   "ultima_ok": "2026-12-31T03:01:26.039Z"
   }
  },
  "partidos": {
@@ -2025,11 +2027,29 @@
     "fecha": "12-01-2027 20:30",
     "texto": "Talleres vs Estudiantes de La Plata",
     "estadio": "Partido Amistoso"
+   },
+   "prom-ejddeaa": {
+    "id": "prom-ejddeaa",
+    "fecha": "13-01-2027 19:00",
+    "texto": "Miramar Misiones vs Gimnasia y Esgrima La Plata",
+    "estadio": "Partido Amistoso"
+   },
+   "prom-ejddjje": {
+    "id": "prom-ejddjje",
+    "fecha": "13-01-2027 19:00",
+    "texto": "Atlético Bucaramanga vs Huracán",
+    "estadio": "Partido Amistoso"
+   },
+   "prom-ejddjjh": {
+    "id": "prom-ejddjjh",
+    "fecha": "13-01-2027 21:30",
+    "texto": "Defensor Sporting vs Vélez Sarsfield",
+    "estadio": "Partido Amistoso"
    }
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-31T02:50:53.226Z",
+ "ultima_corrida": "2026-12-31T03:01:26.039Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2108,6 +2128,13 @@
    "tokens_entrada": 433804,
    "tokens_salida": 8392,
    "costo_equivalente_usd": 0.0816
+  },
+  "31-12-2026": {
+   "llamadas": 1,
+   "titulos": 2,
+   "tokens_entrada": 5708,
+   "tokens_salida": 117,
+   "costo_equivalente_usd": 0.0011
   }
  }
 }
