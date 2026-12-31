@@ -141,6 +141,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/river-plate/leonardoponzio-marcelogallardo-river-madrid_0_q7yu1g5y1h.html",
    "https://www.ole.com.ar/messi/lionel-messi-ano-fin-2027-seleccion-argentina-inter-miami_0_oxxZwHeSTK.html",
    "https://www.ole.com.ar/seleccion/seleccion-argentina-calendario-2027-partidos-amistosos-eliminatorias-arrancan-scaloni_0_ZlrljwyTNc.html",
    "https://www.ole.com.ar/futbol-primera/gimnasia-refuerzos-pruebas-medicas-llegadas-casco_0_TKJxl4QKMu.html",
@@ -739,10 +740,11 @@
    "https://www.ole.com.ar/arsenal/fuerte-mensaje-julio-ricardo-grondona-ascenso-arsenal_3_5fUPUCt4Xd.html",
    "https://www.ole.com.ar/futbol-ascenso/arsenal-primeranacional-julioricardogrondona-afa-futbolargentino-ascenso_0_zmEFZMj1wp.html",
    "https://www.ole.com.ar/boca-juniors/paredes-bianchi-papelito-bombonera_0_5KcjkpowGq.html",
-   "https://www.ole.com.ar/boca-juniors/bianchi-paredes-papelito-despedida-tevez-bombonera_3_YAWYVkUUmh.html",
-   "https://www.ole.com.ar/newells-old-boys/berizzo-nuevo-tecnico-newells_0_IILibbZEE2.html"
+   "https://www.ole.com.ar/boca-juniors/bianchi-paredes-papelito-despedida-tevez-bombonera_3_YAWYVkUUmh.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/independiente/oficial-ivan-marcone-renovo-su-contrato-con-independiente-id776871.html",
+   "https://www.tycsports.com/liga-profesional-de-futbol/nuevo-refuerzo-newells-deschavado-por-su-abuela-tv-ya-dijo-todo-id776870.html",
    "https://www.tycsports.com/river-plate/tomas-nasif-bautista-dadin-dos-jugadores-regresaran-river-se-volveran-a-ir-a-prestamo-id776868.html",
    "https://www.tycsports.com/espana/la-liga/jj-gabriel-firmo-con-real-madrid-tras-su-salida-del-manchester-united-cumplo-un-sueno-id776867.html",
    "https://www.tycsports.com/gaming/psicologia-infantil-por-que-anticipar-la-noche-del-31-ayuda-a-evitar-desbordes-y-como-acompanarlo-con-paw-patrol-id776847.html",
@@ -1340,9 +1342,7 @@
    "https://www.tycsports.com/primera-nacional/la-contundente-postura-de-colon-con-mauro-peinipil-tras-las-criticas-sospechas-expulsion-final-reducido-id775938.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/juan-carlos-olave-belgrano-river-mensaje--id775934.html",
    "https://www.tycsports.com/independiente/liga-de-quito-salida-de-gustavo-alvarez-dirigir-a-independiente-dt-entrenador-id775935.html",
-   "https://www.tycsports.com/boca-juniors/carlos-tevez-despedida-bombonera-amigos-futbolistas-invitados-id775933.html",
-   "https://www.tycsports.com/boca-juniors/tevez-revelo-los-botines-especiales-que-usara-en-su-despedida-en-la-bombonera-id775932.html",
-   "https://www.tycsports.com/boca-juniors/la-emocion-de-tevez-antes-de-su-despedida-id775931.html"
+   "https://www.tycsports.com/boca-juniors/carlos-tevez-despedida-bombonera-amigos-futbolistas-invitados-id775933.html"
   ],
   "Solo Ascenso": [
    "235619",
@@ -1350,6 +1350,7 @@
    "235607",
    "235605",
    "235580",
+   "235625",
    "235624",
    "235623",
    "235622",
@@ -1369,7 +1370,6 @@
    "235603",
    "235602",
    "235598",
-   "235585",
    "235606",
    "235601",
    "235600",
@@ -1391,6 +1391,7 @@
    "235488",
    "235552",
    "235492",
+   "235585",
    "235589",
    "235588",
    "235587",
@@ -1732,59 +1733,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:31:22.269Z"
+   "ultima_ok": "2026-12-31T20:41:13.350Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:31:22.269Z"
+   "ultima_ok": "2026-12-31T20:41:13.350Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:31:22.269Z"
+   "ultima_ok": "2026-12-31T20:41:13.350Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:31:22.269Z"
+   "ultima_ok": "2026-12-31T20:41:13.350Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:31:22.269Z",
+   "ultima_ok": "2026-12-31T20:41:13.350Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:31:22.269Z"
+   "ultima_ok": "2026-12-31T20:41:13.350Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-31T20:31:22.269Z"
+   "ultima_ok": "2026-12-31T20:41:13.350Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:31:22.269Z"
+   "ultima_ok": "2026-12-31T20:41:13.350Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:31:22.269Z",
+   "ultima_ok": "2026-12-31T20:41:13.350Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:31:22.269Z",
+   "ultima_ok": "2026-12-31T20:41:13.350Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:31:22.269Z"
+   "ultima_ok": "2026-12-31T20:41:13.350Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:31:22.269Z"
+   "ultima_ok": "2026-12-31T20:41:13.350Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:31:22.269Z"
+   "ultima_ok": "2026-12-31T20:41:13.350Z"
   }
  },
  "partidos": {
@@ -2064,7 +2065,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-31T20:31:22.269Z",
+ "ultima_corrida": "2026-12-31T20:41:13.350Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2145,11 +2146,11 @@
    "costo_equivalente_usd": 0.0816
   },
   "31-12-2026": {
-   "llamadas": 48,
-   "titulos": 99,
-   "tokens_entrada": 274620,
-   "tokens_salida": 6625,
-   "costo_equivalente_usd": 0.0521
+   "llamadas": 49,
+   "titulos": 103,
+   "tokens_entrada": 280419,
+   "tokens_salida": 6890,
+   "costo_equivalente_usd": 0.0533
   }
  }
 }
