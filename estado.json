@@ -141,6 +141,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/boca-juniors/leandroparedes-mejorjugadordeamerica-boca-premiosolimpia-faustinooro-copasudamericana-seleccionargentina-lionelscaloni_0_mizjh1Z5U5.html",
    "https://www.ole.com.ar/river-plate/leonardoponzio-marcelogallardo-river-madrid_0_q7yu1g5y1h.html",
    "https://www.ole.com.ar/messi/lionel-messi-ano-fin-2027-seleccion-argentina-inter-miami_0_oxxZwHeSTK.html",
    "https://www.ole.com.ar/seleccion/seleccion-argentina-calendario-2027-partidos-amistosos-eliminatorias-arrancan-scaloni_0_ZlrljwyTNc.html",
@@ -739,8 +740,7 @@
    "https://www.ole.com.ar/boca-juniors/edwin-van-der-sar-luego-despedida-tevez-bombonera-21-anos-carrera-vivi_3_fuacLxUms3.html",
    "https://www.ole.com.ar/arsenal/fuerte-mensaje-julio-ricardo-grondona-ascenso-arsenal_3_5fUPUCt4Xd.html",
    "https://www.ole.com.ar/futbol-ascenso/arsenal-primeranacional-julioricardogrondona-afa-futbolargentino-ascenso_0_zmEFZMj1wp.html",
-   "https://www.ole.com.ar/boca-juniors/paredes-bianchi-papelito-bombonera_0_5KcjkpowGq.html",
-   "https://www.ole.com.ar/boca-juniors/bianchi-paredes-papelito-despedida-tevez-bombonera_3_YAWYVkUUmh.html"
+   "https://www.ole.com.ar/boca-juniors/paredes-bianchi-papelito-bombonera_0_5KcjkpowGq.html"
   ],
   "TyC Sports": [
    "https://www.tycsports.com/independiente/oficial-ivan-marcone-renovo-su-contrato-con-independiente-id776871.html",
@@ -1733,59 +1733,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:41:13.350Z"
+   "ultima_ok": "2026-12-31T20:50:50.255Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:41:13.350Z"
+   "ultima_ok": "2026-12-31T20:50:50.255Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:41:13.350Z"
+   "ultima_ok": "2026-12-31T20:50:50.255Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:41:13.350Z"
+   "ultima_ok": "2026-12-31T20:50:50.255Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:41:13.350Z",
+   "ultima_ok": "2026-12-31T20:50:50.255Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:41:13.350Z"
+   "ultima_ok": "2026-12-31T20:50:50.255Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2026-12-31T20:41:13.350Z"
+   "ultima_ok": "2026-12-31T20:50:50.255Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:41:13.350Z"
+   "ultima_ok": "2026-12-31T20:50:50.255Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:41:13.350Z",
+   "ultima_ok": "2026-12-31T20:50:50.255Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:41:13.350Z",
+   "ultima_ok": "2026-12-31T20:50:50.255Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:41:13.350Z"
+   "ultima_ok": "2026-12-31T20:50:50.255Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:41:13.350Z"
+   "ultima_ok": "2026-12-31T20:50:50.255Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2026-12-31T20:41:13.350Z"
+   "ultima_ok": "2026-12-31T20:50:50.255Z"
   }
  },
  "partidos": {
@@ -2065,7 +2065,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2026-12-31T20:41:13.350Z",
+ "ultima_corrida": "2026-12-31T20:50:50.255Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2146,11 +2146,11 @@
    "costo_equivalente_usd": 0.0816
   },
   "31-12-2026": {
-   "llamadas": 49,
-   "titulos": 103,
-   "tokens_entrada": 280419,
-   "tokens_salida": 6890,
-   "costo_equivalente_usd": 0.0533
+   "llamadas": 50,
+   "titulos": 104,
+   "tokens_entrada": 286098,
+   "tokens_salida": 6967,
+   "costo_equivalente_usd": 0.0544
   }
  }
 }
