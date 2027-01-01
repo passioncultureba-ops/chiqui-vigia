@@ -748,6 +748,7 @@
    "https://www.ole.com.ar/rosario-central/rosario-central-jorge-almiron-mercado-pases_0_DyCENxaqwK.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/futbol-de-brasil/raphael-veiga-volvio-a-palmeiras-y-enfrentara-a-boca-en-la-recopa-sudamericana-id776921.html",
    "https://www.tycsports.com/espana/la-liga/julian-alvarez-vuelve-a-ser-convocado-en-atletico-de-madrid-tras-tres-partidos-id776919.html",
    "https://www.tycsports.com/boca-juniors/inglaterra-aseguran-manchester-united-boca-clausula-leonel-flores-id776918.html",
    "https://www.tycsports.com/boca-juniors/murio-ignacio-pena-delantero-tricampeon-boca-id776915.html",
@@ -1346,14 +1347,13 @@
    "https://www.tycsports.com/racing-club/mostaza-merlo-charla-milito-ilusionado-racing-2027-id775959.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/newells-toto-berizzo-nuevo-entrenador-id775958.html",
    "https://www.tycsports.com/san-lorenzo/san-lorenzo-agustin-giay-palmeiras-venta-id775953.html",
-   "https://www.tycsports.com/river-plate/river-fausto-vera-despedida-de-river-fin-prestamo-atletico-mineiro-id775952.html",
-   "https://www.tycsports.com/gaming/polemica-en-parense-de-manos-4-momo-pidio-un-antidoping-para-maurito-id775955.html"
+   "https://www.tycsports.com/river-plate/river-fausto-vera-despedida-de-river-fin-prestamo-atletico-mineiro-id775952.html"
   ],
   "Solo Ascenso": [
+   "235649",
    "235619",
    "235608",
    "235607",
-   "235605",
    "235580",
    "235648",
    "235647",
@@ -1391,6 +1391,7 @@
    "235529",
    "235556",
    "235552",
+   "235605",
    "235492",
    "235488",
    "235512",
@@ -1761,59 +1762,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T21:50:45.294Z"
+   "ultima_ok": "2027-01-01T22:01:17.254Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T21:50:45.294Z"
+   "ultima_ok": "2027-01-01T22:01:17.254Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T21:50:45.294Z"
+   "ultima_ok": "2027-01-01T22:01:17.254Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T21:50:45.294Z"
+   "ultima_ok": "2027-01-01T22:01:17.254Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T21:50:45.294Z",
+   "ultima_ok": "2027-01-01T22:01:17.254Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T21:50:45.294Z"
+   "ultima_ok": "2027-01-01T22:01:17.254Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T21:50:45.294Z"
+   "ultima_ok": "2027-01-01T22:01:17.254Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T21:50:45.294Z"
+   "ultima_ok": "2027-01-01T22:01:17.254Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T21:50:45.294Z",
+   "ultima_ok": "2027-01-01T22:01:17.254Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T21:50:45.294Z",
+   "ultima_ok": "2027-01-01T22:01:17.254Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T21:50:45.294Z"
+   "ultima_ok": "2027-01-01T22:01:17.254Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T21:50:45.294Z"
+   "ultima_ok": "2027-01-01T22:01:17.254Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T21:50:45.294Z"
+   "ultima_ok": "2027-01-01T22:01:17.254Z"
   }
  },
  "partidos": {
@@ -2111,7 +2112,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T21:50:45.294Z",
+ "ultima_corrida": "2027-01-01T22:01:17.254Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2199,11 +2200,11 @@
    "costo_equivalente_usd": 0.0699
   },
   "01-01-2027": {
-   "llamadas": 39,
-   "titulos": 68,
-   "tokens_entrada": 225692,
-   "tokens_salida": 5362,
-   "costo_equivalente_usd": 0.0429
+   "llamadas": 40,
+   "titulos": 70,
+   "tokens_entrada": 231507,
+   "tokens_salida": 5739,
+   "costo_equivalente_usd": 0.0441
   }
  }
 }
