@@ -141,6 +141,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/river-plate/river-angel-correa-numeros-goles-asistencias_0_QdrAXyaQNg.html",
    "https://www.ole.com.ar/independiente/independiente-libertadores-bochini-avellaneda-reydecopas_0_4NsY3DHn1n.html",
    "https://www.ole.com.ar/independiente/ivan-marcone-renovacion-contrato-diciembre-2027_0_Uxi6CYnlHS.html",
    "https://www.ole.com.ar/river-plate/river-leonardoponzio-monumental-hinchas-ano-nuevo-2026_0_E50ORXmNoL.html",
@@ -739,10 +740,10 @@
    "https://www.ole.com.ar/boca-juniors/confirmado-titulo-oficial-negocian-afa-auf-reciclar-copa-internacional-boca-nacional_0_if17v7y44I.html",
    "https://www.ole.com.ar/talleres/omar-felippe-talleres-despido-fassi_0_znii3XVU59.html",
    "https://www.ole.com.ar/racing/racing-mostaza-merlo-milito_0_fK5TcyvFil.html",
-   "https://www.ole.com.ar/talleres/omar-felippe-rompio-silencio-despido-talleres_3_DU3q09MyuC.html",
-   "https://www.ole.com.ar/futbol-primera/talleres-otro-regreso-kudelka-principal-candidato-reemplazar-de-felippe_0_SydsBLksqn.html"
+   "https://www.ole.com.ar/talleres/omar-felippe-rompio-silencio-despido-talleres_3_DU3q09MyuC.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/river-plate/river-avanza-venta-david-martinez-defensa-y-justicia-id776864.html",
    "https://www.tycsports.com/gaming/free-fire-codigos-de-hoy-de-enero-de-2026-todas-las-skins-diamantes-y-recompensas-gratis-id776524.html",
    "https://www.tycsports.com/boca-juniors/el-emotivo-posteo-de-fin-de-ano-de-paredes-y-la-frase-que-ilusiona-a-los-hinchas-de-boca-id776877.html",
    "https://www.tycsports.com/river-plate/thiago-almada-y-angel-correa-se-entrenaron-con-exjugador-boca-ultimo-dia-ano-id776878.html",
@@ -1341,8 +1342,7 @@
    "https://www.tycsports.com/gaming/free-fire-codigos-de-hoy-de-noviembre-de-2026-todas-las-skins-diamantes-y-recompensas-gratis-id775348.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/memes-despedida-de-tevez-la-bombonera--id775942.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/omar-de-felippe-talleres-de-cordoba-entrenador-despido-id775941.html",
-   "https://www.tycsports.com/boca-juniors/carlos-tevez-despedida-bombonera-camiseta-diego-maradona-boca-id775939.html",
-   "https://www.tycsports.com/boca-juniors/el-que-no-salta-es-un-ingles-desopilante-cantico-bombonera-ryan-giggs-id775940.html"
+   "https://www.tycsports.com/boca-juniors/carlos-tevez-despedida-bombonera-camiseta-diego-maradona-boca-id775939.html"
   ],
   "Solo Ascenso": [
    "235619",
@@ -1749,59 +1749,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T12:01:17.940Z"
+   "ultima_ok": "2027-01-01T12:10:53.117Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T12:01:17.940Z"
+   "ultima_ok": "2027-01-01T12:10:53.117Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T12:01:17.940Z"
+   "ultima_ok": "2027-01-01T12:10:53.117Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T12:01:17.940Z"
+   "ultima_ok": "2027-01-01T12:10:53.117Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T12:01:17.940Z",
+   "ultima_ok": "2027-01-01T12:10:53.117Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T12:01:17.940Z"
+   "ultima_ok": "2027-01-01T12:10:53.117Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T12:01:17.940Z"
+   "ultima_ok": "2027-01-01T12:10:53.117Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T12:01:17.940Z"
+   "ultima_ok": "2027-01-01T12:10:53.117Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T12:01:17.940Z",
+   "ultima_ok": "2027-01-01T12:10:53.117Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T12:01:17.940Z",
+   "ultima_ok": "2027-01-01T12:10:53.117Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T12:01:17.940Z"
+   "ultima_ok": "2027-01-01T12:10:53.117Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T12:01:17.940Z"
+   "ultima_ok": "2027-01-01T12:10:53.117Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T10:31:37.032Z"
+   "ultima_ok": "2027-01-01T12:10:53.117Z"
   }
  },
  "partidos": {
@@ -2099,7 +2099,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T12:01:17.940Z",
+ "ultima_corrida": "2027-01-01T12:10:53.117Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2187,11 +2187,11 @@
    "costo_equivalente_usd": 0.0699
   },
   "01-01-2027": {
-   "llamadas": 5,
-   "titulos": 9,
-   "tokens_entrada": 28917,
-   "tokens_salida": 559,
-   "costo_equivalente_usd": 0.0055
+   "llamadas": 6,
+   "titulos": 11,
+   "tokens_entrada": 34707,
+   "tokens_salida": 680,
+   "costo_equivalente_usd": 0.0066
   }
  }
 }
