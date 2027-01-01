@@ -141,6 +141,9 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/futbol-femenino/kishi-nunez-cambio-club-boca-barracas-futsal_0_Epa4S6kCw8.html",
+   "https://www.ole.com.ar/boca-juniors/boca-rodolfoarruabarrena-river-leandroparedes-superclasicos-lautarodilollo-bombonera-monumental-atleticomineiro-miguelmerentiel-santiagoascacibar-copasudamericana-sebastianvilla-ennervalencia-copaargentina-alvaromontero_0_lgGkpafyxd.html",
+   "https://www.ole.com.ar/river-plate/river-plate-montiel-cumpleanos_0_xngUsN1lQQ.html",
    "https://www.ole.com.ar/river-plate/river-plate-inter-miami-entradas_0_G0lHRCrtgn.html",
    "https://www.ole.com.ar/boca-juniors/sebastianvilla-boca-marcelogallardo-juanromanriquelme-vascoarruabarrena-danielvila-independienterivadavia_0_FvxFLFVUKz.html",
    "https://www.ole.com.ar/river-plate/river-santiagoespindola-mvp-argentinoderojas-leonardoponzio-racing-sanlorenzo_0_X0XAavQSSn.html",
@@ -737,12 +740,10 @@
    "https://www.ole.com.ar/independiente/federicomancuello-independiente-carlosmatheu-gustavoalvarez_0_vlFD7Mvt0n.html",
    "https://www.ole.com.ar/river-plate/river-stefano-di-carlo-entrevista-frases-consagracion-trofeo-campeones_0_3CsC128zh0.html",
    "https://www.ole.com.ar/futbol-primera/respuesta-aguero-tagliafico-rumores-river-independiente-dijo_0_uOD9fKewiB.html",
-   "https://www.ole.com.ar/futbol-primera/mercado-pases-2027-refuerzos-bajas-navidad_0_NrgL5ua2Vk.html",
-   "https://www.ole.com.ar/river-plate/river-trofeo-campeones-leonardo-astrada-consejo-pibes-jovenes-andrada-respuesta_0_Lk1Bhz1415.html",
-   "https://www.ole.com.ar/river-plate/consejo-astrada-pibes-river-post-trofeo-campeones_3_MVU4ECs0ZD.html",
-   "https://www.ole.com.ar/boca-juniors/confirmado-titulo-oficial-negocian-afa-auf-reciclar-copa-internacional-boca-nacional_0_if17v7y44I.html"
+   "https://www.ole.com.ar/futbol-primera/mercado-pases-2027-refuerzos-bajas-navidad_0_NrgL5ua2Vk.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/racing-club/baltasar-rodriguez-les-pidio-disculpas-a-los-hinchas-de-racing-siempre-estare-agradecido-id776894.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/que-provincias-no-tendran-representantes-en-las-principales-categorias-del-futbol-argentino-en-2027-id776781.html",
    "https://www.tycsports.com/al-angulo/los-clubes-del-futbol-argentino-que-cumpliran-100-anos-en-2027-id776519.html",
    "https://www.tycsports.com/paraguay/futbol-de-paraguay/daniel-garnero-libertad-paraguay-id776893.html",
@@ -1341,8 +1342,7 @@
    "https://www.tycsports.com/al-angulo/dominic-adiyiah-fue-goleador-y-mejor-jugador-del-mundial-sub-20-pero-nunca-exploto-y-se-retiro-a-los-31-en-la-liga-de-tailandia-id775617.html",
    "https://www.tycsports.com/al-angulo/la-historia-del-gol-anulado-mas-famoso-de-la-historia-platini-argentinos-juniors-y-la-final-de-tokio-id775561.html",
    "https://www.tycsports.com/copa-argentina/equipos-clasificados-copa-argentina-2027--id775928.html",
-   "https://www.tycsports.com/liga-profesional-de-futbol/arquero-votacion-once-ideal-futbol-argentino-id775496.html",
-   "https://www.tycsports.com/river-plate/reunion-clave-ponzio-y-di-carlo-darle-forma-al-river-2027-id775944.html"
+   "https://www.tycsports.com/liga-profesional-de-futbol/arquero-votacion-once-ideal-futbol-argentino-id775496.html"
   ],
   "Solo Ascenso": [
    "235619",
@@ -1350,6 +1350,7 @@
    "235607",
    "235605",
    "235580",
+   "235643",
    "235642",
    "235641",
    "235640",
@@ -1367,9 +1368,9 @@
    "235628",
    "235627",
    "235626",
-   "235625",
    "235623",
    "235622",
+   "235625",
    "235624",
    "235621",
    "235620",
@@ -1381,7 +1382,6 @@
    "235613",
    "235612",
    "235611",
-   "235610",
    "235505",
    "235529",
    "235556",
@@ -1390,6 +1390,7 @@
    "235492",
    "235512",
    "235480",
+   "235610",
    "235609",
    "235486",
    "235485",
@@ -1750,59 +1751,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:31:06.149Z"
+   "ultima_ok": "2027-01-01T14:40:54.341Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:31:06.149Z"
+   "ultima_ok": "2027-01-01T14:40:54.341Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:31:06.149Z"
+   "ultima_ok": "2027-01-01T14:40:54.341Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:31:06.149Z"
+   "ultima_ok": "2027-01-01T14:40:54.341Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:31:06.149Z",
+   "ultima_ok": "2027-01-01T14:40:54.341Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:31:06.149Z"
+   "ultima_ok": "2027-01-01T14:40:54.341Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T14:31:06.149Z"
+   "ultima_ok": "2027-01-01T14:40:54.341Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:31:06.149Z"
+   "ultima_ok": "2027-01-01T14:40:54.341Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:31:06.149Z",
+   "ultima_ok": "2027-01-01T14:40:54.341Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:31:06.149Z",
+   "ultima_ok": "2027-01-01T14:40:54.341Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:31:06.149Z"
+   "ultima_ok": "2027-01-01T14:40:54.341Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:31:06.149Z"
+   "ultima_ok": "2027-01-01T14:40:54.341Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:31:06.149Z"
+   "ultima_ok": "2027-01-01T14:40:54.341Z"
   }
  },
  "partidos": {
@@ -2100,7 +2101,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T14:31:06.149Z",
+ "ultima_corrida": "2027-01-01T14:40:54.341Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2188,11 +2189,11 @@
    "costo_equivalente_usd": 0.0699
   },
   "01-01-2027": {
-   "llamadas": 12,
-   "titulos": 20,
-   "tokens_entrada": 69378,
-   "tokens_salida": 2200,
-   "costo_equivalente_usd": 0.0135
+   "llamadas": 13,
+   "titulos": 25,
+   "tokens_entrada": 75315,
+   "tokens_salida": 2350,
+   "costo_equivalente_usd": 0.0146
   }
  }
 }
