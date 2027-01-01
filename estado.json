@@ -50,6 +50,9 @@
    "https://assets1.afa.com.ar/2025/LEA-2026/OCTUBRE/Boletin-6958-Biss.pdf"
   ],
   "AFA Noticias": [
+   "natalio-pescia-el-leoncito-que-dejo-su-huella-en-boca",
+   "los-andes-cumple-110-anos-una-historia-milrayitas-que-nacio-con-el-futbol-como-punto-de-encuentro",
+   "gonzalo-montiel-el-heroe-del-penal-que-valio-una-estrella",
    "miguel-marin-el-arquero-que-hizo-historia-en-argentina-y-mexico",
    "historica-temporada-del-futbol-formativo",
    "clubes-afiliados-2025",
@@ -141,6 +144,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/rosario-central/mensaje-despedida-marco-ruben_3_n0ZdGex9rs.html",
    "https://www.ole.com.ar/futbol-femenino/kishi-nunez-cambio-club-boca-barracas-futsal_0_Epa4S6kCw8.html",
    "https://www.ole.com.ar/boca-juniors/boca-rodolfoarruabarrena-river-leandroparedes-superclasicos-lautarodilollo-bombonera-monumental-atleticomineiro-miguelmerentiel-santiagoascacibar-copasudamericana-sebastianvilla-ennervalencia-copaargentina-alvaromontero_0_lgGkpafyxd.html",
    "https://www.ole.com.ar/river-plate/river-plate-montiel-cumpleanos_0_xngUsN1lQQ.html",
@@ -739,8 +743,7 @@
    "https://www.ole.com.ar/racing/racing-pretemporada-ezeiza-plantel-milito_0_C2DYHdITFq.html",
    "https://www.ole.com.ar/independiente/federicomancuello-independiente-carlosmatheu-gustavoalvarez_0_vlFD7Mvt0n.html",
    "https://www.ole.com.ar/river-plate/river-stefano-di-carlo-entrevista-frases-consagracion-trofeo-campeones_0_3CsC128zh0.html",
-   "https://www.ole.com.ar/futbol-primera/respuesta-aguero-tagliafico-rumores-river-independiente-dijo_0_uOD9fKewiB.html",
-   "https://www.ole.com.ar/futbol-primera/mercado-pases-2027-refuerzos-bajas-navidad_0_NrgL5ua2Vk.html"
+   "https://www.ole.com.ar/futbol-primera/respuesta-aguero-tagliafico-rumores-river-independiente-dijo_0_uOD9fKewiB.html"
   ],
   "TyC Sports": [
    "https://www.tycsports.com/futbol-de-brasil/muerte-del-quero-de-santos-declaro-el-conductor-de-la-lancha-y-contradijo-la-version-de-los-sobrevivientes-id776905.html",
@@ -1755,59 +1758,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:11:28.285Z"
+   "ultima_ok": "2027-01-01T16:20:48.575Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:11:28.285Z"
+   "ultima_ok": "2027-01-01T16:20:48.575Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:11:28.285Z"
+   "ultima_ok": "2027-01-01T16:20:48.575Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:11:28.285Z"
+   "ultima_ok": "2027-01-01T16:20:48.575Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:11:28.285Z",
+   "ultima_ok": "2027-01-01T16:20:48.575Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:11:28.285Z"
+   "ultima_ok": "2027-01-01T16:20:48.575Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T16:11:28.285Z"
+   "ultima_ok": "2027-01-01T16:20:48.575Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:11:28.285Z"
+   "ultima_ok": "2027-01-01T16:20:48.575Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:11:28.285Z",
+   "ultima_ok": "2027-01-01T16:20:48.575Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:11:28.285Z",
+   "ultima_ok": "2027-01-01T16:20:48.575Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:11:28.285Z"
+   "ultima_ok": "2027-01-01T16:20:48.575Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:11:28.285Z"
+   "ultima_ok": "2027-01-01T16:20:48.575Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:01:19.383Z"
+   "ultima_ok": "2027-01-01T16:20:48.575Z"
   }
  },
  "partidos": {
@@ -2105,7 +2108,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T16:11:28.285Z",
+ "ultima_corrida": "2027-01-01T16:20:48.575Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2193,11 +2196,11 @@
    "costo_equivalente_usd": 0.0699
   },
   "01-01-2027": {
-   "llamadas": 16,
-   "titulos": 31,
-   "tokens_entrada": 92699,
-   "tokens_salida": 2586,
-   "costo_equivalente_usd": 0.0178
+   "llamadas": 17,
+   "titulos": 35,
+   "tokens_entrada": 98552,
+   "tokens_salida": 2607,
+   "costo_equivalente_usd": 0.0189
   }
  }
 }
