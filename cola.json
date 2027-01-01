@@ -1,5 +1,20 @@
 [
  {
+  "fuente": "Filtro de títulos",
+  "tipo": "falla",
+  "titulo": "Filtro de títulos no abre",
+  "motivo": "3 veces seguidas: Command failed: claude -p --model claude-haiku-5-5 --tools  --strict-mcp-config --max-turns 1 --no-session-persistence --output-format json",
+  "visto": "2027-01-01T23:40:50.925Z"
+ },
+ {
+  "fuente": "TyC Sports",
+  "tipo": "medio",
+  "titulo": "Matías Galarza alimentó la ilusión de jugar en Boca con un sugestivo posteo",
+  "url": "https://www.tycsports.com/boca-juniors/matias-galarza-alimento-la-ilusion-de-jugar-en-boca-con-un-sugestivo-posteo-id776926.html",
+  "motivo": "sin filtrar (el filtro falló)",
+  "visto": "2027-01-01T23:40:50.925Z"
+ },
+ {
   "fuente": "TyC Sports",
   "tipo": "medio",
   "titulo": "El golazo de Charly Alcaraz no le alcanzó a Everton ante un inspirado Leeds",
