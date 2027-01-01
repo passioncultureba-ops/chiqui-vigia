@@ -1350,6 +1350,11 @@
    "235607",
    "235605",
    "235580",
+   "235639",
+   "235638",
+   "235637",
+   "235636",
+   "235635",
    "235634",
    "235633",
    "235632",
@@ -1368,29 +1373,32 @@
    "235618",
    "235617",
    "235616",
+   "235615",
    "235614",
    "235613",
-   "235615",
    "235612",
    "235611",
    "235610",
    "235609",
    "235606",
    "235604",
-   "235603",
-   "235602",
-   "235601",
-   "235600",
-   "235599",
    "235505",
-   "235439",
-   "235471",
-   "235453",
    "235556",
    "235529",
    "235552",
    "235488",
    "235492",
+   "235512",
+   "235480",
+   "235485",
+   "235603",
+   "235602",
+   "235601",
+   "235600",
+   "235599",
+   "235439",
+   "235471",
+   "235453",
    "235598",
    "235597",
    "235596",
@@ -1405,7 +1413,6 @@
    "235588",
    "235587",
    "235586",
-   "235512",
    "235584",
    "235583",
    "235582",
@@ -1509,7 +1516,6 @@
    "235489",
    "235487",
    "235486",
-   "235485",
    "235267",
    "235280",
    "235284",
@@ -1518,7 +1524,6 @@
    "235483",
    "235482",
    "235481",
-   "235480",
    "53864",
    "235496",
    "235479",
@@ -1742,59 +1747,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T02:50:47.412Z"
+   "ultima_ok": "2027-01-01T03:01:25.056Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T02:50:47.412Z"
+   "ultima_ok": "2027-01-01T03:01:25.056Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T02:50:47.412Z"
+   "ultima_ok": "2027-01-01T03:01:25.056Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T02:50:47.412Z"
+   "ultima_ok": "2027-01-01T03:01:25.056Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T02:50:47.412Z",
+   "ultima_ok": "2027-01-01T03:01:25.056Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T02:50:47.412Z"
+   "ultima_ok": "2027-01-01T03:01:25.056Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T02:50:47.412Z"
+   "ultima_ok": "2027-01-01T03:01:25.056Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T02:50:47.412Z"
+   "ultima_ok": "2027-01-01T03:01:25.056Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T02:50:47.412Z",
+   "ultima_ok": "2027-01-01T03:01:25.056Z",
    "ultima_falla": "2026-12-26T18:21:15.211Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T02:50:47.412Z",
+   "ultima_ok": "2027-01-01T03:01:25.056Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T02:50:47.412Z"
+   "ultima_ok": "2027-01-01T03:01:25.056Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T02:50:47.412Z"
+   "ultima_ok": "2027-01-01T03:01:25.056Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T02:50:47.412Z"
+   "ultima_ok": "2027-01-01T03:01:25.056Z"
   }
  },
  "partidos": {
@@ -2070,11 +2075,29 @@
     "fecha": "13-01-2027 21:30",
     "texto": "Defensor Sporting vs Vélez Sarsfield",
     "estadio": "Partido Amistoso"
+   },
+   "prom-ejddeac": {
+    "id": "prom-ejddeac",
+    "fecha": "14-01-2027 19:00",
+    "texto": "Juventud vs Banfield",
+    "estadio": "Partido Amistoso"
+   },
+   "prom-ejddead": {
+    "id": "prom-ejddead",
+    "fecha": "14-01-2027 21:30",
+    "texto": "Racing Club Montevideo vs San Lorenzo",
+    "estadio": "Partido Amistoso"
+   },
+   "prom-ejdeccj": {
+    "id": "prom-ejdeccj",
+    "fecha": "14-01-2027 21:30",
+    "texto": "Cerro vs San Lorenzo",
+    "estadio": "Partido Amistoso"
    }
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T02:50:47.412Z",
+ "ultima_corrida": "2027-01-01T03:01:25.056Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2160,6 +2183,13 @@
    "tokens_entrada": 371505,
    "tokens_salida": 8063,
    "costo_equivalente_usd": 0.0699
+  },
+  "01-01-2027": {
+   "llamadas": 1,
+   "titulos": 5,
+   "tokens_entrada": 5891,
+   "tokens_salida": 241,
+   "costo_equivalente_usd": 0.0012
   }
  }
 }
