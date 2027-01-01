@@ -1748,55 +1748,56 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T04:01:14.706Z"
+   "ultima_ok": "2027-01-01T04:11:19.382Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T04:01:14.706Z"
+   "ultima_ok": "2027-01-01T04:11:19.382Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T04:01:14.706Z"
+   "ultima_ok": "2027-01-01T04:11:19.382Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T04:01:14.706Z"
+   "ultima_ok": "2027-01-01T04:11:19.382Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T04:01:14.706Z",
+   "ultima_ok": "2027-01-01T04:11:19.382Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T04:01:14.706Z"
+   "ultima_ok": "2027-01-01T04:11:19.382Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T04:01:14.706Z"
+   "ultima_ok": "2027-01-01T04:11:19.382Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T04:01:14.706Z"
+   "ultima_ok": "2027-01-01T04:11:19.382Z"
   },
   "Promiedos": {
-   "fallas_seguidas": 0,
+   "fallas_seguidas": 1,
    "ultima_ok": "2027-01-01T04:01:14.706Z",
-   "ultima_falla": "2026-12-26T18:21:15.211Z"
+   "ultima_falla": "2027-01-01T04:11:19.382Z",
+   "ultimo_error": "HTTP 502"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T04:01:14.706Z",
+   "ultima_ok": "2027-01-01T04:11:19.382Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T04:01:14.706Z"
+   "ultima_ok": "2027-01-01T04:11:19.382Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T04:01:14.706Z"
+   "ultima_ok": "2027-01-01T04:11:19.382Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
@@ -2098,7 +2099,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T04:01:14.706Z",
+ "ultima_corrida": "2027-01-01T04:11:19.382Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
