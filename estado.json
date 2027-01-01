@@ -141,6 +141,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/independiente/independiente-libertadores-bochini-avellaneda-reydecopas_0_4NsY3DHn1n.html",
    "https://www.ole.com.ar/independiente/ivan-marcone-renovacion-contrato-diciembre-2027_0_Uxi6CYnlHS.html",
    "https://www.ole.com.ar/river-plate/river-leonardoponzio-monumental-hinchas-ano-nuevo-2026_0_E50ORXmNoL.html",
    "https://www.ole.com.ar/river-plate/mensaje-ponzio-hinchas-ano-nuevo_3_4hfOL7FAuM.html",
@@ -739,8 +740,7 @@
    "https://www.ole.com.ar/talleres/omar-felippe-talleres-despido-fassi_0_znii3XVU59.html",
    "https://www.ole.com.ar/racing/racing-mostaza-merlo-milito_0_fK5TcyvFil.html",
    "https://www.ole.com.ar/talleres/omar-felippe-rompio-silencio-despido-talleres_3_DU3q09MyuC.html",
-   "https://www.ole.com.ar/futbol-primera/talleres-otro-regreso-kudelka-principal-candidato-reemplazar-de-felippe_0_SydsBLksqn.html",
-   "https://www.ole.com.ar/futbol-primera/pretemporada-2027-liga-profesional_0_TOOFnL1Uck.html"
+   "https://www.ole.com.ar/futbol-primera/talleres-otro-regreso-kudelka-principal-candidato-reemplazar-de-felippe_0_SydsBLksqn.html"
   ],
   "TyC Sports": [
    "https://www.tycsports.com/gaming/free-fire-codigos-de-hoy-de-enero-de-2026-todas-las-skins-diamantes-y-recompensas-gratis-id776524.html",
@@ -1749,59 +1749,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T10:21:16.664Z"
+   "ultima_ok": "2027-01-01T10:31:37.032Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T10:21:16.664Z"
+   "ultima_ok": "2027-01-01T10:31:37.032Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T10:21:16.664Z"
+   "ultima_ok": "2027-01-01T10:31:37.032Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T10:21:16.664Z"
+   "ultima_ok": "2027-01-01T10:31:37.032Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T10:21:16.664Z",
+   "ultima_ok": "2027-01-01T10:31:37.032Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T10:21:16.664Z"
+   "ultima_ok": "2027-01-01T10:31:37.032Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T10:21:16.664Z"
+   "ultima_ok": "2027-01-01T10:31:37.032Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T10:21:16.664Z"
+   "ultima_ok": "2027-01-01T10:31:37.032Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T10:21:16.664Z",
+   "ultima_ok": "2027-01-01T10:31:37.032Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T10:21:16.664Z",
+   "ultima_ok": "2027-01-01T10:31:37.032Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T10:21:16.664Z"
+   "ultima_ok": "2027-01-01T10:31:37.032Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T10:21:16.664Z"
+   "ultima_ok": "2027-01-01T10:31:37.032Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T05:31:04.749Z"
+   "ultima_ok": "2027-01-01T10:31:37.032Z"
   }
  },
  "partidos": {
@@ -2099,7 +2099,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T10:21:16.664Z",
+ "ultima_corrida": "2027-01-01T10:31:37.032Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2187,11 +2187,11 @@
    "costo_equivalente_usd": 0.0699
   },
   "01-01-2027": {
-   "llamadas": 4,
-   "titulos": 8,
-   "tokens_entrada": 23159,
-   "tokens_salida": 477,
-   "costo_equivalente_usd": 0.0044
+   "llamadas": 5,
+   "titulos": 9,
+   "tokens_entrada": 28917,
+   "tokens_salida": 559,
+   "costo_equivalente_usd": 0.0055
   }
  }
 }
