@@ -748,6 +748,7 @@
    "https://www.ole.com.ar/river-plate/di-carlo-hablo-renovacion-ponzio_3_BXE5D8UCWI.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/boca-juniors/nueve-torneos-finales-boca-2027-id776912.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/jugo-en-estudiantes-talleres-y-patronato-fue-condenado-por-abuso-sexual-y-la-justicia-anulo-su-sentencia-id776906.html",
    "https://www.tycsports.com/river-plate/el-jugador-de-river-montiel-cumple-anos-el-1-de-enero--id776908.html",
    "https://www.tycsports.com/seleccion-argentina/asi-recibieron-el-2027-los-jugadores-de-la-seleccion-argentina-familia-looks-elegantes-y-una-cena-accidentada-ano-nuevo-id776909.html",
@@ -1346,8 +1347,7 @@
    "https://www.tycsports.com/primera-nacional/asi-quedo-el-mapa-de-la-primera-nacional-2027-tras-los-ascensos-y-descensos-id775950.html",
    "https://www.tycsports.com/river-plate/del-infierno-a-lo-mas-alto-los-10-pasos-de-ponzio-para-entrar-al-corazon-de-river-andres-burgo-op-id775947.html",
    "https://www.tycsports.com/boca-juniors/lionel-messi-carlos-tevez-charla-la-bombonera-vestuario-id775948.html",
-   "https://www.tycsports.com/liga-profesional-de-futbol/sorteo-liga-argentina-2027-formato-horario-y-donde-ver-en-vivo-id775472.html",
-   "https://www.tycsports.com/al-angulo/fue-campeon-del-mundo-a-los-22-anos-nunca-lo-noquearon-y-hasta-boxeo-con-maradona-la-historia-de-falucho-laciar-id775750.html"
+   "https://www.tycsports.com/liga-profesional-de-futbol/sorteo-liga-argentina-2027-formato-horario-y-donde-ver-en-vivo-id775472.html"
   ],
   "Solo Ascenso": [
    "235619",
@@ -1761,59 +1761,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T18:40:49.146Z"
+   "ultima_ok": "2027-01-01T18:50:45.967Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T18:40:49.146Z"
+   "ultima_ok": "2027-01-01T18:50:45.967Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T18:40:49.146Z"
+   "ultima_ok": "2027-01-01T18:50:45.967Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T18:40:49.146Z"
+   "ultima_ok": "2027-01-01T18:50:45.967Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T18:40:49.146Z",
+   "ultima_ok": "2027-01-01T18:50:45.967Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T18:40:49.146Z"
+   "ultima_ok": "2027-01-01T18:50:45.967Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T18:40:49.146Z"
+   "ultima_ok": "2027-01-01T18:50:45.967Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T18:40:49.146Z"
+   "ultima_ok": "2027-01-01T18:50:45.967Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T18:40:49.146Z",
+   "ultima_ok": "2027-01-01T18:50:45.967Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T18:40:49.146Z",
+   "ultima_ok": "2027-01-01T18:50:45.967Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T18:40:49.146Z"
+   "ultima_ok": "2027-01-01T18:50:45.967Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T18:40:49.146Z"
+   "ultima_ok": "2027-01-01T18:50:45.967Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T18:40:49.146Z"
+   "ultima_ok": "2027-01-01T18:50:45.967Z"
   }
  },
  "partidos": {
@@ -2111,7 +2111,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T18:40:49.146Z",
+ "ultima_corrida": "2027-01-01T18:50:45.967Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2199,11 +2199,11 @@
    "costo_equivalente_usd": 0.0699
   },
   "01-01-2027": {
-   "llamadas": 25,
-   "titulos": 48,
-   "tokens_entrada": 144815,
-   "tokens_salida": 3654,
-   "costo_equivalente_usd": 0.0278
+   "llamadas": 26,
+   "titulos": 49,
+   "tokens_entrada": 150563,
+   "tokens_salida": 3895,
+   "costo_equivalente_usd": 0.0289
   }
  }
 }
