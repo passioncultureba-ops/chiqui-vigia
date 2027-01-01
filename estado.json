@@ -748,6 +748,7 @@
    "https://www.ole.com.ar/messi/gennaro-gattuso-elogio-maradona-messi_3_ZxuOAv0ZFh.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/boca-juniors/murio-ignacio-pena-delantero-tricampeon-boca-id776915.html",
    "https://www.tycsports.com/river-plate/tras-desmentir-su-desembarco-en-river-mauro-icardi-le-propuso-casamiento-a-la-china-suarez-id776913.html",
    "https://www.tycsports.com/premier-league/misterio-en-la-premier-league-un-delantero-lleva-13-dias-sin-presentarse-a-entrenar-y-su-dt-desconoce-donde-esta-id776911.html",
    "https://www.tycsports.com/boca-juniors/nueve-torneos-finales-boca-2027-id776912.html",
@@ -1346,8 +1347,7 @@
    "https://www.tycsports.com/river-plate/river-fausto-vera-despedida-de-river-fin-prestamo-atletico-mineiro-id775952.html",
    "https://www.tycsports.com/gaming/polemica-en-parense-de-manos-4-momo-pidio-un-antidoping-para-maurito-id775955.html",
    "https://www.tycsports.com/gaming/luquita-rodriguez-estallo-contra-coscu-insultos-apuestas-y-una-pelea-inesperada-por-parense-de-manos-id775954.html",
-   "https://www.tycsports.com/primera-nacional/asi-quedo-el-mapa-de-la-primera-nacional-2027-tras-los-ascensos-y-descensos-id775950.html",
-   "https://www.tycsports.com/river-plate/del-infierno-a-lo-mas-alto-los-10-pasos-de-ponzio-para-entrar-al-corazon-de-river-andres-burgo-op-id775947.html"
+   "https://www.tycsports.com/primera-nacional/asi-quedo-el-mapa-de-la-primera-nacional-2027-tras-los-ascensos-y-descensos-id775950.html"
   ],
   "Solo Ascenso": [
    "235619",
@@ -1761,59 +1761,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T20:51:01.213Z"
+   "ultima_ok": "2027-01-01T21:01:19.010Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T20:51:01.213Z"
+   "ultima_ok": "2027-01-01T21:01:19.010Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T20:51:01.213Z"
+   "ultima_ok": "2027-01-01T21:01:19.010Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T20:51:01.213Z"
+   "ultima_ok": "2027-01-01T21:01:19.010Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T20:51:01.213Z",
+   "ultima_ok": "2027-01-01T21:01:19.010Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T20:51:01.213Z"
+   "ultima_ok": "2027-01-01T21:01:19.010Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T20:51:01.213Z"
+   "ultima_ok": "2027-01-01T21:01:19.010Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T20:51:01.213Z"
+   "ultima_ok": "2027-01-01T21:01:19.010Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T20:51:01.213Z",
+   "ultima_ok": "2027-01-01T21:01:19.010Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T20:51:01.213Z",
+   "ultima_ok": "2027-01-01T21:01:19.010Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T20:51:01.213Z"
+   "ultima_ok": "2027-01-01T21:01:19.010Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T20:51:01.213Z"
+   "ultima_ok": "2027-01-01T21:01:19.010Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T20:40:47.347Z"
+   "ultima_ok": "2027-01-01T21:01:19.010Z"
   }
  },
  "partidos": {
@@ -2111,7 +2111,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T20:51:01.213Z",
+ "ultima_corrida": "2027-01-01T21:01:19.010Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2199,11 +2199,11 @@
    "costo_equivalente_usd": 0.0699
   },
   "01-01-2027": {
-   "llamadas": 33,
-   "titulos": 60,
-   "tokens_entrada": 191064,
-   "tokens_salida": 4653,
-   "costo_equivalente_usd": 0.0364
+   "llamadas": 34,
+   "titulos": 61,
+   "tokens_entrada": 196814,
+   "tokens_salida": 4713,
+   "costo_equivalente_usd": 0.0375
   }
  }
 }
