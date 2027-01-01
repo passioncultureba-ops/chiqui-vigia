@@ -144,6 +144,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/river-plate/river-plate-ano-nuevo_0_mrXzCatILc.html",
    "https://www.ole.com.ar/rosario-central/marco-ruben-despidio-rosario-central-saludo-ano-nuevo_0_gEuAIYxe8V.html",
    "https://www.ole.com.ar/rosario-central/mensaje-despedida-marco-ruben_3_n0ZdGex9rs.html",
    "https://www.ole.com.ar/futbol-femenino/kishi-nunez-cambio-club-boca-barracas-futsal_0_Epa4S6kCw8.html",
@@ -742,8 +743,7 @@
    "https://www.ole.com.ar/boca-juniors/respuesta-paredes-prensa-brasilena-pase-neymar-boca_0_ygGjbWJzG1.html",
    "https://www.ole.com.ar/estudiantes/agustin-alayes-estudiantes-plata-dijo-continuidad-cacique-medina-refuerzos-figuras-eros-mancuso-pucho-castro-dijo_0_oz6Buo6xSJ.html",
    "https://www.ole.com.ar/racing/racing-pretemporada-ezeiza-plantel-milito_0_C2DYHdITFq.html",
-   "https://www.ole.com.ar/independiente/federicomancuello-independiente-carlosmatheu-gustavoalvarez_0_vlFD7Mvt0n.html",
-   "https://www.ole.com.ar/river-plate/river-stefano-di-carlo-entrevista-frases-consagracion-trofeo-campeones_0_3CsC128zh0.html"
+   "https://www.ole.com.ar/independiente/federicomancuello-independiente-carlosmatheu-gustavoalvarez_0_vlFD7Mvt0n.html"
   ],
   "TyC Sports": [
    "https://www.tycsports.com/futbol-de-brasil/muerte-del-quero-de-santos-declaro-el-conductor-de-la-lancha-y-contradijo-la-version-de-los-sobrevivientes-id776905.html",
@@ -1758,59 +1758,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:40:47.754Z"
+   "ultima_ok": "2027-01-01T16:50:48.502Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:40:47.754Z"
+   "ultima_ok": "2027-01-01T16:50:48.502Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:40:47.754Z"
+   "ultima_ok": "2027-01-01T16:50:48.502Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:40:47.754Z"
+   "ultima_ok": "2027-01-01T16:50:48.502Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:40:47.754Z",
+   "ultima_ok": "2027-01-01T16:50:48.502Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:40:47.754Z"
+   "ultima_ok": "2027-01-01T16:50:48.502Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T16:40:47.754Z"
+   "ultima_ok": "2027-01-01T16:50:48.502Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:40:47.754Z"
+   "ultima_ok": "2027-01-01T16:50:48.502Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:40:47.754Z",
+   "ultima_ok": "2027-01-01T16:50:48.502Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:40:47.754Z",
+   "ultima_ok": "2027-01-01T16:50:48.502Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:40:47.754Z"
+   "ultima_ok": "2027-01-01T16:50:48.502Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:40:47.754Z"
+   "ultima_ok": "2027-01-01T16:50:48.502Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:31:41.638Z"
+   "ultima_ok": "2027-01-01T16:50:48.502Z"
   }
  },
  "partidos": {
@@ -2108,7 +2108,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T16:40:47.754Z",
+ "ultima_corrida": "2027-01-01T16:50:48.502Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2196,11 +2196,11 @@
    "costo_equivalente_usd": 0.0699
   },
   "01-01-2027": {
-   "llamadas": 18,
-   "titulos": 36,
-   "tokens_entrada": 104318,
-   "tokens_salida": 2613,
-   "costo_equivalente_usd": 0.0199
+   "llamadas": 19,
+   "titulos": 37,
+   "tokens_entrada": 110064,
+   "tokens_salida": 2668,
+   "costo_equivalente_usd": 0.021
   }
  }
 }
