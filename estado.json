@@ -743,6 +743,7 @@
    "https://www.ole.com.ar/boca-juniors/confirmado-titulo-oficial-negocian-afa-auf-reciclar-copa-internacional-boca-nacional_0_if17v7y44I.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/paraguay/futbol-de-paraguay/daniel-garnero-libertad-paraguay-id776893.html",
    "https://www.tycsports.com/boca-juniors/que-hara-boca-con-los-jugadores-que-no-seran-considerados-id776791.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/que-tiene-the-strongest-el-rival-de-independiente-rivadavia-en-la-fase-2-de-la-libertadores-id775756.html",
    "https://www.tycsports.com/river-plate/river-avanza-venta-david-martinez-defensa-y-justicia-id776864.html",
@@ -1341,8 +1342,7 @@
    "https://www.tycsports.com/liga-profesional-de-futbol/arquero-votacion-once-ideal-futbol-argentino-id775496.html",
    "https://www.tycsports.com/river-plate/reunion-clave-ponzio-y-di-carlo-darle-forma-al-river-2027-id775944.html",
    "https://www.tycsports.com/boca-juniors/boca-leandro-paredes-finales-vs-river-2027-supercopa-sudamericana-supercopa-internacional-id775943.html",
-   "https://www.tycsports.com/gaming/free-fire-codigos-de-hoy-de-noviembre-de-2026-todas-las-skins-diamantes-y-recompensas-gratis-id775348.html",
-   "https://www.tycsports.com/liga-profesional-de-futbol/memes-despedida-de-tevez-la-bombonera--id775942.html"
+   "https://www.tycsports.com/gaming/free-fire-codigos-de-hoy-de-noviembre-de-2026-todas-las-skins-diamantes-y-recompensas-gratis-id775348.html"
   ],
   "Solo Ascenso": [
    "235619",
@@ -1350,6 +1350,7 @@
    "235607",
    "235605",
    "235580",
+   "235642",
    "235641",
    "235640",
    "235639",
@@ -1367,9 +1368,9 @@
    "235627",
    "235626",
    "235625",
-   "235624",
    "235623",
    "235622",
+   "235624",
    "235621",
    "235620",
    "235618",
@@ -1381,7 +1382,6 @@
    "235612",
    "235611",
    "235610",
-   "235609",
    "235505",
    "235529",
    "235556",
@@ -1390,6 +1390,7 @@
    "235492",
    "235512",
    "235480",
+   "235609",
    "235486",
    "235485",
    "235606",
@@ -1749,59 +1750,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:10:47.403Z"
+   "ultima_ok": "2027-01-01T14:20:43.814Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:10:47.403Z"
+   "ultima_ok": "2027-01-01T14:20:43.814Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:10:47.403Z"
+   "ultima_ok": "2027-01-01T14:20:43.814Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:10:47.403Z"
+   "ultima_ok": "2027-01-01T14:20:43.814Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:10:47.403Z",
+   "ultima_ok": "2027-01-01T14:20:43.814Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:10:47.403Z"
+   "ultima_ok": "2027-01-01T14:20:43.814Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T14:10:47.403Z"
+   "ultima_ok": "2027-01-01T14:20:43.814Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:10:47.403Z"
+   "ultima_ok": "2027-01-01T14:20:43.814Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:10:47.403Z",
+   "ultima_ok": "2027-01-01T14:20:43.814Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:10:47.403Z",
+   "ultima_ok": "2027-01-01T14:20:43.814Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:10:47.403Z"
+   "ultima_ok": "2027-01-01T14:20:43.814Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:10:47.403Z"
+   "ultima_ok": "2027-01-01T14:20:43.814Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T13:50:51.354Z"
+   "ultima_ok": "2027-01-01T14:20:43.814Z"
   }
  },
  "partidos": {
@@ -2099,7 +2100,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T14:10:47.403Z",
+ "ultima_corrida": "2027-01-01T14:20:43.814Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2187,11 +2188,11 @@
    "costo_equivalente_usd": 0.0699
   },
   "01-01-2027": {
-   "llamadas": 10,
-   "titulos": 16,
-   "tokens_entrada": 57779,
-   "tokens_salida": 1996,
-   "costo_equivalente_usd": 0.0113
+   "llamadas": 11,
+   "titulos": 18,
+   "tokens_entrada": 63579,
+   "tokens_salida": 2110,
+   "costo_equivalente_usd": 0.0124
   }
  }
 }
