@@ -746,6 +746,7 @@
    "https://www.ole.com.ar/independiente/federicomancuello-independiente-carlosmatheu-gustavoalvarez_0_vlFD7Mvt0n.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/seleccion-argentina/asi-recibieron-el-2027-los-jugadores-de-la-seleccion-argentina-familia-looks-elegantes-y-una-cena-accidentada-ano-nuevo-id776909.html",
    "https://www.tycsports.com/futbol-de-brasil/muerte-del-quero-de-santos-declaro-el-conductor-de-la-lancha-y-contradijo-la-version-de-los-sobrevivientes-id776905.html",
    "https://www.tycsports.com/river-plate/donde-jugaria-montoro-en-river-y-que-le-puede-aportar-al-equipo-de-ponzio-id776895.html",
    "https://www.tycsports.com/racing-club/baltasar-rodriguez-les-pidio-disculpas-a-los-hinchas-de-racing-siempre-estare-agradecido-id776894.html",
@@ -1344,8 +1345,7 @@
    "https://www.tycsports.com/liga-profesional-de-futbol/sorteo-liga-argentina-2027-formato-horario-y-donde-ver-en-vivo-id775472.html",
    "https://www.tycsports.com/al-angulo/fue-campeon-del-mundo-a-los-22-anos-nunca-lo-noquearon-y-hasta-boxeo-con-maradona-la-historia-de-falucho-laciar-id775750.html",
    "https://www.tycsports.com/copa-argentina/sorteo-copa-argentina-2027-formato-horario-y-donde-ver-en-vivo-id775477.html",
-   "https://www.tycsports.com/al-angulo/dominic-adiyiah-fue-goleador-y-mejor-jugador-del-mundial-sub-20-pero-nunca-exploto-y-se-retiro-a-los-31-en-la-liga-de-tailandia-id775617.html",
-   "https://www.tycsports.com/al-angulo/la-historia-del-gol-anulado-mas-famoso-de-la-historia-platini-argentinos-juniors-y-la-final-de-tokio-id775561.html"
+   "https://www.tycsports.com/al-angulo/dominic-adiyiah-fue-goleador-y-mejor-jugador-del-mundial-sub-20-pero-nunca-exploto-y-se-retiro-a-los-31-en-la-liga-de-tailandia-id775617.html"
   ],
   "Solo Ascenso": [
    "235619",
@@ -1758,59 +1758,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:01:23.371Z"
+   "ultima_ok": "2027-01-01T17:10:50.064Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:01:23.371Z"
+   "ultima_ok": "2027-01-01T17:10:50.064Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:01:23.371Z"
+   "ultima_ok": "2027-01-01T17:10:50.064Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:01:23.371Z"
+   "ultima_ok": "2027-01-01T17:10:50.064Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:01:23.371Z",
+   "ultima_ok": "2027-01-01T17:10:50.064Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:01:23.371Z"
+   "ultima_ok": "2027-01-01T17:10:50.064Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T17:01:23.371Z"
+   "ultima_ok": "2027-01-01T17:10:50.064Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:01:23.371Z"
+   "ultima_ok": "2027-01-01T17:10:50.064Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:01:23.371Z",
+   "ultima_ok": "2027-01-01T17:10:50.064Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:01:23.371Z",
+   "ultima_ok": "2027-01-01T17:10:50.064Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:01:23.371Z"
+   "ultima_ok": "2027-01-01T17:10:50.064Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:01:23.371Z"
+   "ultima_ok": "2027-01-01T17:10:50.064Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T16:50:48.502Z"
+   "ultima_ok": "2027-01-01T17:10:50.064Z"
   }
  },
  "partidos": {
@@ -2108,7 +2108,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T17:01:23.371Z",
+ "ultima_corrida": "2027-01-01T17:10:50.064Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2196,11 +2196,11 @@
    "costo_equivalente_usd": 0.0699
   },
   "01-01-2027": {
-   "llamadas": 19,
-   "titulos": 37,
-   "tokens_entrada": 110064,
-   "tokens_salida": 2668,
-   "costo_equivalente_usd": 0.021
+   "llamadas": 20,
+   "titulos": 38,
+   "tokens_entrada": 115833,
+   "tokens_salida": 2748,
+   "costo_equivalente_usd": 0.0221
   }
  }
 }
