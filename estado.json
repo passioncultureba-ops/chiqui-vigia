@@ -146,6 +146,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/river-plate/marcelo-gallardo-ecuador-river-ano-nuevo_0_muJ4J0xBKE.html",
    "https://www.ole.com.ar/futbol-primera/liga-profesional-2027-formato-fixture-fechas-playoffs-finales_0_cLNLwiYxTq.html",
    "https://www.ole.com.ar/boca-juniors/boca-superclasico-river-rodolfoarruabarrena-racing-sanlorenzo-copaargentina-independiente-bombonera-lautarodilollo-leandroparedes-monumental-facundoherrera-miguelmerentiel-exequielzeballos-avellaneda_0_FmkAQuCalm.html",
    "https://www.ole.com.ar/futbol-primera/racing-mercado-pase-guillermo-milito-braian-aguirre_0_0s1tt8X5Hx.html",
@@ -744,8 +745,7 @@
    "https://www.ole.com.ar/river-plate/regalo-sorpresa-jugador-river-plantel_3_ekt3BbWaTj.html",
    "https://www.ole.com.ar/river-plate/di-carlo-reconocio-idea-nombrar-ponzio_3_268ooYQulj.html",
    "https://www.ole.com.ar/river-plate/di-carlo-hablo-renovacion-ponzio_3_BXE5D8UCWI.html",
-   "https://www.ole.com.ar/independiente/independiente-alvarez-nakis-aguero_0_cHoWSZOJ1K.html",
-   "https://www.ole.com.ar/boca-juniors/respuesta-paredes-prensa-brasilena-pase-neymar-boca_0_ygGjbWJzG1.html"
+   "https://www.ole.com.ar/independiente/independiente-alvarez-nakis-aguero_0_cHoWSZOJ1K.html"
   ],
   "TyC Sports": [
    "https://www.tycsports.com/liga-profesional-de-futbol/jugo-en-estudiantes-talleres-y-patronato-fue-condenado-por-abuso-sexual-y-la-justicia-anulo-su-sentencia-id776906.html",
@@ -1761,59 +1761,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:50:49.746Z"
+   "ultima_ok": "2027-01-01T18:01:15.065Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:50:49.746Z"
+   "ultima_ok": "2027-01-01T18:01:15.065Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:50:49.746Z"
+   "ultima_ok": "2027-01-01T18:01:15.065Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:50:49.746Z"
+   "ultima_ok": "2027-01-01T18:01:15.065Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:50:49.746Z",
+   "ultima_ok": "2027-01-01T18:01:15.065Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:50:49.746Z"
+   "ultima_ok": "2027-01-01T18:01:15.065Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T17:50:49.746Z"
+   "ultima_ok": "2027-01-01T18:01:15.065Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:50:49.746Z"
+   "ultima_ok": "2027-01-01T18:01:15.065Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:50:49.746Z",
+   "ultima_ok": "2027-01-01T18:01:15.065Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:50:49.746Z",
+   "ultima_ok": "2027-01-01T18:01:15.065Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:50:49.746Z"
+   "ultima_ok": "2027-01-01T18:01:15.065Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:50:49.746Z"
+   "ultima_ok": "2027-01-01T18:01:15.065Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:50:49.746Z"
+   "ultima_ok": "2027-01-01T18:01:15.065Z"
   }
  },
  "partidos": {
@@ -2111,7 +2111,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T17:50:49.746Z",
+ "ultima_corrida": "2027-01-01T18:01:15.065Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2199,11 +2199,11 @@
    "costo_equivalente_usd": 0.0699
   },
   "01-01-2027": {
-   "llamadas": 23,
-   "titulos": 46,
-   "tokens_entrada": 133290,
-   "tokens_salida": 3052,
-   "costo_equivalente_usd": 0.0254
+   "llamadas": 24,
+   "titulos": 47,
+   "tokens_entrada": 139039,
+   "tokens_salida": 3136,
+   "costo_equivalente_usd": 0.0265
   }
  }
 }
