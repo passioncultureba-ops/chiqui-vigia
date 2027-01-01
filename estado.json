@@ -146,6 +146,9 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/river-plate/river-mauroarambarri-osasuna-mercadodepases-leonardoponzio_0_RQnh7d4g62.html",
+   "https://www.ole.com.ar/boca-juniors/rodolfoarruabarrena-boca-bocapredio-pretemporada-franciscoalvarez-tiagopalacios-mateodelblanco-vasco-facundoherrera-mercadodepases_0_pen3bDEPMr.html",
+   "https://www.ole.com.ar/river-plate/river-alvaromontoro-botafogo-leoponzio-mateoretegui-libertadores-trofeodecampeones-nicolastagliafico-flamengo-alexarce-independienterivadavia-monumental_0_5NRUikB3W4.html",
    "https://www.ole.com.ar/boca-juniors/deseo-oculto-matias-galarza-medio-disputa-judicial-boca-talleres_0_EW7Wlrqm15.html",
    "https://www.ole.com.ar/boca-juniors/partidos-boca-2027-fecha-dia-horario-rivales-competencias-agenda_0_O5MkTgbYKB.html",
    "https://www.ole.com.ar/river-plate/partidos-river-2027-fecha-dia-horario-rivales-competencias-agenda_0_Otd5RnQ6X0.html",
@@ -742,12 +745,10 @@
    "https://www.ole.com.ar/boca-juniors/angelici-volvio-bombonera-despedida-carlos-tevez_3_WI9GluwCvP.html",
    "https://www.ole.com.ar/river-plate/river-delantero-agustin-ruberto-lesion-recuperacion_0_8QkTlz9ES3.html",
    "https://www.ole.com.ar/boca-juniors/ubeda-ganarle-river-siempre-firma-sifon_3_rRdPk07vO8.html",
-   "https://www.ole.com.ar/racing/ubeda-sueno-dirigir-racing_3_bexrt7IeY6.html",
-   "https://www.ole.com.ar/boca-juniors/russo-eligio-boca-sabiendo-iba-parte-final_3_Tr1n2SZKsW.html",
-   "https://www.ole.com.ar/boca-juniors/confesion-gattuso-sueno-pendiente-boca-jugar-bombonera_3_G68iKdB7rp.html",
-   "https://www.ole.com.ar/river-plate/recibieron-lautaro-rivero-pueblo-natal-titulos-river_3_5BwOTeHQpM.html"
+   "https://www.ole.com.ar/racing/ubeda-sueno-dirigir-racing_3_bexrt7IeY6.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/river-plate/river-acordo-la-salida-de-arambarri-a-osasuna-id776924.html",
    "https://www.tycsports.com/racing-club/lejos-velez-y-racing-se-definio-destino-matias-pellegrini-id776922.html",
    "https://www.tycsports.com/futbol-de-brasil/raphael-veiga-volvio-a-palmeiras-y-enfrentara-a-boca-en-la-recopa-sudamericana-id776921.html",
    "https://www.tycsports.com/espana/la-liga/julian-alvarez-vuelve-a-ser-convocado-en-atletico-de-madrid-tras-tres-partidos-id776919.html",
@@ -1346,15 +1347,14 @@
    "https://www.tycsports.com/estados-unidos/nba/joel-embiid-en-el-ojo-de-la-tormenta-id775964.html",
    "https://www.tycsports.com/gaming/la-federacion-argentina-de-box-critico-a-parense-de-manos-ponen-en-riesgo-la-salud-id775960.html",
    "https://www.tycsports.com/racing-club/mostaza-merlo-charla-milito-ilusionado-racing-2027-id775959.html",
-   "https://www.tycsports.com/liga-profesional-de-futbol/newells-toto-berizzo-nuevo-entrenador-id775958.html",
-   "https://www.tycsports.com/san-lorenzo/san-lorenzo-agustin-giay-palmeiras-venta-id775953.html"
+   "https://www.tycsports.com/liga-profesional-de-futbol/newells-toto-berizzo-nuevo-entrenador-id775958.html"
   ],
   "Solo Ascenso": [
+   "235652",
    "235649",
    "235619",
    "235608",
    "235607",
-   "235580",
    "235651",
    "235650",
    "235648",
@@ -1388,6 +1388,7 @@
    "235620",
    "235618",
    "235505",
+   "235580",
    "235529",
    "235556",
    "235552",
@@ -1764,59 +1765,61 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:01:18.149Z"
+   "ultima_ok": "2027-01-01T23:10:47.623Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:01:18.149Z"
+   "ultima_ok": "2027-01-01T23:10:47.623Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:01:18.149Z"
+   "ultima_ok": "2027-01-01T23:10:47.623Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:01:18.149Z"
+   "ultima_ok": "2027-01-01T23:10:47.623Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:01:18.149Z",
+   "ultima_ok": "2027-01-01T23:10:47.623Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:01:18.149Z"
+   "ultima_ok": "2027-01-01T23:10:47.623Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T23:01:18.149Z"
+   "ultima_ok": "2027-01-01T23:10:47.623Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:01:18.149Z"
+   "ultima_ok": "2027-01-01T23:10:47.623Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:01:18.149Z",
+   "ultima_ok": "2027-01-01T23:10:47.623Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:01:18.149Z",
+   "ultima_ok": "2027-01-01T23:10:47.623Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:01:18.149Z"
+   "ultima_ok": "2027-01-01T23:10:47.623Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:01:18.149Z"
+   "ultima_ok": "2027-01-01T23:10:47.623Z"
   },
   "Filtro de títulos": {
-   "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T22:51:00.680Z"
+   "fallas_seguidas": 1,
+   "ultima_ok": "2027-01-01T22:51:00.680Z",
+   "ultimo_error": "Command failed: claude -p --model claude-haiku-5-5 --tools  --strict-mcp-config --max-turns 1 --no-session-persistence --output-format json",
+   "ultima_falla": "2027-01-01T23:10:47.623Z"
   }
  },
  "partidos": {
@@ -2114,7 +2117,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T23:01:18.149Z",
+ "ultima_corrida": "2027-01-01T23:10:47.623Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
