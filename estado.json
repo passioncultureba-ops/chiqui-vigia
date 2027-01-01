@@ -743,6 +743,7 @@
    "https://www.ole.com.ar/futbol-primera/mercado-pases-2027-refuerzos-bajas-navidad_0_NrgL5ua2Vk.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/river-plate/donde-jugaria-montoro-en-river-y-que-le-puede-aportar-al-equipo-de-ponzio-id776895.html",
    "https://www.tycsports.com/racing-club/baltasar-rodriguez-les-pidio-disculpas-a-los-hinchas-de-racing-siempre-estare-agradecido-id776894.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/que-provincias-no-tendran-representantes-en-las-principales-categorias-del-futbol-argentino-en-2027-id776781.html",
    "https://www.tycsports.com/al-angulo/los-clubes-del-futbol-argentino-que-cumpliran-100-anos-en-2027-id776519.html",
@@ -1341,8 +1342,7 @@
    "https://www.tycsports.com/copa-argentina/sorteo-copa-argentina-2027-formato-horario-y-donde-ver-en-vivo-id775477.html",
    "https://www.tycsports.com/al-angulo/dominic-adiyiah-fue-goleador-y-mejor-jugador-del-mundial-sub-20-pero-nunca-exploto-y-se-retiro-a-los-31-en-la-liga-de-tailandia-id775617.html",
    "https://www.tycsports.com/al-angulo/la-historia-del-gol-anulado-mas-famoso-de-la-historia-platini-argentinos-juniors-y-la-final-de-tokio-id775561.html",
-   "https://www.tycsports.com/copa-argentina/equipos-clasificados-copa-argentina-2027--id775928.html",
-   "https://www.tycsports.com/liga-profesional-de-futbol/arquero-votacion-once-ideal-futbol-argentino-id775496.html"
+   "https://www.tycsports.com/copa-argentina/equipos-clasificados-copa-argentina-2027--id775928.html"
   ],
   "Solo Ascenso": [
    "235619",
@@ -1751,59 +1751,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:50:45.223Z"
+   "ultima_ok": "2027-01-01T15:01:28.777Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:50:45.223Z"
+   "ultima_ok": "2027-01-01T15:01:28.777Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:50:45.223Z"
+   "ultima_ok": "2027-01-01T15:01:28.777Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:50:45.223Z"
+   "ultima_ok": "2027-01-01T15:01:28.777Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:50:45.223Z",
+   "ultima_ok": "2027-01-01T15:01:28.777Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:50:45.223Z"
+   "ultima_ok": "2027-01-01T15:01:28.777Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T14:50:45.223Z"
+   "ultima_ok": "2027-01-01T15:01:28.777Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:50:45.223Z"
+   "ultima_ok": "2027-01-01T15:01:28.777Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:50:45.223Z",
+   "ultima_ok": "2027-01-01T15:01:28.777Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:50:45.223Z",
+   "ultima_ok": "2027-01-01T15:01:28.777Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:50:45.223Z"
+   "ultima_ok": "2027-01-01T15:01:28.777Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:50:45.223Z"
+   "ultima_ok": "2027-01-01T15:01:28.777Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T14:40:54.341Z"
+   "ultima_ok": "2027-01-01T15:01:28.777Z"
   }
  },
  "partidos": {
@@ -2101,7 +2101,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T14:50:45.223Z",
+ "ultima_corrida": "2027-01-01T15:01:28.777Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2189,11 +2189,11 @@
    "costo_equivalente_usd": 0.0699
   },
   "01-01-2027": {
-   "llamadas": 13,
-   "titulos": 25,
-   "tokens_entrada": 75315,
-   "tokens_salida": 2350,
-   "costo_equivalente_usd": 0.0146
+   "llamadas": 14,
+   "titulos": 26,
+   "tokens_entrada": 81081,
+   "tokens_salida": 2356,
+   "costo_equivalente_usd": 0.0156
   }
  }
 }
