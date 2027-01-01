@@ -129,6 +129,7 @@
    "https://www.mseg.gba.gov.ar/prensa/aprevide/28-05-24aprevide.html"
   ],
   "CONMEBOL": [
+   "https://www.conmebol.com/?p=447824",
    "https://www.conmebol.com/noticias/conmebol-requests-the-removal-of-judge-osmar-legal-over-his-handling-of-the-banco-atlas-case/",
    "https://www.conmebol.com/noticias/la-conmebol-solicita-la-remocion-del-juez-osmar-legal-por-su-actuacion-en-el-caso-banco-atlas/",
    "https://www.conmebol.com/noticias/estos-son-los-campeones-del-2026/",
@@ -144,6 +145,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/boca-juniors/boca-superclasico-river-rodolfoarruabarrena-racing-sanlorenzo-copaargentina-independiente-bombonera-lautarodilollo-leandroparedes-monumental-facundoherrera-miguelmerentiel-exequielzeballos-avellaneda_0_FmkAQuCalm.html",
    "https://www.ole.com.ar/futbol-primera/racing-mercado-pase-guillermo-milito-braian-aguirre_0_0s1tt8X5Hx.html",
    "https://www.ole.com.ar/river-plate/river-plate-ano-nuevo_0_mrXzCatILc.html",
    "https://www.ole.com.ar/rosario-central/marco-ruben-despidio-rosario-central-saludo-ano-nuevo_0_gEuAIYxe8V.html",
@@ -742,8 +744,7 @@
    "https://www.ole.com.ar/river-plate/di-carlo-hablo-renovacion-ponzio_3_BXE5D8UCWI.html",
    "https://www.ole.com.ar/independiente/independiente-alvarez-nakis-aguero_0_cHoWSZOJ1K.html",
    "https://www.ole.com.ar/boca-juniors/respuesta-paredes-prensa-brasilena-pase-neymar-boca_0_ygGjbWJzG1.html",
-   "https://www.ole.com.ar/estudiantes/agustin-alayes-estudiantes-plata-dijo-continuidad-cacique-medina-refuerzos-figuras-eros-mancuso-pucho-castro-dijo_0_oz6Buo6xSJ.html",
-   "https://www.ole.com.ar/racing/racing-pretemporada-ezeiza-plantel-milito_0_C2DYHdITFq.html"
+   "https://www.ole.com.ar/estudiantes/agustin-alayes-estudiantes-plata-dijo-continuidad-cacique-medina-refuerzos-figuras-eros-mancuso-pucho-castro-dijo_0_oz6Buo6xSJ.html"
   ],
   "TyC Sports": [
    "https://www.tycsports.com/river-plate/el-jugador-de-river-montiel-cumple-anos-el-1-de-enero--id776908.html",
@@ -1759,59 +1760,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:31:03.043Z"
+   "ultima_ok": "2027-01-01T17:41:07.392Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:31:03.043Z"
+   "ultima_ok": "2027-01-01T17:41:07.392Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:31:03.043Z"
+   "ultima_ok": "2027-01-01T17:41:07.392Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:31:03.043Z"
+   "ultima_ok": "2027-01-01T17:41:07.392Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:31:03.043Z",
+   "ultima_ok": "2027-01-01T17:41:07.392Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:31:03.043Z"
+   "ultima_ok": "2027-01-01T17:41:07.392Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T17:31:03.043Z"
+   "ultima_ok": "2027-01-01T17:41:07.392Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:31:03.043Z"
+   "ultima_ok": "2027-01-01T17:41:07.392Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:31:03.043Z",
+   "ultima_ok": "2027-01-01T17:41:07.392Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:31:03.043Z",
+   "ultima_ok": "2027-01-01T17:41:07.392Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:31:03.043Z"
+   "ultima_ok": "2027-01-01T17:41:07.392Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:31:03.043Z"
+   "ultima_ok": "2027-01-01T17:41:07.392Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T17:31:03.043Z"
+   "ultima_ok": "2027-01-01T17:41:07.392Z"
   }
  },
  "partidos": {
@@ -2109,7 +2110,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T17:31:03.043Z",
+ "ultima_corrida": "2027-01-01T17:41:07.392Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2197,11 +2198,11 @@
    "costo_equivalente_usd": 0.0699
   },
   "01-01-2027": {
-   "llamadas": 21,
-   "titulos": 41,
-   "tokens_entrada": 121652,
-   "tokens_salida": 2908,
-   "costo_equivalente_usd": 0.0232
+   "llamadas": 22,
+   "titulos": 43,
+   "tokens_entrada": 127441,
+   "tokens_salida": 3036,
+   "costo_equivalente_usd": 0.0243
   }
  }
 }
