@@ -748,6 +748,12 @@
    "https://www.ole.com.ar/racing/ubeda-sueno-dirigir-racing_3_bexrt7IeY6.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/premier-league/el-golazo-de-charly-alcaraz-no-le-alcanzo-a-everton-ante-un-inspirado-leeds-id776925.html",
+   "https://www.tycsports.com/premier-league/brighton-vs-manchester-united-en-vivo-donde-ver-por-tv-y-online-id776590.html",
+   "https://www.tycsports.com/espana/la-liga/espanyol-vs-barcelona-en-vivo-donde-ver-por-tv-y-online-id776595.html",
+   "https://www.tycsports.com/espana/la-liga/rayo-vallecano-vs-atletico-de-madrid-en-vivo-donde-ver-por-tv-y-online-id776594.html",
+   "https://www.tycsports.com/serie-a/roma-vs-frosinone-en-vivo-donde-ver-por-tv-y-online-id776593.html",
+   "https://www.tycsports.com/premier-league/liverpool-vs-coventry-city-en-vivo-donde-ver-por-tv-y-online-id776592.html",
    "https://www.tycsports.com/river-plate/river-acordo-la-salida-de-arambarri-a-osasuna-id776924.html",
    "https://www.tycsports.com/racing-club/lejos-velez-y-racing-se-definio-destino-matias-pellegrini-id776922.html",
    "https://www.tycsports.com/futbol-de-brasil/raphael-veiga-volvio-a-palmeiras-y-enfrentara-a-boca-en-la-recopa-sudamericana-id776921.html",
@@ -1341,13 +1347,7 @@
    "https://www.tycsports.com/gaming/la-charla-de-messi-con-davo-xeneize-en-la-despedida-de-tevez-id775973.html",
    "https://www.tycsports.com/federal-y-futbol-del-interior/de-nacho-fernandez-a-gondou-las-figuras-que-jugaron-un-partido-en-un-pueblo-de-2-mil-habitantes-id775969.html",
    "https://www.tycsports.com/al-angulo/fue-un-galactico-en-el-real-madrid-sono-con-jugar-en-boca-y-ahora-dirige-en-el-ascenso-de-brasil-id775605.html",
-   "https://www.tycsports.com/al-angulo/hizo-historia-en-los-pumas-es-referente-de-pucara-y-sera-el-nuevo-presidente-de-la-urba-id775772.html",
-   "https://www.tycsports.com/boca-juniors/despedida-tevez-boca-bombonera-van-der-sar-bonucci-id775965.html",
-   "https://www.tycsports.com/gaming/guia-para-padres-como-convertir-bluey-en-una-fuente-de-aprendizaje-id775967.html",
-   "https://www.tycsports.com/estados-unidos/nba/joel-embiid-en-el-ojo-de-la-tormenta-id775964.html",
-   "https://www.tycsports.com/gaming/la-federacion-argentina-de-box-critico-a-parense-de-manos-ponen-en-riesgo-la-salud-id775960.html",
-   "https://www.tycsports.com/racing-club/mostaza-merlo-charla-milito-ilusionado-racing-2027-id775959.html",
-   "https://www.tycsports.com/liga-profesional-de-futbol/newells-toto-berizzo-nuevo-entrenador-id775958.html"
+   "https://www.tycsports.com/al-angulo/hizo-historia-en-los-pumas-es-referente-de-pucara-y-sera-el-nuevo-presidente-de-la-urba-id775772.html"
   ],
   "Solo Ascenso": [
    "235652",
@@ -1765,61 +1765,61 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:10:47.623Z"
+   "ultima_ok": "2027-01-01T23:20:44.580Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:10:47.623Z"
+   "ultima_ok": "2027-01-01T23:20:44.580Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:10:47.623Z"
+   "ultima_ok": "2027-01-01T23:20:44.580Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:10:47.623Z"
+   "ultima_ok": "2027-01-01T23:20:44.580Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:10:47.623Z",
+   "ultima_ok": "2027-01-01T23:20:44.580Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:10:47.623Z"
+   "ultima_ok": "2027-01-01T23:20:44.580Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T23:10:47.623Z"
+   "ultima_ok": "2027-01-01T23:20:44.580Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:10:47.623Z"
+   "ultima_ok": "2027-01-01T23:20:44.580Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:10:47.623Z",
+   "ultima_ok": "2027-01-01T23:20:44.580Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:10:47.623Z",
+   "ultima_ok": "2027-01-01T23:20:44.580Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:10:47.623Z"
+   "ultima_ok": "2027-01-01T23:20:44.580Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:10:47.623Z"
+   "ultima_ok": "2027-01-01T23:20:44.580Z"
   },
   "Filtro de títulos": {
-   "fallas_seguidas": 1,
+   "fallas_seguidas": 2,
    "ultima_ok": "2027-01-01T22:51:00.680Z",
    "ultimo_error": "Command failed: claude -p --model claude-haiku-5-5 --tools  --strict-mcp-config --max-turns 1 --no-session-persistence --output-format json",
-   "ultima_falla": "2027-01-01T23:10:47.623Z"
+   "ultima_falla": "2027-01-01T23:20:44.580Z"
   }
  },
  "partidos": {
@@ -2117,7 +2117,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T23:10:47.623Z",
+ "ultima_corrida": "2027-01-01T23:20:44.580Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
