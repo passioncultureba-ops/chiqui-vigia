@@ -748,6 +748,7 @@
    "https://www.ole.com.ar/boca-juniors/gennaro-gattuso-sueno-pendiente-jugar-bombonera-lazio_0_a7BThwVlzW.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/river-plate/la-camiseta-de-river-fue-elegida-la-mejor-del-mundo-en-2026-id776941.html",
    "https://www.tycsports.com/boca-juniors/boca-empezo-la-pretemporada-sin-refuerzos-pero-con-la-base-del-plantel-campeon-id776940.html",
    "https://www.tycsports.com/primera-nacional/19-de-23-provincias-diran-presente-el-mapa-de-las-principales-categorias-del-futbol-argentino-en-2027-id776785.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/cuando-cierra-el-mercado-de-pases-del-futbol-argentino-en-2027-id776793.html",
@@ -1346,8 +1347,7 @@
    "https://www.tycsports.com/river-plate/paulo-ferrari-se-va-de-rosario-central-y-se-sumaria-al-cuerpo-tecnico-de-ponzio-en-river-id775986.html",
    "https://www.tycsports.com/espana/la-liga/barcelona-se-salvo-de-pagar-una-insolita-multa-por-julian-alvarez-id775983.html",
    "https://www.tycsports.com/curiosidades/los-looks-de-los-invitados-al-casamiento-de-de-paul-y-tini-id775981.html",
-   "https://www.tycsports.com/espana/la-liga/tenemos-el-mismo-numero-de-balones-de-oro-la-chicana-de-un-exjugador-de-barcelona-a-mbappe-id775979.html",
-   "https://www.tycsports.com/independiente/gustavo-alvarez-independiente-entrenador-primer-dia-id775974.html"
+   "https://www.tycsports.com/espana/la-liga/tenemos-el-mismo-numero-de-balones-de-oro-la-chicana-de-un-exjugador-de-barcelona-a-mbappe-id775979.html"
   ],
   "Solo Ascenso": [
    "235670",
@@ -1784,59 +1784,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T14:01:25.529Z"
+   "ultima_ok": "2027-01-02T14:10:45.463Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T14:01:25.529Z"
+   "ultima_ok": "2027-01-02T14:10:45.463Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T14:01:25.529Z"
+   "ultima_ok": "2027-01-02T14:10:45.463Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T14:01:25.529Z"
+   "ultima_ok": "2027-01-02T14:10:45.463Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T14:01:25.529Z",
+   "ultima_ok": "2027-01-02T14:10:45.463Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T14:01:25.529Z"
+   "ultima_ok": "2027-01-02T14:10:45.463Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-02T14:01:25.529Z"
+   "ultima_ok": "2027-01-02T14:10:45.463Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T14:01:25.529Z"
+   "ultima_ok": "2027-01-02T14:10:45.463Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T14:01:25.529Z",
+   "ultima_ok": "2027-01-02T14:10:45.463Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T14:01:25.529Z",
+   "ultima_ok": "2027-01-02T14:10:45.463Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T14:01:25.529Z"
+   "ultima_ok": "2027-01-02T14:10:45.463Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T14:01:25.529Z"
+   "ultima_ok": "2027-01-02T14:10:45.463Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T14:01:25.529Z",
+   "ultima_ok": "2027-01-02T14:10:45.463Z",
    "ultima_falla": "2027-01-02T00:21:14.498Z"
   }
  },
@@ -2153,7 +2153,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-02T14:01:25.529Z",
+ "ultima_corrida": "2027-01-02T14:10:45.463Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2248,11 +2248,11 @@
    "costo_equivalente_usd": 0.0465
   },
   "02-01-2027": {
-   "llamadas": 15,
-   "titulos": 28,
-   "tokens_entrada": 88000,
-   "tokens_salida": 1900,
-   "costo_equivalente_usd": 0.0166
+   "llamadas": 16,
+   "titulos": 29,
+   "tokens_entrada": 93845,
+   "tokens_salida": 1963,
+   "costo_equivalente_usd": 0.0177
   }
  }
 }
