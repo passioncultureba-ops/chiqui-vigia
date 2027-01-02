@@ -146,6 +146,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/velez/bizarrap-velez-saludo-hinchas-aniversario-video_0_k9mCGTl0Pl.html",
    "https://www.ole.com.ar/river-plate/river-mauroarambarri-osasuna-mercadodepases-leonardoponzio_0_RQnh7d4g62.html",
    "https://www.ole.com.ar/boca-juniors/rodolfoarruabarrena-boca-bocapredio-pretemporada-franciscoalvarez-tiagopalacios-mateodelblanco-vasco-facundoherrera-mercadodepases_0_pen3bDEPMr.html",
    "https://www.ole.com.ar/river-plate/river-alvaromontoro-botafogo-leoponzio-mateoretegui-libertadores-trofeodecampeones-nicolastagliafico-flamengo-alexarce-independienterivadavia-monumental_0_5NRUikB3W4.html",
@@ -744,8 +745,7 @@
    "https://www.ole.com.ar/racing/racing-elordi-independiente-rivadavia_0_ghTzsgSks2.html",
    "https://www.ole.com.ar/boca-juniors/angelici-volvio-bombonera-despedida-carlos-tevez_3_WI9GluwCvP.html",
    "https://www.ole.com.ar/river-plate/river-delantero-agustin-ruberto-lesion-recuperacion_0_8QkTlz9ES3.html",
-   "https://www.ole.com.ar/boca-juniors/ubeda-ganarle-river-siempre-firma-sifon_3_rRdPk07vO8.html",
-   "https://www.ole.com.ar/racing/ubeda-sueno-dirigir-racing_3_bexrt7IeY6.html"
+   "https://www.ole.com.ar/boca-juniors/ubeda-ganarle-river-siempre-firma-sifon_3_rRdPk07vO8.html"
   ],
   "TyC Sports": [
    "https://www.tycsports.com/boca-juniors/matias-galarza-alimento-la-ilusion-de-jugar-en-boca-con-un-sugestivo-posteo-id776926.html",
@@ -1765,61 +1765,61 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:50:48.885Z"
+   "ultima_ok": "2027-01-02T00:01:21.284Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:50:48.885Z"
+   "ultima_ok": "2027-01-02T00:01:21.284Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:50:48.885Z"
+   "ultima_ok": "2027-01-02T00:01:21.284Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:50:48.885Z"
+   "ultima_ok": "2027-01-02T00:01:21.284Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:50:48.885Z",
+   "ultima_ok": "2027-01-02T00:01:21.284Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:50:48.885Z"
+   "ultima_ok": "2027-01-02T00:01:21.284Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-01T23:50:48.885Z"
+   "ultima_ok": "2027-01-02T00:01:21.284Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:50:48.885Z"
+   "ultima_ok": "2027-01-02T00:01:21.284Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:50:48.885Z",
+   "ultima_ok": "2027-01-02T00:01:21.284Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:50:48.885Z",
+   "ultima_ok": "2027-01-02T00:01:21.284Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:50:48.885Z"
+   "ultima_ok": "2027-01-02T00:01:21.284Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-01T23:50:48.885Z"
+   "ultima_ok": "2027-01-02T00:01:21.284Z"
   },
   "Filtro de títulos": {
-   "fallas_seguidas": 3,
+   "fallas_seguidas": 4,
    "ultima_ok": "2027-01-01T22:51:00.680Z",
    "ultimo_error": "Command failed: claude -p --model claude-haiku-5-5 --tools  --strict-mcp-config --max-turns 1 --no-session-persistence --output-format json",
-   "ultima_falla": "2027-01-01T23:40:50.925Z"
+   "ultima_falla": "2027-01-02T00:01:21.284Z"
   }
  },
  "partidos": {
@@ -2117,7 +2117,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-01T23:50:48.885Z",
+ "ultima_corrida": "2027-01-02T00:01:21.284Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
