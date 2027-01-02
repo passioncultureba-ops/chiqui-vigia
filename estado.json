@@ -146,6 +146,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/instituto/rigamonti-instituto-refuerzo_0_Te3QhhiqRX.html",
    "https://www.ole.com.ar/boca-juniors/riquelme-boca-elecciones-oposicion-equipo-vasco-arruabarrena_0_akd4oOkE1e.html",
    "https://www.ole.com.ar/velez/velez-gustavo-quinteros-carlos-bianchi-aniversario-126-idolos_0_NQTt9jXjRf.html",
    "https://www.ole.com.ar/velez/bizarrap-velez-saludo-hinchas-aniversario-video_0_k9mCGTl0Pl.html",
@@ -744,8 +745,7 @@
    "https://www.ole.com.ar/boca-juniors/daniel-angelici-volvio-bombonera-despedida-carlos-tevez_0_vE565LYZhp.html",
    "https://www.ole.com.ar/futbol-ascenso/ferro-atlanta-primera-nacional-ascenso-juan-manuel-sara_0_4OnTXwj8nt.html",
    "https://www.ole.com.ar/boca-juniors/gennaro-gattuso-sueno-pendiente-jugar-bombonera-lazio_0_a7BThwVlzW.html",
-   "https://www.ole.com.ar/racing/racing-elordi-independiente-rivadavia_0_ghTzsgSks2.html",
-   "https://www.ole.com.ar/boca-juniors/angelici-volvio-bombonera-despedida-carlos-tevez_3_WI9GluwCvP.html"
+   "https://www.ole.com.ar/racing/racing-elordi-independiente-rivadavia_0_ghTzsgSks2.html"
   ],
   "TyC Sports": [
    "https://www.tycsports.com/boca-juniors/boca-empezo-la-pretemporada-sin-refuerzos-pero-con-la-base-del-plantel-campeon-id776940.html",
@@ -1391,8 +1391,8 @@
    "235580",
    "235529",
    "235556",
-   "235605",
    "235552",
+   "235605",
    "235492",
    "235512",
    "235636",
@@ -1784,59 +1784,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:40:46.997Z"
+   "ultima_ok": "2027-01-02T13:50:47.549Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:40:46.997Z"
+   "ultima_ok": "2027-01-02T13:50:47.549Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:40:46.997Z"
+   "ultima_ok": "2027-01-02T13:50:47.549Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:40:46.997Z"
+   "ultima_ok": "2027-01-02T13:50:47.549Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:40:46.997Z",
+   "ultima_ok": "2027-01-02T13:50:47.549Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:40:46.997Z"
+   "ultima_ok": "2027-01-02T13:50:47.549Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-02T13:40:46.997Z"
+   "ultima_ok": "2027-01-02T13:50:47.549Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:40:46.997Z"
+   "ultima_ok": "2027-01-02T13:50:47.549Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:40:46.997Z",
+   "ultima_ok": "2027-01-02T13:50:47.549Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:40:46.997Z",
+   "ultima_ok": "2027-01-02T13:50:47.549Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:40:46.997Z"
+   "ultima_ok": "2027-01-02T13:50:47.549Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:40:46.997Z"
+   "ultima_ok": "2027-01-02T13:50:47.549Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:40:46.997Z",
+   "ultima_ok": "2027-01-02T13:50:47.549Z",
    "ultima_falla": "2027-01-02T00:21:14.498Z"
   }
  },
@@ -2153,7 +2153,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-02T13:40:46.997Z",
+ "ultima_corrida": "2027-01-02T13:50:47.549Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2248,11 +2248,11 @@
    "costo_equivalente_usd": 0.0465
   },
   "02-01-2027": {
-   "llamadas": 13,
-   "titulos": 26,
-   "tokens_entrada": 76335,
-   "tokens_salida": 1618,
-   "costo_equivalente_usd": 0.0144
+   "llamadas": 14,
+   "titulos": 27,
+   "tokens_entrada": 82163,
+   "tokens_salida": 1708,
+   "costo_equivalente_usd": 0.0155
   }
  }
 }
