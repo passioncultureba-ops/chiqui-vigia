@@ -146,6 +146,7 @@
    "https://www.conmebol.com/noticias/agenda-definida-para-la-conmebol-recopa-2027/"
   ],
   "Olé": [
+   "https://www.ole.com.ar/boca-juniors/riquelme-boca-elecciones-oposicion-equipo-vasco-arruabarrena_0_akd4oOkE1e.html",
    "https://www.ole.com.ar/velez/velez-gustavo-quinteros-carlos-bianchi-aniversario-126-idolos_0_NQTt9jXjRf.html",
    "https://www.ole.com.ar/velez/bizarrap-velez-saludo-hinchas-aniversario-video_0_k9mCGTl0Pl.html",
    "https://www.ole.com.ar/river-plate/river-mauroarambarri-osasuna-mercadodepases-leonardoponzio_0_RQnh7d4g62.html",
@@ -744,10 +745,10 @@
    "https://www.ole.com.ar/futbol-ascenso/ferro-atlanta-primera-nacional-ascenso-juan-manuel-sara_0_4OnTXwj8nt.html",
    "https://www.ole.com.ar/boca-juniors/gennaro-gattuso-sueno-pendiente-jugar-bombonera-lazio_0_a7BThwVlzW.html",
    "https://www.ole.com.ar/racing/racing-elordi-independiente-rivadavia_0_ghTzsgSks2.html",
-   "https://www.ole.com.ar/boca-juniors/angelici-volvio-bombonera-despedida-carlos-tevez_3_WI9GluwCvP.html",
-   "https://www.ole.com.ar/river-plate/river-delantero-agustin-ruberto-lesion-recuperacion_0_8QkTlz9ES3.html"
+   "https://www.ole.com.ar/boca-juniors/angelici-volvio-bombonera-despedida-carlos-tevez_3_WI9GluwCvP.html"
   ],
   "TyC Sports": [
+   "https://www.tycsports.com/boca-juniors/boca-empezo-la-pretemporada-sin-refuerzos-pero-con-la-base-del-plantel-campeon-id776940.html",
    "https://www.tycsports.com/primera-nacional/19-de-23-provincias-diran-presente-el-mapa-de-las-principales-categorias-del-futbol-argentino-en-2027-id776785.html",
    "https://www.tycsports.com/liga-profesional-de-futbol/cuando-cierra-el-mercado-de-pases-del-futbol-argentino-en-2027-id776793.html",
    "https://www.tycsports.com/al-angulo/los-clubes-del-futbol-argentino-que-nunca-descendieron-de-categoria-desde-su-llegada-a-primera-id776664.html",
@@ -1346,15 +1347,15 @@
    "https://www.tycsports.com/espana/la-liga/barcelona-se-salvo-de-pagar-una-insolita-multa-por-julian-alvarez-id775983.html",
    "https://www.tycsports.com/curiosidades/los-looks-de-los-invitados-al-casamiento-de-de-paul-y-tini-id775981.html",
    "https://www.tycsports.com/espana/la-liga/tenemos-el-mismo-numero-de-balones-de-oro-la-chicana-de-un-exjugador-de-barcelona-a-mbappe-id775979.html",
-   "https://www.tycsports.com/independiente/gustavo-alvarez-independiente-entrenador-primer-dia-id775974.html",
-   "https://www.tycsports.com/salud-y-bienestar/por-que-cristiano-ronaldo-no-toma-alcohol-que-le-hace-el-alcohol-al-rendimiento-y-la-recuperacion-muscular-op-id775752.html"
+   "https://www.tycsports.com/independiente/gustavo-alvarez-independiente-entrenador-primer-dia-id775974.html"
   ],
   "Solo Ascenso": [
+   "235666",
    "235653",
    "235652",
    "235649",
    "235619",
-   "235607",
+   "235667",
    "235665",
    "235664",
    "235663",
@@ -1372,9 +1373,10 @@
    "235648",
    "235647",
    "235646",
+   "235642",
+   "235607",
    "235645",
    "235644",
-   "235642",
    "235643",
    "235641",
    "235640",
@@ -1385,8 +1387,6 @@
    "235635",
    "235634",
    "235633",
-   "235632",
-   "235631",
    "235505",
    "235580",
    "235529",
@@ -1395,6 +1395,8 @@
    "235605",
    "235492",
    "235512",
+   "235632",
+   "235631",
    "235630",
    "235629",
    "235628",
@@ -1778,59 +1780,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:01:16.475Z"
+   "ultima_ok": "2027-01-02T13:10:49.091Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:01:16.475Z"
+   "ultima_ok": "2027-01-02T13:10:49.091Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:01:16.475Z"
+   "ultima_ok": "2027-01-02T13:10:49.091Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:01:16.475Z"
+   "ultima_ok": "2027-01-02T13:10:49.091Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:01:16.475Z",
+   "ultima_ok": "2027-01-02T13:10:49.091Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:01:16.475Z"
+   "ultima_ok": "2027-01-02T13:10:49.091Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-02T13:01:16.475Z"
+   "ultima_ok": "2027-01-02T13:10:49.091Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:01:16.475Z"
+   "ultima_ok": "2027-01-02T13:10:49.091Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:01:16.475Z",
+   "ultima_ok": "2027-01-02T13:10:49.091Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:01:16.475Z",
+   "ultima_ok": "2027-01-02T13:10:49.091Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:01:16.475Z"
+   "ultima_ok": "2027-01-02T13:10:49.091Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:01:16.475Z"
+   "ultima_ok": "2027-01-02T13:10:49.091Z"
   },
   "Filtro de títulos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T13:01:16.475Z",
+   "ultima_ok": "2027-01-02T13:10:49.091Z",
    "ultima_falla": "2027-01-02T00:21:14.498Z"
   }
  },
@@ -2147,7 +2149,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-02T13:01:16.475Z",
+ "ultima_corrida": "2027-01-02T13:10:49.091Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2242,11 +2244,11 @@
    "costo_equivalente_usd": 0.0465
   },
   "02-01-2027": {
-   "llamadas": 9,
-   "titulos": 18,
-   "tokens_entrada": 52840,
-   "tokens_salida": 1029,
-   "costo_equivalente_usd": 0.0099
+   "llamadas": 10,
+   "titulos": 22,
+   "tokens_entrada": 58802,
+   "tokens_salida": 1192,
+   "costo_equivalente_usd": 0.0111
   }
  }
 }
