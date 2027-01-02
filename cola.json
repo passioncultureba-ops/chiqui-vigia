@@ -1,5 +1,12 @@
 [
  {
+  "fuente": "Filtro de títulos",
+  "tipo": "falla",
+  "titulo": "Filtro de títulos volvió a abrir",
+  "motivo": "después de 5 fallas",
+  "visto": "2027-01-02T03:20:46.754Z"
+ },
+ {
   "fuente": "Promiedos",
   "tipo": "promiedos",
   "titulo": "Racing Club Montevideo vs Huracán",

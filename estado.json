@@ -1350,10 +1350,10 @@
    "https://www.tycsports.com/al-angulo/fue-un-galactico-en-el-real-madrid-sono-con-jugar-en-boca-y-ahora-dirige-en-el-ascenso-de-brasil-id775605.html"
   ],
   "Solo Ascenso": [
+   "235653",
    "235652",
    "235649",
    "235619",
-   "235608",
    "235607",
    "235651",
    "235650",
@@ -1368,13 +1368,14 @@
    "235640",
    "235639",
    "235638",
-   "235637",
    "235636",
    "235635",
    "235634",
    "235632",
    "235631",
    "235629",
+   "235608",
+   "235637",
    "235633",
    "235630",
    "235628",
@@ -1386,7 +1387,6 @@
    "235622",
    "235621",
    "235620",
-   "235618",
    "235505",
    "235580",
    "235529",
@@ -1396,6 +1396,7 @@
    "235492",
    "235488",
    "235512",
+   "235618",
    "235617",
    "235616",
    "235480",
@@ -1765,60 +1766,59 @@
  "salud": {
   "AFA Comité Ejecutivo": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T03:10:48.006Z"
+   "ultima_ok": "2027-01-02T03:20:46.754Z"
   },
   "AFA Tribunal de Disciplina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T03:10:48.006Z"
+   "ultima_ok": "2027-01-02T03:20:46.754Z"
   },
   "AFA Noticias": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T03:10:48.006Z"
+   "ultima_ok": "2027-01-02T03:20:46.754Z"
   },
   "Liga Profesional": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T03:10:48.006Z"
+   "ultima_ok": "2027-01-02T03:20:46.754Z"
   },
   "APREVIDE": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T03:10:48.006Z",
+   "ultima_ok": "2027-01-02T03:20:46.754Z",
    "ultima_falla": "2026-12-30T20:01:22.071Z"
   },
   "CONMEBOL": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T03:10:48.006Z"
+   "ultima_ok": "2027-01-02T03:20:46.754Z"
   },
   "FIFA": {
    "fallas_seguidas": 0,
    "ultima_falla": "2026-12-20T23:48:24.242Z",
-   "ultima_ok": "2027-01-02T03:10:48.006Z"
+   "ultima_ok": "2027-01-02T03:20:46.754Z"
   },
   "Copa Argentina": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T03:10:48.006Z"
+   "ultima_ok": "2027-01-02T03:20:46.754Z"
   },
   "Promiedos": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T03:10:48.006Z",
+   "ultima_ok": "2027-01-02T03:20:46.754Z",
    "ultima_falla": "2027-01-01T04:11:19.382Z"
   },
   "Olé": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T03:10:48.006Z",
+   "ultima_ok": "2027-01-02T03:20:46.754Z",
    "ultima_falla": "2026-12-22T16:31:49.941Z"
   },
   "TyC Sports": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T03:10:48.006Z"
+   "ultima_ok": "2027-01-02T03:20:46.754Z"
   },
   "Solo Ascenso": {
    "fallas_seguidas": 0,
-   "ultima_ok": "2027-01-02T03:10:48.006Z"
+   "ultima_ok": "2027-01-02T03:20:46.754Z"
   },
   "Filtro de títulos": {
-   "fallas_seguidas": 5,
-   "ultima_ok": "2027-01-01T22:51:00.680Z",
-   "ultimo_error": "Command failed: claude -p --model claude-haiku-5-5 --tools  --strict-mcp-config --max-turns 1 --no-session-persistence --output-format json",
+   "fallas_seguidas": 0,
+   "ultima_ok": "2027-01-02T03:20:46.754Z",
    "ultima_falla": "2027-01-02T00:21:14.498Z"
   }
  },
@@ -2135,7 +2135,7 @@
   },
   "FIFA": {}
  },
- "ultima_corrida": "2027-01-02T03:10:48.006Z",
+ "ultima_corrida": "2027-01-02T03:20:46.754Z",
  "aviso_pendiente": [],
  "uso_filtro": {
   "20-12-2026": {
@@ -2228,6 +2228,13 @@
    "tokens_entrada": 243096,
    "tokens_salida": 6286,
    "costo_equivalente_usd": 0.0465
+  },
+  "02-01-2027": {
+   "llamadas": 1,
+   "titulos": 1,
+   "tokens_entrada": 5834,
+   "tokens_salida": 74,
+   "costo_equivalente_usd": 0.0011
   }
  }
 }
